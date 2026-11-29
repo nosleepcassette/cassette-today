@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T20:08:14Z",
+  "updated": "2026-11-29T15:07:48Z",
   "dates": {
     "2026-11-17": {
       "single-card": "The Fool (reversed)",
@@ -2367,6 +2367,9 @@
       "single-card": "Nine of Swords reversed",
       "three-card": "Four of Wands · Queen of Swords · Two of Swords reversed · Sun in Sagittarius · Moon in Leo",
       "iching-integration": "Increasing"
+    },
+    "2026-11-29": {
+      "single-card": "Six of Cups"
     }
   }
 }
