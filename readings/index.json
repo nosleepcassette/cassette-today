@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T15:07:48Z",
+  "updated": "2026-11-29T17:06:51Z",
   "dates": {
     "2026-11-17": {
       "single-card": "The Fool (reversed)",
@@ -2369,7 +2369,8 @@
       "iching-integration": "Increasing"
     },
     "2026-11-29": {
-      "single-card": "Six of Cups"
+      "single-card": "Six of Cups",
+      "three-card": "Wheel of Fortune · The Devil · The Empress (reversed)"
     }
   }
 }
