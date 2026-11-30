@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T17:08:18Z",
+  "updated": "2026-11-30T20:06:05Z",
   "dates": {
     "2026-11-17": {
       "single-card": "The Fool (reversed)",
@@ -2375,7 +2375,8 @@
     },
     "2026-11-30": {
       "single-card": "Page of Swords",
-      "three-card": "Past — Ten of Swords · Present — Ten of Cups · Future — The Emperor"
+      "three-card": "Past — Ten of Swords · Present — Ten of Cups · Future — The Emperor",
+      "iching-integration": "Brightness"
     }
   }
 }
