@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T15:05:17Z",
+  "updated": "2026-12-01T17:06:16Z",
   "dates": {
     "2026-11-17": {
       "single-card": "The Fool (reversed)",
@@ -2379,7 +2379,8 @@
       "iching-integration": "Brightness"
     },
     "2026-12-01": {
-      "single-card": "Death, Reversed"
+      "single-card": "Death, Reversed",
+      "three-card": "The Emperor (reversed) · The Hermit · The Lovers"
     }
   }
 }
