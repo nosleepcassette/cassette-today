@@ -39,11 +39,17 @@ function chart(utcDate, lat, lonE) {
   const mc = norm(Math.atan2(Math.sin(ramc), Math.cos(ramc) * Math.cos(eps)) * R2D);
   let asc = norm(Math.atan2(Math.cos(ramc), -(Math.sin(ramc) * Math.cos(eps) + Math.tan(phi) * Math.sin(eps))) * R2D);
   P.Asc = asc; P.MC = mc;
+  // retrograde: does the apparent longitude go backwards across one day around birth?
+  const R = {};
+  for (const b of ["Mercury", "Venus", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Pluto"]) {
+    const d = eclLon(b, t.AddDays(0.5)) - eclLon(b, t.AddDays(-0.5));
+    R[b] = ((d + 540) % 360) - 180 < 0;
+  }
   // Porphyry: trisect each quadrant between the angles
   const ic = norm(mc + 180), dsc = norm(asc + 180), cusps = [];
   const q = (a, b) => { const span = norm(b - a); return [a, norm(a + span / 3), norm(a + 2 * span / 3)]; };
   cusps.push(...q(asc, ic), ...q(ic, dsc), ...q(dsc, mc), ...q(mc, asc));
-  return { P, cusps, utc: utcDate.toISOString(), timeKnown: true };
+  return { P, R, cusps, utc: utcDate.toISOString(), timeKnown: true };
 }
 // no birth time: a solar chart. Planets at local noon, the Sun on the Ascendant,
 // equal houses from there. The Moon can be off by up to ~6.5 degrees either way.

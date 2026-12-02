@@ -11,75 +11,8 @@ const VC = { kick: "#ffb000", kick2: "#ff5a36", snare: "#ffe27a", rev: "#ffe27a"
 const RING = { wash: .22, sub: .26, kick: .30, kick2: .34, bass: .38, stutter: .42, snare: .46, rev: .50, tom: .54, keys: .58, tick: .62, ohat: .66, hat: .70, crash: .74 };
 const PL = { Sun: "Su", Moon: "Mo", Mercury: "Me", Venus: "Ve", Mars: "Ma", Jupiter: "Ju", Saturn: "Sa", Uranus: "Ur", Neptune: "Ne", Pluto: "Pl", Node: "No", Lilith: "Li" };
 
-/* ---------- places: offline city list, loaded on first use ---------- */
-let CITY = null, picked = null;
-const fold = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
-async function cities() {
-  if (CITY) return CITY;
-  const j = await (await fetch("cities.json")).json();
-  CITY = { tz: j.tz, cc: j.cc, rows: j.rows.split("\n").map(l => { const [n, a, c, la, lo, t] = l.split("\t");
-    return { n, a, c, lat: +la, lon: +lo, tz: j.tz[+t], k: fold(n) }; }) };
-  const sel = $("tz"); sel.innerHTML = `<option value="">pick a zone</option>` + CITY.tz.map(z => `<option>${esc(z)}</option>`).join("");
-  return CITY;
-}
-const label = c => `${c.n}${c.a ? ", " + c.a : ""}, ${CITY.cc[c.c] || c.c}`;
-let sIdx = -1, sList = [];
-async function suggest() {
-  const q = fold($("pl").value.trim()); const box = $("sugg");
-  if (q.length < 2) { box.style.display = "none"; $("pl").setAttribute("aria-expanded", "false"); return; }
-  await cities();
-  const head = q.split(",")[0].trim(), tail = q.includes(",") ? q.split(",").slice(1).join(",").trim() : "";
-  const ok = c => !tail || fold(`${c.a} ${CITY.cc[c.c] || ""} ${c.c}`).includes(tail);
-  const pre = [], mid = [];
-  for (const c of CITY.rows) {                                  // rows are sorted by population
-    if (c.k.startsWith(head) && ok(c)) { pre.push(c); if (pre.length >= 12) break; }
-    else if (mid.length < 12 && c.k.includes(head) && ok(c)) mid.push(c);
-  }
-  sList = pre.concat(mid).slice(0, 12); sIdx = -1;
-  box.innerHTML = sList.length ? sList.map((c, i) => `<button type="button" role="option" data-i="${i}">${esc(c.n)} <small>${esc((c.a ? c.a + ", " : "") + (CITY.cc[c.c] || c.c))}</small></button>`).join("")
-    : `<div class="hint" style="padding:6px 10px">no match. try the coordinates box below</div>`;
-  box.style.display = "block"; $("pl").setAttribute("aria-expanded", "true");
-}
-function choose(c) {
-  picked = c; $("pl").value = label(c); $("sugg").style.display = "none"; $("pl").setAttribute("aria-expanded", "false");
-  $("lat").value = c.lat; $("lon").value = c.lon; $("tz").value = c.tz; updHint();
-}
-$("pl").addEventListener("input", () => { picked = null; suggest(); });
-$("pl").addEventListener("focus", () => cities().catch(() => {}));
-$("pl").addEventListener("keydown", e => {
-  const bs = [...$("sugg").querySelectorAll("button")]; if (!bs.length || $("sugg").style.display === "none") return;
-  if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); sIdx = (sIdx + (e.key === "ArrowDown" ? 1 : -1) + bs.length) % bs.length;
-    bs.forEach((b, i) => b.setAttribute("aria-selected", i === sIdx)); bs[sIdx].scrollIntoView({ block: "nearest" }); }
-  else if (e.key === "Enter" && sIdx >= 0) { e.preventDefault(); choose(sList[sIdx]); }
-  else if (e.key === "Escape") $("sugg").style.display = "none";
-});
-$("sugg").addEventListener("click", e => { const b = e.target.closest("button[data-i]"); if (b) choose(sList[+b.dataset.i]); });
-document.addEventListener("click", e => { if (!e.target.closest(".place")) $("sugg").style.display = "none"; });
-for (const id of ["dt", "tm", "lat", "lon", "tz", "notime"]) $(id).addEventListener("change", updHint);
-
-/* ---------- birth data -> UTC -> chart ---------- */
-function readForm() {
-  const d = $("dt").value, t = $("tm").value, notime = $("notime").checked;
-  const lat = parseFloat($("lat").value), lon = parseFloat($("lon").value), tz = $("tz").value;
-  if (!d) throw "Pick a birth date.";
-  if (!notime && !t) throw "Add a birth time, or tick “I don't know my birth time”.";
-  if (!isFinite(lat) || !isFinite(lon) || Math.abs(lat) > 90 || Math.abs(lon) > 180) throw "Pick a birth place from the list (or enter coordinates).";
-  if (Math.abs(lat) > 66) throw "Births above the polar circles break the house math. Try the nearest city below 66°.";
-  if (!tz) throw "Pick a time zone.";
-  const [y, mo, dd] = d.split("-").map(Number), [hh, mi] = notime ? [12, 0] : t.split(":").map(Number);
-  return { y, mo, dd, hh, mi, lat, lon, tz, notime, name: $("nm").value.trim() };
-}
-function updHint() {
-  try { const f = readForm(); const u = CHART.zonedToUtc(f.y, f.mo, f.dd, f.hh, f.mi, f.tz);
-    const off = (Date.UTC(f.y, f.mo - 1, f.dd, f.hh, f.mi) - u) / 36e5;
-    $("hint").textContent = `${f.lat.toFixed(3)}, ${f.lon.toFixed(3)} · ${f.tz} · UTC${off >= 0 ? "+" : ""}${off} at that moment · ${u.toISOString().slice(0, 16).replace("T", " ")} UTC`;
-  } catch (e) { $("hint").textContent = ""; }
-}
-function buildChart(f) {
-  const u = CHART.zonedToUtc(f.y, f.mo, f.dd, f.hh, f.mi, f.tz);
-  const c = f.notime ? CHART.solarChart(u, f.lat, f.lon) : CHART.chart(u, f.lat, f.lon);
-  return { name: f.name || "you", P: c.P, cusps: c.cusps, timeKnown: c.timeKnown };
-}
+/* ---------- birth form lives in birthform.js (shared with /chart) ---------- */
+const readForm = BF.readForm, buildChart = BF.buildChart;
 
 /* ---------- rendering (worker) ---------- */
 let worker = null, jobId = 0;
@@ -105,6 +38,7 @@ async function make(f) {
   $("read").innerHTML = (CH.timeKnown ? "" : `<p>No birth time, so this is a solar chart: your Sun sits on the Ascendant and the houses run in equal 30° steps from it. Your Moon could be up to ~6° off. Add a time for the real thing.</p>`)
     + R.paras.map(p => `<p>${esc(p)}</p>`).join("") + `<ul>${R.extra.map(a => `<li>${esc(a)}</li>`).join("")}</ul>`;
   $("result").style.display = "block";
+  $("tochart").href = "../chart/" + BF.hashFor(f);
   show(sty);
   $("result").scrollIntoView({ behavior: "smooth", block: "start" });
   for (const s of [AN.native, ...STY.filter(x => x !== AN.native)]) {     // native first, others queued behind it
@@ -215,9 +149,7 @@ $("dlwav").addEventListener("click", () => AUD[sty] && save(NB.toWav(AUD[sty].L,
 $("dlmid").addEventListener("click", () => save(NB.toMidi(COMPS[sty]), "audio/midi", "mid"));
 $("dljson").addEventListener("click", () => save(JSON.stringify({ chart: Object.fromEntries(Object.entries(AN.P).map(([k, v]) => [k, NB.fmt(v)])), pattern: COMPS[sty] }, null, 1), "application/json", "json"));
 $("share").addEventListener("click", async () => {
-  try { const f = readForm();
-    const h = `#b=${encodeURIComponent([`${f.y}-${String(f.mo).padStart(2, "0")}-${String(f.dd).padStart(2, "0")}`, f.notime ? "" : $("tm").value, f.lat, f.lon, f.tz, f.name].join("|"))}`;
-    history.replaceState(null, "", h); await navigator.clipboard.writeText(location.href);
+  try { history.replaceState(null, "", BF.hashFor(readForm())); await navigator.clipboard.writeText(location.href);
     $("sharenote").textContent = "Link copied. Heads up: it contains the birth data, so share it like you'd share a birthday.";
   } catch (e) { $("sharenote").textContent = "Couldn't copy here; the link is in the address bar."; }
 });
@@ -230,12 +162,5 @@ $("form").addEventListener("submit", async e => {
   try { await make(f); } catch (x) { console.error(x); $("err").textContent = "Something broke building that chart. Check the date and place."; }
   $("go").disabled = false;
 });
-async function fromHash() {
-  const m = /#b=([^&]+)/.exec(location.hash); if (!m) return;
-  try { const [d, t, la, lo, tz, nm] = decodeURIComponent(m[1]).split("|");
-    $("dt").value = d; $("tm").value = t || ""; $("notime").checked = !t; $("lat").value = la; $("lon").value = lo; $("nm").value = nm || "";
-    await cities(); $("tz").value = tz; $("pl").value = `${(+la).toFixed(3)}, ${(+lo).toFixed(3)}`; updHint(); $("form").requestSubmit();
-  } catch (e) {}
-}
-fromHash(); window.addEventListener("hashchange", fromHash);
+BF.init("");
 }

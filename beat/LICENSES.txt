@@ -11,3 +11,5 @@ Third-party:
   copies or substantial portions of the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
   ANY KIND, EXPRESS OR IMPLIED.
 - cities.json: derived from GeoNames cities15000 + admin1 codes, https://www.geonames.org, CC BY 4.0.
+
+Noto Sans Symbols (subset, chart/fonts/astro.woff2) and VT323 (chart/fonts/vt323.woff2): SIL Open Font License 1.1, https://openfontlicense.org. Noto (c) Google LLC; VT323 (c) Peter Hull.
