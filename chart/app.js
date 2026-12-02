@@ -67,7 +67,7 @@ function payButtons() {
     <p>${esc(t.what)}</p></div>`;
   $("paywith").textContent = PAY.venmo ? "Venmo" : "Etsy";
   $("tiers").innerHTML = TIERS.map(row).join(""); $("bundles").innerHTML = BUNDLES.map(row).join("");
-  const body = `Tier: \nPaid as (name on the payment): \nStyle (house = dark, ink = black and white print): house\nMy question: \n\nChart code:\n${$("code").value}\n`;
+  const body = `Tier: \nPaid as (name on the payment): \nStyle (screen = black, house = dark amber, ink = black and white print): screen\nMy question: \n\nChart code:\n${$("code").value}\n`;
   $("mail").href = `mailto:${PAY.email}?subject=${encodeURIComponent("reading: " + ((F && F.name) || "my chart"))}&body=${encodeURIComponent(body)}`;
 }
 $("copycode").addEventListener("click", async () => {
