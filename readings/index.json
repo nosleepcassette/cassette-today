@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T20:09:54Z",
+  "updated": "2026-12-02T15:07:53Z",
   "dates": {
     "2026-11-17": {
       "single-card": "The Fool (reversed)",
@@ -2382,6 +2382,9 @@
       "single-card": "Death, Reversed",
       "three-card": "The Emperor (reversed) · The Hermit · The Lovers",
       "iching-integration": "Little Accumulation"
+    },
+    "2026-12-02": {
+      "single-card": "Ace of Pentacles, reversed"
     }
   }
 }
