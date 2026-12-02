@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="About NO SLEEP CASSETTE — daily oracle readings by maps. Tarot, I Ching, and astrology for the terminally online.">
+<meta name="description" content="About NO SLEEP CASSETTE: daily oracle readings by maps. Tarot, I Ching &amp; astrology for the terminally online. Book a reading with Venmo or on Etsy.">
 <meta property="og:title" content="NO SLEEP CASSETTE · about">
-<meta property="og:description" content="Daily oracle readings by maps — tarot, I Ching, astrology. Book a personal reading.">
+<meta property="og:description" content="Daily oracle readings by maps: tarot, I Ching &amp; astrology. Book a personal reading.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#05070a">
 <title>NO SLEEP CASSETTE · about</title>
@@ -367,6 +367,32 @@ body.chaos-glitch .card-name {
   .tui-title { display: none; }
   .t-time, .t-note { display: none; }
 }
+
+/* about rebuild 2026-12: drip type, reading rows, venmo/etsy buttons */
+@font-face{font-family:"No Sleep Drip";src:url(beat/fonts/NoSleepDrip-Regular.woff2) format("woff2");font-display:block}
+.drip{font-family:"No Sleep Drip",var(--font);font-weight:400;color:var(--fg);text-shadow:-2px 0 #ff3030,2px 0 #28e2e2;text-transform:uppercase;letter-spacing:.02em;line-height:1.3}
+h1.drip{font-size:clamp(52px,10vw,96px);margin:.6rem 0 0}
+h2.drip{font-size:clamp(38px,6.5vw,58px);margin:1.6rem 0 .2rem}
+.ab p{color:var(--dim);max-width:66ch;margin:.45rem 0;line-height:1.45}
+.ab a{color:var(--accent)}
+h3.sub{font-weight:400;color:var(--accent);font-size:1.15rem;letter-spacing:.06em;margin:1rem 0 .3rem}
+.rds{border:1px solid var(--border);margin:.5rem 0}
+.rd{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.2rem 1rem;padding:.6rem .8rem;border-bottom:1px solid var(--border)}
+.rd:last-child{border-bottom:0}
+.rd-n{color:var(--fg);font-size:1.15rem}.rd-p{color:var(--accent);font-size:1.15rem}.rd-t{color:var(--muted);font-size:.9rem}
+.rd-b{grid-column:2;grid-row:1/3;display:flex;gap:.5rem;align-items:flex-start}
+.rd-w,.rd-add{grid-column:1;margin:0!important;max-width:70ch}.rd-add{color:var(--muted)!important;font-size:.9rem}
+.vbtn,.ebtn{display:inline-flex;align-items:center;min-height:40px;padding:0 .9rem;text-decoration:none;font-size:1.05rem;white-space:nowrap}
+.vbtn{background:var(--accent);color:var(--bg)!important}.ebtn{border:1px solid var(--border);color:var(--accent)}
+.vbtn:focus-visible,.ebtn:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media(max-width:600px){.rd{grid-template-columns:1fr}.rd-b{grid-column:1;grid-row:auto}}
+details.ala{margin:.8rem 0;color:var(--dim)}details.ala summary{cursor:pointer;color:var(--accent);min-height:36px}
+.ala-w{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:.4rem 1.4rem;margin-top:.4rem}
+.ala-h{color:var(--muted);text-transform:uppercase;letter-spacing:.1em;font-size:.8rem;margin:.3rem 0}
+.ala-r{display:flex;gap:1ch;color:var(--dim);border-bottom:1px solid rgba(255,176,0,.07);padding:.15rem 0}.ala-r span{color:var(--accent);min-width:4ch}
+.dimp{color:var(--muted)!important}
+ol.steps{color:var(--dim);margin:.4rem 0 .6rem 1.4em;max-width:66ch}ol.steps li{margin:.35rem 0;line-height:1.45}ol.steps a{color:var(--accent)}
+hr.amb{border:0;border-top:1px solid var(--border);margin:1.6rem 0}
 </style>
 </head>
 
@@ -385,6 +411,10 @@ body.chaos-glitch .card-name {
     <span class="nav-sep">·</span>
     <a href="samples.html">samples</a>
     <span class="nav-sep">·</span>
+    <a href="chart/">chart</a>
+    <span class="nav-sep">·</span>
+    <a href="beat/">beat</a>
+    <span class="nav-sep">·</span>
     <a href="about.html" class="active" aria-current="page">about</a>
   </nav>
   <span class="tui-leds" aria-label="Status indicators" aria-hidden="true">
@@ -397,203 +427,64 @@ body.chaos-glitch .card-name {
 <main class="tui-main" id="main" tabindex="0" aria-label="About">
 <div class="inner">
 
-  <div class="section-label">ABOUT · NO SLEEP CASSETTE</div>
-  <div class="tui-rule" aria-hidden="true">════════════════════════════════════════════════════════════════════════</div>
+  <section class="ab" aria-label="about maps">
+    <h1 class="drip">about maps</h1>
+    <p>i read tarot &amp; I Ching out of san francisco. been doing it long enough that the decks are worn soft &amp; the Wilhelm/Baynes has a cracked spine.</p>
+    <p>before this i spent over a decade in youth development &amp; social work, which is where i learned to say the hard thing out loud &amp; sit with a mess instead of trying to fix it. that's most of how i read.</p>
+    <p>i also build things. <a href="https://github.com/nosleepcassette/augury" target="_blank" rel="noopener">augury</a>, the divination engine that draws this site's readings, is mine. i wrote it because the tools i needed didn't exist in a form i could stand to use.</p>
+    <p>i'm a trans woman with a soldering iron &amp; a 4-track, &amp; every reading goes toward rent, hormones &amp; tape.</p>
+  </section>
 
- <!-- maps -->
- <div class="about-section">
- <div class="about-h">maps</div>
- <div class="about-body">
- <p>
- i read tarot and I Ching out of san francisco. been doing it long enough that
- the decks are worn soft and the Wilhelm/Baynes has a cracked spine.
- </p>
- <p>
- before this i spent over a decade in youth development and social work. you
- learn things in that kind of work — how to say the hard thing directly, how to
- hold a mess without trying to fix it, how to hear what someone's actually asking
- instead of what they said. it changes how you read.
- </p>
- <p>
- i also build things. <a href="https://github.com/nosleepcassette/augury" target="_blank" rel="noopener">augury</a>
- — the divination engine this site runs on — is mine. i wrote it because the
- tools i needed didn't exist in a form i could stand to use.
- </p>
- </div>
- </div>
+  <section class="ab" aria-label="free">
+    <h2 class="drip">free</h2>
+    <p>three readings go up every day: a single card at 7am, a three-card spread at 9 &amp; an I Ching hexagram at noon (pacific). each one's drawn that morning &amp; written fresh.</p>
+    <p>you can also draw your own natal chart at <a href="chart/">/chart</a> or turn it into a drum beat at <a href="beat/">/beat</a>. both run on your phone &amp; your birth data never leaves it.</p>
+  </section>
 
-  <div class="tui-rule" aria-hidden="true">────────────────────────────────────────────────────────────────────────</div>
+  <section class="ab" aria-label="readings">
+    <h2 class="drip">readings</h2>
+    <div class="rds"><div class="rd"><div class="rd-h"><span class="rd-n">tier 1 · the quick hit</span> <span class="rd-p">$5</span> <span class=rd-t>· 15 minutes</span></div><div class="rd-b"><a class="vbtn" href="https://venmo.com/keaghoul?txn=pay&amp;amount=5&amp;note=tier%201%20%C2%B7%20the%20quick%20hit" target="_blank" rel="noopener">venmo $5</a><a class="ebtn" href="https://nosleepcassette.etsy.com" target="_blank" rel="noopener">etsy</a></div><p class="rd-w">what&#x27;s in your sky right now (your top 3 transits) plus one tarot card or one hexagram, in a single paragraph. a gut check before you do the thing.</p></div><div class="rd"><div class="rd-h"><span class="rd-n">tier 2 · the deep dive</span> <span class="rd-p">$12</span> <span class=rd-t>· 1 hour</span></div><div class="rd-b"><a class="vbtn" href="https://venmo.com/keaghoul?txn=pay&amp;amount=12&amp;note=tier%202%20%C2%B7%20the%20deep%20dive" target="_blank" rel="noopener">venmo $12</a><a class="ebtn" href="https://nosleepcassette.etsy.com" target="_blank" rel="noopener">etsy</a></div><p class="rd-w">sun, moon, rising, venus &amp; mars read together instead of as five horoscopes stapled to each other, your top 5 transits, &amp; a 3-card spread or a full I Ching cast pointed at the thing you actually asked. one page.</p><p class="rd-add">+$5 full natal table · +$5 I Ching &amp; tarot combo · +$3 PDF</p></div><div class="rd"><div class="rd-h"><span class="rd-n">tier 3 · the oracle report</span> <span class="rd-p">$25</span> <span class=rd-t>· 24 hours, PDF</span></div><div class="rd-b"><a class="vbtn" href="https://venmo.com/keaghoul?txn=pay&amp;amount=25&amp;note=tier%203%20%C2%B7%20the%20oracle%20report" target="_blank" rel="noopener">venmo $25</a><a class="ebtn" href="https://nosleepcassette.etsy.com" target="_blank" rel="noopener">etsy</a></div><p class="rd-w">the whole chart (every planet, house, degree &amp; retrograde), your top 10 transits, a celtic cross, an I Ching cast with where it&#x27;s headed, &amp; the month ahead. 3 to 5 pages you&#x27;ll reread.</p><p class="rd-add">+$10 weekly transit breakdown · +$15 yearly overview</p></div></div>
+    <h3 class="sub">bundles</h3>
+    <div class="rds"><div class="rd"><div class="rd-h"><span class="rd-n">new client special</span> <span class="rd-p">$10</span> <span class=rd-t>· reg. $17</span></div><div class="rd-b"><a class="vbtn" href="https://venmo.com/keaghoul?txn=pay&amp;amount=10&amp;note=new%20client%20special" target="_blank" rel="noopener">venmo $10</a><a class="ebtn" href="https://nosleepcassette.etsy.com" target="_blank" rel="noopener">etsy</a></div><p class="rd-w">first time? the deep dive with the full natal table thrown in.</p></div><div class="rd"><div class="rd-h"><span class="rd-n">crisis support</span> <span class="rd-p">$30</span> <span class=rd-t>· reg. $36</span></div><div class="rd-b"><a class="vbtn" href="https://venmo.com/keaghoul?txn=pay&amp;amount=30&amp;note=crisis%20support" target="_blank" rel="noopener">venmo $30</a><a class="ebtn" href="https://nosleepcassette.etsy.com" target="_blank" rel="noopener">etsy</a></div><p class="rd-w">three deep dives in one week for three different questions, 4-hour turnaround on each. for when it&#x27;s actually a lot (a reading isn&#x27;t a crisis line tho: in the US call or text 988).</p></div><div class="rd"><div class="rd-h"><span class="rd-n">polycule / relationship special</span> <span class="rd-p">$25</span> <span class=rd-t>· reg. $35</span></div><div class="rd-b"><a class="vbtn" href="https://venmo.com/keaghoul?txn=pay&amp;amount=25&amp;note=polycule%20/%20relationship%20special" target="_blank" rel="noopener">venmo $25</a><a class="ebtn" href="https://nosleepcassette.etsy.com" target="_blank" rel="noopener">etsy</a></div><p class="rd-w">two charts read together plus a joint reading for the connection. metamours, nesting partners, comets, whatever you are to each other. +$10 per extra chart.</p></div><div class="rd"><div class="rd-h"><span class="rd-n">saturn return special</span> <span class="rd-p">$30</span></div><div class="rd-b"><a class="vbtn" href="https://venmo.com/keaghoul?txn=pay&amp;amount=30&amp;note=saturn%20return%20special" target="_blank" rel="noopener">venmo $30</a><a class="ebtn" href="https://nosleepcassette.etsy.com" target="_blank" rel="noopener">etsy</a></div><p class="rd-w">your saturn return window around 29 (or 58): natal saturn, the exact dates, &amp; what&#x27;s getting torn down vs built.</p></div></div>
+    <details class="ala"><summary>à la carte: single cards, casts &amp; forecasts</summary><div class="ala-w"><div class="ala-g"><div class="ala-h">astrology</div><div class="ala-r"><span>$5</span>current sky snapshot</div><div class="ala-r"><span>$12</span>natal chart essentials</div><div class="ala-r"><span>$25</span>full natal chart table</div><div class="ala-r"><span>$5</span>weekly pulse</div><div class="ala-r"><span>$10</span>monthly horizon</div><div class="ala-r"><span>$20</span>yearly overview</div></div><div class="ala-g"><div class="ala-h">tarot</div><div class="ala-r"><span>$5</span>single card</div><div class="ala-r"><span>$8</span>three card, elemental cross or yes/no</div><div class="ala-r"><span>$11</span>relationship, career or celtic cross</div></div><div class="ala-g"><div class="ala-h">I Ching</div><div class="ala-r"><span>$5</span>single hexagram</div><div class="ala-r"><span>$8</span>full cast (primary, relating &amp; changing lines)</div><div class="ala-r"><span>$10</span>dual question cast</div><div class="ala-r"><span>$13</span>monthly I Ching (3 hexagrams)</div></div></div></details>
+    <p class="dimp">prices negotiable. we're all struggling. open to trades.</p>
+  </section>
 
- <!-- the site -->
- <div class="about-section">
- <div class="about-h">the site</div>
- <div class="about-body">
- <p>
- three readings go up every day. single card at 7am, three-card spread at 9am,
- I Ching at noon (PST). written fresh each day from that morning's draw — no
- templates, no recycled takes.
- </p>
- <p>
- the single card sets the undertone. the three-card spread runs that thread
- through past, present, and future. the I Ching pulls a hexagram independently
- and gives you the structural pattern underneath whatever the tarot surfaced.
- three angles, one day.
- </p>
- <p class="muted">
- daily readings are free. personal readings are below.
- </p>
- </div>
- </div>
+  <section class="ab" aria-label="how to book">
+    <h2 class="drip">booking</h2>
+    <ol class="steps">
+      <li>draw your chart at <a href="chart/">cassette.help/chart</a> &amp; copy your chart code. it's your birth data, so i read the exact chart you're looking at. (no birth time? that's fine, tick the box &amp; i'll work around it)</li>
+      <li>pay with venmo <a href="https://venmo.com/keaghoul" target="_blank" rel="noopener">@keaghoul</a> using the buttons up there, so the tier's already in the note</li>
+      <li>email the code &amp; your question to <a href="mailto:bitch@cassette.help">bitch@cassette.help</a> &amp; your reading comes back to that address</li>
+    </ol>
+    <p>rather pay with a card or apple pay? the same readings are on <a href="https://nosleepcassette.etsy.com" target="_blank" rel="noopener">etsy</a> for a little more (etsy takes a cut). paste your chart code, or just your birth date, time &amp; place, into the personalization box at checkout.</p>
+  </section>
 
-  <div class="tui-rule" aria-hidden="true">────────────────────────────────────────────────────────────────────────</div>
-
-  <!-- readings -->
-  <div class="about-section">
-    <div class="about-h">readings — what's available</div>
-    <div class="about-body">
-      <p>readings are designed to be combined. pick what fits — or start with a tier.</p>
-    </div>
-
-    <div class="section-label" style="margin-top:.7rem;">core tiers</div>
-    <div class="bundle-grid">
-      <div class="bundle-card">
-        <div class="bundle-name">tier 1 · the quick hit — <strong>$5</strong></div>
-        <div class="bundle-price">turnaround: 15 minutes</div>
-        <div class="bundle-desc">
-          current sky snapshot (top 3 transits) + your choice of single tarot card or single hexagram cast.
-          one paragraph synthesis. fast, direct, grounded in what's actually in the sky right now.
-        </div>
-      </div>
-      <div class="bundle-card">
-        <div class="bundle-name">tier 2 · the deep dive — <strong>$12</strong></div>
-        <div class="bundle-price">turnaround: 1 hour</div>
-        <div class="bundle-desc">
-          natal chart essentials (sun, moon, ascendant, venus, mars) + top 5 current transits +
-          your choice of 3-card tarot spread or I Ching full cast with changing lines.
-          1-page synthesis with actionable guidance for your question.
-          add-ons: +$5 full natal table · +$5 I Ching + tarot combo · +$3 PDF delivery.
-        </div>
-      </div>
-      <div class="bundle-card">
-        <div class="bundle-name">tier 3 · the oracle report — <strong>$25</strong></div>
-        <div class="bundle-price">turnaround: 24 hours · PDF included</div>
-        <div class="bundle-desc">
-          full natal table (all planets, houses, degrees, retrogrades) + top 10 current transits +
-          celtic cross (10 cards) + I Ching full cast with relating hexagram + monthly forecast.
-          3–5 page comprehensive report. this is the flagship — a real life audit.
-          add-ons: +$10 weekly transit breakdown · +$15 yearly overview.
-        </div>
-      </div>
-    </div>
-
-    <div class="section-label" style="margin-top:.8rem;">bundle deals</div>
-    <div class="bundle-grid">
-      <div class="bundle-card">
-        <div class="bundle-name">new client special — <strong>$10</strong> <em style="color:var(--muted);font-size:.8rem;">(reg. $17)</em></div>
-        <div class="bundle-desc">deep dive with full natal table included. strong introduction to your chart and where you are right now.</div>
-      </div>
-      <div class="bundle-card">
-        <div class="bundle-name">crisis support — <strong>$30</strong> <em style="color:var(--muted);font-size:.8rem;">(reg. $36)</em></div>
-        <div class="bundle-desc">three deep dive readings in one week, three different questions, 4-hour turnaround. for when things are actually a lot.</div>
-      </div>
-      <div class="bundle-card">
-        <div class="bundle-name">polycule / relationship special — <strong>$25</strong> <em style="color:var(--muted);font-size:.8rem;">(reg. $35)</em></div>
-        <div class="bundle-desc">natal chart analyses for two people + joint divination reading. non-hierarchical relationship dynamics fully supported. additional charts $10 each.</div>
-      </div>
-      <div class="bundle-card">
-        <div class="bundle-name">saturn return special — <strong>$30</strong></div>
-        <div class="bundle-desc">deep dive into your saturn return window — natal saturn placement, exact conjunction dates, what's being restructured, what's being built. for ages ~29–30 or ~58–60.</div>
-      </div>
-    </div>
-
-    <div class="section-label" style="margin-top:.8rem;">à la carte</div>
-    <div class="tier-table" role="table" aria-label="Individual services">
-      <div class="tier-row-head" role="row">
-        <span class="t-price" role="columnheader">price</span>
-        <span class="t-name" role="columnheader">service</span>
-        <span class="t-time" role="columnheader">type</span>
-      </div>
-      <div class="tier-entry" role="row"><span class="t-price">$5</span><span class="t-name">current sky snapshot</span><span class="t-time">astrology</span></div>
-      <div class="tier-entry" role="row"><span class="t-price">$12</span><span class="t-name">natal chart essentials</span><span class="t-time">astrology</span></div>
-      <div class="tier-entry" role="row"><span class="t-price">$25</span><span class="t-name">full natal chart table</span><span class="t-time">astrology</span></div>
-      <div class="tier-entry" role="row"><span class="t-price">$5</span><span class="t-name">weekly pulse</span><span class="t-time">astrology</span></div>
-      <div class="tier-entry" role="row"><span class="t-price">$10</span><span class="t-name">monthly horizon</span><span class="t-time">astrology</span></div>
-      <div class="tier-entry" role="row"><span class="t-price">$20</span><span class="t-name">yearly overview</span><span class="t-time">astrology</span></div>
-      <div class="tier-entry" role="row"><span class="t-price">$5</span><span class="t-name">single card</span><span class="t-time">tarot</span></div>
-      <div class="tier-entry" role="row"><span class="t-price">$8</span><span class="t-name">three card · elemental cross · yes/no</span><span class="t-time">tarot</span></div>
-      <div class="tier-entry" role="row"><span class="t-price">$11</span><span class="t-name">relationship · career · celtic cross</span><span class="t-time">tarot</span></div>
-      <div class="tier-entry" role="row"><span class="t-price">$5</span><span class="t-name">single hexagram</span><span class="t-time">I Ching</span></div>
-      <div class="tier-entry" role="row"><span class="t-price">$8</span><span class="t-name">full cast (primary + relating + changing lines)</span><span class="t-time">I Ching</span></div>
-      <div class="tier-entry" role="row"><span class="t-price">$10</span><span class="t-name">dual question cast</span><span class="t-time">I Ching</span></div>
-      <div class="tier-entry" role="row"><span class="t-price">$13</span><span class="t-name">monthly I Ching (3 hexagrams)</span><span class="t-time">I Ching</span></div>
-    </div>
-
-    <p class="about-body muted" style="margin-top:.5rem;">
-      prices negotiable. we're all struggling. open to trades.
-      birth date, time, and place needed for natal/transit work.
-    </p>
-
-    <a class="kofi-btn" href="https://ko-fi.com/nosleepcassette" target="_blank" rel="noopener">book at ko-fi.com/nosleepcassette</a>
-    <p class="intake-note">include birth date · time · place + question at checkout. delivered via email.</p>
-  </div>
-
-  <div class="tui-rule" aria-hidden="true">────────────────────────────────────────────────────────────────────────</div>
-
-  <!-- contact -->
-  <div class="about-section">
-    <div class="about-h">contact</div>
+  <section class="ab" aria-label="contact">
+    <h2 class="drip">contact</h2>
     <div class="contact-grid">
-      <div class="contact-row">
-        <span class="contact-label">email</span>
-        <span class="contact-val"><a href="mailto:bitch@cassette.help">bitch@cassette.help</a></span>
-      </div>
-      <div class="contact-row">
-        <span class="contact-label">discord</span>
-        <span class="contact-val">modest.maoist</span>
-      </div>
-
-      <div class="contact-row">
-        <span class="contact-label">ko-fi</span>
-        <span class="contact-val"><a href="https://ko-fi.com/nosleepcassette" target="_blank" rel="noopener">ko-fi.com/nosleepcassette</a></span>
-      </div>
+      <div class="contact-row"><span class="contact-label">email</span><span class="contact-val"><a href="mailto:bitch@cassette.help">bitch@cassette.help</a></span></div>
+      <div class="contact-row"><span class="contact-label">venmo</span><span class="contact-val"><a href="https://venmo.com/keaghoul" target="_blank" rel="noopener">@keaghoul</a></span></div>
+      <div class="contact-row"><span class="contact-label">etsy</span><span class="contact-val"><a href="https://nosleepcassette.etsy.com" target="_blank" rel="noopener">nosleepcassette</a></span></div>
+      <div class="contact-row"><span class="contact-label">discord</span><span class="contact-val">modest.maoist</span></div>
+      <div class="contact-row"><span class="contact-label">github</span><span class="contact-val"><a href="https://github.com/nosleepcassette" target="_blank" rel="noopener">nosleepcassette</a></span></div>
     </div>
-  </div>
+  </section>
 
-  <div class="tui-rule" aria-hidden="true">────────────────────────────────────────────────────────────────────────</div>
-
-  <!-- projects -->
-  <div class="about-section">
-    <div class="about-h">projects</div>
-    <div class="about-body">
-      <p>other things maps has built:</p>
-    </div>
+  <section class="ab" aria-label="projects">
+    <h2 class="drip">projects</h2>
     <div class="project-grid">
-      <div class="project-row">
-        <span class="project-name"><a href="https://github.com/nosleepcassette/augury" target="_blank" rel="noopener">augury</a></span>
-        <span class="project-desc">terminal divination suite — keyboard-driven TUI, scriptable CLI, full tarot and I Ching systems with the complete Wilhelm/Baynes corpus. draws this site's daily readings. pip-installable.</span>
-      </div>
-      <div class="project-row">
-        <span class="project-name"><a href="https://github.com/nosleepcassette/cartographer" target="_blank" rel="noopener">cartographer</a></span>
-        <span class="project-desc">knowledge graph for plain markdown notes. wire anything to anything with semantic predicates — supports, depends on, contradicts, relates to goal — and query the graph by structure and by feeling. nothing trapped in an app. git-native, fully local.</span>
-      </div>
-      <div class="project-row">
-        <span class="project-name"><a href="https://github.com/nosleepcassette/wireweaver" target="_blank" rel="noopener">wireweaver</a></span>
-        <span class="project-desc">breadboard and schematic diagram generator from declarative JSON. A* pathfinding wire routing with collision avoidance. the same config generates both physical (fritzing-style) and logical (IEEE) views. built for a deranged art project.</span>
-      </div>
-      <div class="project-row">
-        <span class="project-name"><a href="https://github.com/nosleepcassette/mapsOS" target="_blank" rel="noopener">mapsOS</a></span>
-        <span class="project-desc">personal OS configuration and tooling. the environment she builds everything else in.</span>
-      </div>
+      <div class="project-row"><span class="project-name"><a href="beat/">natal beat</a></span><span class="project-desc">type in a birth date, time &amp; place &amp; get a drum beat out of the chart. the zodiac is one bar of 4/4 &amp; every planet is a drum sitting where it sits in the sky. download the WAV or the MIDI.</span></div>
+      <div class="project-row"><span class="project-name"><a href="chart/">natal chart</a></span><span class="project-desc">the chart wheel i print for readings, drawn in your browser. placements, houses, aspects, a print version &amp; a PNG.</span></div>
+      <div class="project-row"><span class="project-name"><a href="https://github.com/nosleepcassette/augury" target="_blank" rel="noopener">augury</a></span><span class="project-desc">terminal divination suite: a keyboard-driven TUI &amp; a scriptable CLI with full tarot &amp; I Ching systems &amp; the complete Wilhelm/Baynes text. it draws this site's daily readings. pip-installable.</span></div>
+      <div class="project-row"><span class="project-name"><a href="https://github.com/nosleepcassette/wireweaver" target="_blank" rel="noopener">wireweaver</a></span><span class="project-desc">breadboard &amp; schematic diagrams from declarative JSON, with A* wire routing that dodges collisions. one config gives you the fritzing-style view &amp; the IEEE one. built for a deranged art project.</span></div>
+      <div class="project-row"><span class="project-name"><a href="https://github.com/nosleepcassette/cartographer" target="_blank" rel="noopener">cartographer</a></span><span class="project-desc">a knowledge graph for plain markdown notes. wire anything to anything (supports, depends on, contradicts) &amp; query it by structure or by feeling. git-native, fully local, nothing trapped in an app.</span></div>
     </div>
-    <div class="about-body" style="margin-top:.6rem;">
-      <p><a href="https://github.com/nosleepcassette" target="_blank" rel="noopener">github.com/nosleepcassette</a></p>
-    </div>
-  </div>
+  </section>
 
-  <div class="tui-rule" aria-hidden="true">════════════════════════════════════════════════════════════════════════</div>
-
-  <section class="gfm-section" aria-label="Support maps">
-    <div class="section-label">SUPPORT THE TAPE</div>
+  <hr class="amb">
+<section class="gfm-section" aria-label="Support maps">
+    <h2 class="drip">support</h2>
     <div class="gfm-wrap">
       <div class="gfm-embed" data-url="https://www.gofundme.com/f/support-needed-for-unexpected-expenses-brn6h/widget/large?sharesheet=undefined&attribution_id=sl:dc6b46c5-de6d-4f76-bb1e-5a7cd25daabb"></div>
     </div>
@@ -607,11 +498,15 @@ body.chaos-glitch .card-name {
     <span class="sep">·</span>
     <a href="samples.html">samples</a>
     <span class="sep">·</span>
+    <a href="chart/">chart</a>
+    <span class="sep">·</span>
+    <a href="beat/">beat</a>
+    <span class="sep">·</span>
     <a href="about.html">about</a>
     <span class="sep">·</span>
     <a href="feed.xml">rss</a>
     <span class="sep">·</span>
-    <a href="https://ko-fi.com/nosleepcassette" target="_blank" rel="noopener">ko-fi</a>
+    <a href="https://venmo.com/keaghoul" target="_blank" rel="noopener">venmo</a>
   </footer>
 
 </div>
@@ -629,28 +524,28 @@ body.chaos-glitch .card-name {
 </div>
 
 <div class="help-overlay" id="help-overlay" hidden role="dialog" aria-modal="true" aria-label="Keyboard shortcuts">
-  <div class="help-head">NSC — KEYBINDS &amp; COMMANDS</div>
+  <div class="help-head">NSC · KEYBINDS &amp; COMMANDS</div>
   <div class="help-section-label">NAVIGATION</div>
   <div class="help-row"><span class="key">j / k</span><span class="help-desc">scroll down / up</span></div>
   <div class="help-row"><span class="key">g / G</span><span class="help-desc">top / bottom</span></div>
   <div class="help-row"><span class="key">Esc</span><span class="help-desc">close / back</span></div>
-  <div class="help-section-label">COMMANDS — type : then command</div>
+  <div class="help-section-label">COMMANDS: type : then command</div>
   <div class="help-row"><span class="key">:today</span><span class="help-desc">go to today</span></div>
   <div class="help-row"><span class="key">:archive</span><span class="help-desc">go to archive</span></div>
   <div class="help-row"><span class="key">:samples</span><span class="help-desc">sample readings</span></div>
   <div class="help-row"><span class="key">:about</span><span class="help-desc">go to about</span></div>
-  <div class="help-section-label">THEMES — t to cycle</div>
+  <div class="help-section-label">THEMES: t to cycle</div>
   <div class="help-row"><span class="key">:theme amber</span><span class="help-desc">amber CRT (default)</span></div>
   <div class="help-row"><span class="key">:theme green</span><span class="help-desc">phosphor green</span></div>
   <div class="help-row"><span class="key">:theme trans</span><span class="help-desc">trans pride flag</span></div>
   <div class="help-row"><span class="key">:theme lesbian</span><span class="help-desc">lesbian pride flag</span></div>
-  <div class="help-section-label">FX — e to cycle</div>
+  <div class="help-section-label">FX: e to cycle</div>
   <div class="help-row"><span class="key">:fx off</span><span class="help-desc">no effects</span></div>
   <div class="help-row"><span class="key">:fx subtle</span><span class="help-desc">light scanlines</span></div>
   <div class="help-row"><span class="key">:fx crt</span><span class="help-desc">CRT (default)</span></div>
   <div class="help-row"><span class="key">:fx vhs</span><span class="help-desc">VHS + noise</span></div>
   <div class="help-row"><span class="key">:fx chaos</span><span class="help-desc">maximum damage</span></div>
-  <div class="help-row"><span class="key">:kofi</span><span class="help-desc">support the work</span></div>
+  <div class="help-row"><span class="key">:venmo</span><span class="help-desc">pay for a reading</span></div>
   <div class="help-close" id="help-close" tabindex="0" role="button" aria-label="Close help">[ close ]</div>
 </div>
 
@@ -828,7 +723,7 @@ body.chaos-glitch .card-name {
     if (cmd === 'archive') { window.location.href = 'archive.html'; return; }
     if (cmd === 'samples') { window.location.href = 'samples.html'; return; }
     if (cmd === 'about') { window.location.href = 'about.html'; return; }
-    if (cmd === 'kofi') { window.open('https://ko-fi.com/nosleepcassette', '_blank'); return; }
+    if (cmd === 'venmo') { window.open('https://venmo.com/keaghoul', '_blank'); return; }
     if (cmd === 'help') { if (helpPanel) helpPanel.hidden = false; }
     else if (cmd.indexOf('theme ') === 0) { setTheme(cmd.slice(6).trim()); }
     else if (cmd.indexOf('fx ') === 0) {
