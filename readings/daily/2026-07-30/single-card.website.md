@@ -2,22 +2,60 @@
 
 **Strength (reversed)**
 
-```
-┌─────────────────┐
-│        oo       │
-│      .(  ).     │
-│        ||       │
-│     o-/ \\-o    │
-│    /|  ^  |\\   │
-│     | /_\\ |    │
-│     | \\_/ |    │
-│      |  _  |    │
-│   /| / \\ |\\   │
-│  /_/     \\_\\  │
-│       lion      │
-│                 │
-│       VIII      │
-└─────────────────┘
+```tarot
+  '!i~i!!i!lIII;:::;;:IIl!!!lIIIIIIIIIIllll!!ii!i!i~+~~_~~~ii'
+  [f]--?[}[]]?]?-????-]??--[]-_??]???-+____-_+++-_-_~i!ii~~lt?
+  /-'^^^''^^^^'^^^''^^^^^^'~u/r1cvu1;'^^^^^'''''''''^^^''''.1}
+  f~^""""""""""""""""""""""^fh)1CXc1"""""""^^^"^^^^^^^^^^^^'}[
+  t+^"""""""""""""""""""""^"li!lII;;"""""^^"^^^^^^^^^^^^^^^']1
+  /_^""""""""""""""""""""""^^^^^^^^^^""""^^^^^^^^^^^^^^^^^^']{
+  t~^"""""""""""""""""""^"""""^"^"^^^^"""^"^^^^^"^^^^^^^^^^'[}
+  /+^"""""""^'^^'^^^""""^"""""""""^^^^"""""^^"^^^^^^^^^^^^^'[}
+  \-^"""""^^:[}(j;^"""^"""^^^""^^^^""""^"""""^^^^^^^^^^^^^^'-1
+  \?^"^^,;:lv+:iw1:^'^"""""""""^^"^^^"^^""^^^^^^^"""^^^"^"^'-1
+  t_^^i})(/mc{)[Iff:[^^"""""""""^""""""""^^^"""^^"^""^^""^"'-1
+  tl^,Q[I-f['I[l]vxCw?,'"""""""""""""""""^""^""^^^^^^^^^^^^'_1
+  1i^^~)fY+':xmbMkb#kdY-""""""""""""""""""^""""^^^^^^^^^^^^'+1
+  --^"^'!j1\0aW*pQwwZdkv:^,;;,^^"""""""",""""""^^^^^^^^^^^^'-(
+  1?^""^])|OZb#mzrj/jZ0C|t(]?}{i'^""""""""""""^^"^^^^^^^^^^'+(
+  \i^""";/fobahr\/j)-(??/wt. ^?)\,^"""""""^^^^^^^^^^^^^^^^^'+|
+  \_^"""^''|ULYmYvxv{r!iU#Ct"\?z|tI'^^"""""^""^^^^^^^^^^^^^'_|
+  |-^""""""''"'^n+jv+I:lYYJmr(zQ|_1{;^"""""""^""^^^^^^^^^^^'+|
+  /i^""""""""^"'x]wOnuuYYc1_0r[XQj fOr'"""""""""^^^^^^^^^^^'+t
+  /~^""""""""""^frMC)|f0zfl ?w?'|CC[h*-^"""""""""^^"^"^^^"^'_f
+  |]'"""""""^^^1- }Z,  ,}r1! +J_]1c0*#k~^"""""""^"^"^^^^^^^'_/
+  1]'"""^""^"^'|(  ]Xr{fnqvnzbMJI "Q#h8az'^"""^^"^^^^^^^^^^'-t
+  \+^""""""^""^f+., .iuoMqM8M8pn].XMk#Z*w1'^"^^^^^^^^^^^^^^'_t
+  ji^""""""^^"^(LQO+"~O%WO#bbpI  (MqbhaOUL}'^^^^^^^^^^^^^^^'-t
+  f_'"""^"""""^'z|~-YtLvOqaC(| ']MabaoMLnr0+'^^^^^^^^^^^^^^'?t
+  f?'"""""""""^')'  nn\|rOZp0zrvMXh#*&pvu1YL'^^^^^^^^^^^^^^'-j
+  t+^"""""""""^!X[)txwmbOYvJurqQOCh#WWWCXvupi'^^^''''''^^""^+x
+  t+^"""""""""'xwCaa#%#kqJJcYokZ0hdd#MWLXjrw/''^;~?[[}?i,'^^+j
+  /_^"""""""""":t)fQa#W*amYUZ0a*WoWMMbq//j/Ur^/Yzvcvunvcn),'~|
+  t+^""""""""""^,|/YQwwbhdCZQUpaaho#pmur~n|}uzwUnrxxuxnunYn'~(
+  j!^"""""""""""^:)z0000bqbMom#kqd0apOqvxXYULYcXvnnnuvcnnrZ:~\
+  f+^""""""""""""^;X*ab#bb##W%W#bwqqdhbJCJYUYXYzzzcvcvnrrrb!~/
+  |_^"""""""""""^)Z&*#k&%WhOM%88amkkba0YUYXYXczXJkLXvuvvnvZ"+|
+  |~^"^^^^""""""^?Z&&M##o#adMaobZhodawLJUXUUYYXYp%JzzzczvJJ.+/
+  ti',|11+^^"""""/w&&pdhqbwwaoabkbbhhhJUUYJUUYYUMMvzXvzXvvm"it
+  flIx(i+\j:'^"^'[0#hoahwqdaoo#*khWqwQUXYCCUJJZaW*mXcuXznnJc/j
+  f[x}l!!l{|];,;:"{UbcQaMmmkWpoad#hkkUXCdO00wqz?!nqdZLUXczXYZu
+  jt}ii!!!~}vYujff|zm+cLkhmhW#abO*appLY##qqoMOft/](qm0oh*aLJCc
+  xowzzc||w*JvLY_}fwOxY)nCCZZhooddwCXJJwkOvmdk0C#hQOmphakwxnkn
+  xZLmbb0kpaXXCqkhkqCdz()tZmmw0p&hLvJCmddZLka*qadZnbkpOkOXzO@n
+  tb0CYwpZqW*8b***pujv(]zuQOzCJaMMzzQphkkabwmk/nZkk0CUbbXXQMBv
+  1dQZwmUJYUzznnQbXj[]vn0UQzXZka#MYvJd*q%abkdUOpOZLUJLoUXL*88z
+  |#h*ommmkpOJLC0LOx(f\uzCcJwMWhabzvY**fOhZokqO*okwmOmUUQq#kaz
+  /#kbLnv0b0XnQqCLwkmZCXLC0Z**OLUJULbMZZ0bdpdpZzZQoaoaaaZmCXQu
+  |mQwOLJJJJXjUO0*o*&khqmmMapwpOwC0JJUvwpwZmmmwQC0JUZmdqaakqZf
+  |wOqwpdwmmQbpOqmcYYZXxzUZpkZkbzrzXUUL0wwCCUXYYUUYYYUk#%#ahot
+  /)_-{{+~+~~uCUUzuzcvncOLQOzzppxUnrxxnuvcXXcnuuuununnUCbqLY0\
+  tXxnunz0YxxrfrnuzzzczcXYcvccvr//))|fjftftt//fj/\\/ffrnpQrfY\
+  /j1(11}[}[]}}]){[1[111[{1)(){-{{]){[||/\|1}(]]??-_--?-]]-?/(
+  |!       :CuY!xrw|+QJO[-Z(-!m|/1n_{!}qf(cO]k^             l(
+  )~ .... :CCOp" 1d. QYzt-Z}?!U(0}U(0;.w- jQib,";           ~\
+  (?":,,:,;]-]+;I_-!I]_;?+-++~+,II;+_l!-il++l_~~+!!lIIII;;II[|
+  :!l!l!!llI;I!!!!li!lllIlIIII:IIIII!!lliiiii!ii!!!lII;;::;;;'
 ```
 
 *self-doubt, weakness, harshness, insecurity, anger*

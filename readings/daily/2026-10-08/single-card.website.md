@@ -2,22 +2,60 @@
 
 **Nine of Cups**
 
-```
-┌─────────────────┐
-│       NINE      │
-│                 │
-│     () () ()    │
-│     () () ()    │
-│     () () ()    │
-│                 │
-│     .-._.-.     │
-│       \_/       │
-│                 │
-│                 │
-│                 │
-│       CUPS      │
-│        09       │
-└─────────────────┘
+```tarot
+   :;llI;II;I;IIll!II;;I;;;;;!i!ii!!!lI!i!llI;l!ii~+_+~_-?--+.
+  ]v][}[]][[[]?]?-?-]]?[[[}[???+~_--__+_+++-___+-__??+i_---+C?
+  )f'^^^^^^^^^^^^^^^^^^^^^^!(|?/j{,^^^^^"^^^^^^^^^"^^""^^^^.v1
+  1j',,,,,,,,,,,,,,",",,,,":X0+pW},,,,,,,,,,,,,,,,,,,,,,,,,'x?
+  1x'",,,,,,,,,,,,,,,,",,,";+_+-?+,,,,,","",,,,",,",,,,,,,,'f-
+  )j'",,,,,,,,,,,,,,,,,,,,,,"^^^^^,,,,,,,,",,,,,,,,,",,,,,"'j-
+  (t',,,",,,,,,,,,,,,,,,,,,,,,,",,,,,,"",,",,,,,,,,"",,,,,"'j?
+  (|'",,,,,,,,,,,,,"^^^"^""''^^^^'^''^^^^^,,,,,,,,,,,,,,,""'n]
+  |\',,,,,,,^^^^^^^![1}--~IxQOCj1j_(f/)1[+,"^^""",,,,,,,,""'v[
+  1\^"^^^^^"-}}111_qa0Y|jb{hOYChp*vMCnrxYp!l~+i!:",,,,,,,,"'X[
+  [|',+}{[?+wccqkMbrU,)UMO^[z'_kM1'X~{UOk}mh0Yxcm!'^"""^",,'X[
+  )n!YXXCZq*oz!rw%p"1zvM*l^'xn+0c'^iXY#M( nc?XCp8LYzvuft+^"'X}
+  rqJbWwiC8%[~C[L*i'Ikw00;"^1ZukY^"'vQkm;^;J?Lba}mXtnYJb[,;"X1
+  tXao8q^-Zz'"mbahI''n\XO:^^-X+ZX'^'/1ux_''[wOM| in:Qo@oUufvh[
+  nuL#ZuLY0f'')WLL]?-ziYqQ((L]_khx){v"nZO1]xnUk1^.nmZaOY-/nd@?
+  nwrh\;O0Mx)(Qkz?O[\w-tqhuXw/_WWh]xxt/kpwjQ^thbn)c0bC+t1(o#q]
+  x&mMujC-dw_)0mulnjLmLu#qQnrvfQQ/]ru0XmOZpjn}akQ[0rz0vrpXwcX[
+  xaj*c|( jkYC/qU0zpX1fvXrx(1jurt//\/\tt}{cLZCwmZwJwrmCvv}%Jp_
+  rr:Ldmj/UpOwUmCzj)/1}1zYLa?/uXzu}i++-[{)YOu|j]\QddYZkdi;8*bl
+  rXcuqqmv0kbpoZ*Cf(}{(zv)0h!(ni/Yx|/t||uzOC*8aY[CUX/|pCx+d$Wl
+  1X|cQm0a8MmvMb8pn}I++?~XYwXXJzYba#*#o*bmoxYoaXLmhLbZUOp0Lbhl
+  1mbk&wzdZb*u*mmaqUt]il/*QCLQQQLJUYp8WakZMrtdbcnqkU##nwwmY{Xl
+  \vLa&OvZ\QdzWZw0Ov?[?i{d#MabQOpoakM#M8bmMv{bp/Zkk[fmOLkapaaI
+  -xLvh0jufwoUowwcU_i!i~~\%$Urrrjp$#*kk&0&BY?cw]xqp-}wZUqCd%W!
+  +jqjkMx+CqaUp0L0C_ii!?|a#kLxQU/w8M0xxfjh80_+0/Ukd?vaQcjJ#@p~
+  +zpX**ovzmpYwCCat~!-vcu(}[XpkmbbL/|vvr{L&m--L\Ydd[X0mXXw8%b~
+  !X0Q%WMpzbpcw0Ydf-xUv//L[Xffd%Q-t\/f(nCUhd-+0(Xhp-vZ*a]z#au+
+  +LCZ%8#QuapcOCLhLOU//LnCpOmQvhzYXU01-nfzp(-+O/ZoQ?Oa8d?Odpv-
+  ?Lzo#hwtnMkvmQYoMx/LCCxO$*Qmv\Y0Uz*XuQY!XL[~Z/wkX[pdom)ZbOp-
+  ]XYh*Wp-v*qxmQz8c|xxUZOdmkwZXLXuLQa0qYCj1jL\m)Ypx~ZhqCfZhCq-
+  ]CZa%&Y+UamrZmQk)tb0qmwwpYnbLZhqZLJYQYaOYjkum1Cpf~L*wYnO#rb[
+  ?Cpk*wU+YbmxOZmZ0mUYj'+YCUvk*md0x{\))UYxXmQ[w-Y*|xwkZxrkW}z{
+  +mbmdpw]cmhr0qqXwhQdQ1|cp*hqC&dapOOqpdqzuni+m[va1c0oCrjC*{x1
+  iqaCbOQ{YCCrQCw(!?{tJpbWh**LLktmwa##aCt?i!!~ZnQd|0woYtXw*(L(
+  iqomdmC]UUbx0ZbY}~u0mQUwbqdZwCLaqhZmam00/ll!0xYp{QwdYtcLb1Yf
+  :O*bqmL}JChrLhdznqpLLmJUUqQ0XzzddCCqk0bbaux]LvOb-uwam/rXZ(a(
+  :J##mqw{U0aUZCUjZZxxf0wUZ0mUb*qmbOQLqUChoqvQnv0d?LwkZ(0pm!L|
+  "zkMwkw10mk*qpqoqvu/|jLccCqJQYJczxZYvxLpMkwbafQp|mqmQ(L0L+m(
+  "cwoqhC?w*Wb&Wk*0Yc/|}fLcvzYLOUjJzJU\fQwkqMaoYpkXdppLxQwX1p1
+  ^UahpQY]hqx~Zoapbzt\f|zZ/jJtYz}YUXXL(tQ0qmZz!!?mYqmhkuZd(iX(
+  'YmMWmYzxl''|qkObO|1xurUnXL/cnCncQrLt|XUmLht'^^;!!~?cQdk}jw|
+  :mmb\-I:'^,^~ZkYkkt1\cffjXY1\XXtqZvQ1|XcJOw!^""^^^^^^l+wcwpt
+  !c+;'^"",""^!ZqqhdX1tj|xxvv/(ZnJpQYZ(}CJvhp-^""""""""^^-jjLr
+  in'",",,"""^lZcqoaCfvzxxnvLQqZfzCYwdz/Uz0MQ;"""""""""""''.1n
+  ,\^""""""""";0jrv%ffud0OUvUrrnr/}\O*kkmOm0v'""",,""""""""'1c
+  ^)^""""""""""[|)|\,!|muOh:'''''''',QnJZpbwr^""""",""^';:"'(u
+  ;j'""""""""""^'^'~tnj\(C0;","",,"""{)ttncxQx'"""""":~rXY;./n
+  "|^"""","""",,"^[Y11tfi,^",,,""""",^"":li+~l""""""']h8pQ\;/f
+  '|^""""",,"",,"",!!I,'"",,,,""""""""""""^^^""",""""IfJJut\jx
+  ;v'"",""""",,"","""",,,,,""""""""""""""""","",""""""'/|,^./X
+  Iu'^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"^^""^^^^^^^^^^^^^^^'1}'^'|n
+  lJ_?-?][[[][[??--------_+_++~~ii!iii!iiiiiiiiii!!!ii!lliilxx
+  'i~~iilI;;;IIIIl!llIIlllll!i!~~~i~~~iiiiiiiiiiiiiiiii~i~~ii,
 ```
 
 *contentment, satisfaction, pleasure, gratitude, wish fulfillment*

@@ -2,22 +2,60 @@
 
 **Four of Pentacles Reversed**
 
-```
-┌─────────────────┐
-│       FOUR      │
-│                 │
-│      [] []      │
-│      [] []      │
-│                 │
-│      .-+-.,     │
-│       \_/       │
-│                 │
-│                 │
-│                 │
-│                 │
-│    PENTACLES    │
-│        04       │
-└─────────────────┘
+```tarot
+  :?---????____+++++~++~~~+~~++~++_++_+++++++++~~~iii!i!ii!ii"
+  jt++-]}}[??]?-_____-???]]1||((|(|([??--???----?----__+++++xr
+  n_                       "l}b~Lcul'                       [n
+  n+ ..  ..    .        .. .+{Q_\Z|!  .             .     . [n
+  x~ ...                 .. '. '. ''      ..         ..     -n
+  r+   .     . .         .                .      .   ..     ~/
+  u+    ..  .    .       .        . .      .                !|
+  r~                   .      .    ..     .         .       !f
+  f_          .      .                 . .        .      .. lr
+  t}    ... .     .. .   .     ..  ..                .   .  Ij
+  |{ .             .       .       .    .                .  Ix
+  |}      ..     .                   .   .                  ;u
+  (}          .        .     .                     .        Ij
+  t1      ..    . .    .          ...          .  .     .   lj
+  1] . .      ....         ."::".                           !j
+  1-   .           .     ,|j|rt/j|" ..      .      ..   ..  !f
+  ?_ ... .              ~L\i!zj"I}Ci .      . .       ..    ~f
+  }- .        .         O[_j0{jUf,}Q                   .    ~j
+  (- ..                 zj 1ntjYl jc            .           +t
+  /-     .   .      .   'unx]II1|vY^   .        .      ..   ~\
+  /?         .      .   ^ruQY|1uQvc:                  ...   ~t
+  /] . .                'OuJCxrrzLO'    .     .. .       .  +x
+  t[   .          .     'k$oqXfmLB8~                        +r
+  ({   .           ..    lZz[tn|(8*CzJt);         ..     .  +n
+  \_   .        ..    ;)|Q*%CUdJb$$$$$$$Wpc'                ~u
+  |+     .      ..  !z&$$$*cxuLQm$%##W%8B$$m^      .        iv
+  /+     .          L$$$$kOJ/-|t[|CW8*oaaW$$}     .      .  lr
+  \+ .             :#$$@&bYi,;vJ!":[M@B&W&8$b'  .         . !n
+  (~     .   .     .w$$8&8![xJ)1Oxt'z$@@B%B$$i .   ..  .    !v
+  /~   .     .   . .wB8&MBf -Utfcv'iq%**a%$$8:  .           in
+  f~   .         . ^MB&MMB@Jc\!:!xzYJzv#&$@%)       .      .ir
+  fi     .. .   .   C$%Wo*W&Mbwqbk%n?tq@$$$8' .    .        ~f
+  |i  ..  .        ^U$$%%%8%%BBBBhpUmB$$$$WU'     ..    . . it
+  )_   .      ..  ?*$$$$$$$@$@B$$$$$$$$$$&1  .        ..  . ir
+  ji        .   . }Baakh#B$@%%%@@@B@$$@$$8;   .  '{I        ix
+  /!     .        iq##oMao#&&%$$$@B%B@$$B$Xi     /oh}     . +n
+  f!+(:.  :_:    1cqM#oMaaaao*#MW%$$B$$$B@$#r!/t^nuZ0,ii'   ~j
+  juC}l':'}Yh^ +(OXbM#aMaaaaaaao%*8%@@@@$$MjJr$%uu?vZr0z? l,+t
+  j/b+ +tf}\WI[Yn%(C&MoMaaaaaaaa%M#8%W&$$$M?X~qCCC1vWpx|m0pwq/
+  nQOvXUtwdOYCC}zO[Ukoa&##o*####%Wd#M&M@B@81abp+ZWjX&wj{*&WkW/
+  xvUkmqMCbWho*bq*})nu}Yvf//rccxCm|uJCXW%$j-qo#}QkfJZr1\JL*q*j
+  xL/z++0qLxC#WLiq\^I?[qqC01-]]?vW&@WcxMW8_+hhhkwwOJ-]{v-"/)//
+  rC+?)\Qp0U*%8&cCt^:"!h$bLf',:^-db%b!~##|'-Mo#ob*h0\]xX\zcwd)
+  ubOZodmZZQmM%kdpr}/Jnq0cLq(,"+vOQmmvf0X+~\M*aMap*0UnU0cdk*o)
+  fj||||/ttt\uJfrnjfrrpJn0)lfLv[;}pCLbYn\f\{YqLvxrnf\\(f//x/v(
+  \!        If,;(XvrtU00Z1.,uzUx,:_zUQ0tXYu? |o''''''''''.''1t
+  r!        ixi(]I^',l+(Xztc1 'xUrxU(_I;Ii[f{Un        '?c[ }|
+  r~     ..  ifttt||t/f/1-;     'I]|fxnnnzYvt~    ..  ,Uohz'{(
+  r+    ..     ':lI::'.     ...         ..            ^nmJv|j|
+  f~    ..                  ...                        '(i, {t
+  ni                                                    ;'  {\
+  x\[]????]??-]??-?--__++~i+~++~~~~~~i+~~~iiiiiiiii!iiiiiii+u(
+  .",::,::::::::;;;IIIIllII!!!!!!!iiii~~~~~~iii~~iiiiiiii!i-]'
 ```
 
 *greed, fear of loss, stagnation, overspending, rigid holding*

@@ -2,22 +2,60 @@
 
 **Page of Wands**
 
-```
-┌─────────────────┐
-│       PAGE      │
-│                 │
-│      !! !!      │
-│       page      │
-│      !! !!      │
-│                 │
-│     \\ | //     │
-│       \\|/      │
-│                 │
-│                 │
-│                 │
-│      WANDS      │
-│        11       │
-└─────────────────┘
+```tarot
+  ^+--+~~+_-?_~ii+_+__----+++__++??-??---?]]]?]]----___+~++-~^
+  f(++ii~-]}}[][[[}]]]?]?]-++_____+~++___+++++_++_?[[[}}[[]_wr
+  v~                       .. ...                       ... Ln
+  n+ ......''...........''''''''''''''... .'.  ..'''''''''' vz
+  u_ .................... ..'''''''''....l^ "+i'''''''''''' XY
+  n~ ...................!?~^.''''........Qc+Lbo: '''''''''' Yu
+  x+ .................. ,UMQ;.''''......_L#Oh8*\('.'''''''' Jv
+  /_ ............... ':l+n**1  '''....'.'")twkWWu ''''''''' Qz
+  /_ ...............|f--iIJBpx)'''...''''. 'w*M?I.'''''''''.0z
+  f+ ............  j@CI:!?zq8at.'''.''''''.'Qdp/ .''''''''' Ln
+  /_ ............imadOr)(rYQpnt,......''''''0#dQ'.''''''''' Lc
+  /? ........... ic/nXQwbbhUt\Z\........''' X#*U'..''''''''.Ov
+  j[ .........  .  .?*WhkhqU(vCn' .....'. '}po*: .''.''''''.qn
+  r? ........   .... [Lpa*kQnmwxjII" .  .(U/LaMifI..'.''''' qu
+  j- ................ :pah0f(1{jr()f/l~[Ca}+Yk#dh) ..'''''' mn
+  f? ...............'x*MkUrtuYQZmqqZZqQLLOYmWk#du)....''''' wu
+  x] '............. +B$BL(fZdkbmmmZpkZ0uumMoWq8{ .''''.'''' Ov
+  x? .............. /$BU_YhqLXuxnxjckmZjvL##wwa] '''''''''' 0n
+  j] '............' r$#[Lq#Xmmm0fjjxtzpcYUqhxbo( '''''''''' Ju
+  t] '...'.....'.'.,#$%(LbW#qxvwZv/xvxCm0d*d[kWx '''''''''' Cr
+  j[ ..........'...:W$&/ob**#J&CucJ)ucXZCqkX/cwmI.''''''''' Qj
+  /] ''''..'....''''b%Ov@qb@@pChM0\xp#hCLpJ\fmhh~.''''''''' Qn
+  |?.'''''''..''''',MWYfWbmMan0zvLLZq#o0h##+-o#Y '''''''''' Cn
+  (?.'''''''''''''.,WWdOWhOo*0*bkkh@**M8%Bh"~aWx '''''''''' Qn
+  /{ '''''''''''''.!B#|w%hZ88qLh*n!UtYaB&@h^_o#n ''''''''''.wn
+  /}.'''''''..'''' }$M0L$aZhqvZ$Mq,Xpk8$WWp'_aMu '''''''''''hr
+  t{ '''''......'' /$*Jt@om@&kzmO)XUkk&88%/ -aWj '''''''''''bf
+  |{.'''''''''.''' z$bCz$*0B%&wYkaBa;Jda&%l :b#/ ''''''''''.wj
+  ([.''''''''''''' C$wXCBMLMwU}u&hp0-:;h@m'''m#) ''''''''''.wj
+  )].''''''''..''' O$0zOWML#bQ-nYf/QYL|QBw''^pWt ''''''''''.qf
+  /}.''''''....... m&QUpM*LWQhQv&mM#p&pCUa\ "dWc ''''''''''.qr
+  t} '''''''.......pbZLb*#m%MhC/Boz-{]i|Q0[.^dMC ''''''''''.wf
+  /[ ''''''.......^owoZhhMq#oOunqbLXxuQ0-!.''w#L .'''''''''.w)
+  \] ''''''.......^hqhOMbWkqLCYY0hQLCUZ\ ...'waJ,I.''''''''.O(
+  /[ ''''''.....'.,kpOX0*8kpJYzX#OLJXuZ_    'bWpp].'..'''''.Ot
+  (} ''''''''''''.;pOh/)*aaqJUXZwqJcvzq,^}?!:mopj;..I;..'.' Z/
+  |}.''''''''''''._kYk0tbj8LCXzmlmLucYp1JvnqwboL  "/xxj~,(t\p|
+  1}.''''''''''''.:ChL0zYrWLJYUL jpu/vbut/\vkMa0^[v/}1/umv_[d[
+  ([ ..'........    jqYzuU#JUYmj]0zjj0n|/ttjxbdqQL|[}}][(vz/p{
+  /f~~+-----_+~~i+_--Qju#hq0LQMQ#LrnJb/tttt//bkO\xUYx\)1}][)k1
+  \W*ahkaaahkdkkhoM&%@MbZ1ZCUZwhbUXY0OY/fftt/poZ())\zuuvjtj{m(
+  |JncUCJCUUCUUCLLLCUYXLpqb{zvzpvQ_CjjU\///\|mhq(1(1{(zYvzzvd}
+  )Qnuxxrrrrxxf||11((|({fwcLC0JUOQrC0L\\\tfffwokJOCLLLOmQCnfd]
+  )pLJXYCmhdpmx/ttjjjxxjtYY}-nUuw)c/kCUJJZ0YYqobLYcczUOkWmvtp[
+  {QjrxnOpdkooo#&MZZwqppppMt-|kpb]~x*mQLZQCUzdbdLUXXYhW@M#bCd{
+  [QnzcczJQ0QLQJXu|||//tjxZ)_[dbq?-1(truzcfjrpwqUjxxvYcdkUzYh{
+  ?mzYCLUJUYXunxxrrJmLUUYuqx~?)fU0ZLOQJU0Zxcz0ZZLXzzcujOY|({O{
+  [bQqm0LCQLCCCLQQQwpQLQ0ZmwOJuftxQhmppdqmw00pqQQLC0OmZ*mrf\Q?
+  }0x/t//f)((frt\tjnfffjffrxvzUJvnzXuuYccurvcczJcXCzxvzznxj/O-
+  {(jpvQrCZ"/J(-!hJ(.''.,|!^^^;uO:Qp;(Q]wmIlZ0(O/a}uxZzJ! ' t]
+  1|nB/|Q-U0pQjn~BU|'''tUOd~^"^:qLtXLJiY/zZI0\kJz8+ckXuW/-l.\}
+  ]Xtc1/u?)Y/nzu(cnu}[]/fzY?][}[|x[}u|)z11Yrc\uxuXuxuzvj)n|_z\
+  .!_~~!!~i!ilII!Illi~++_?_--+++~~+_+?]+++i~li~~+~i~~i!i++++~,
 ```
 
 *exploration, enthusiasm, messages, discovery, free spirit*

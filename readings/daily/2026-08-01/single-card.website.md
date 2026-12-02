@@ -2,22 +2,60 @@
 
 **King of Cups**
 
-```
-┌─────────────────┐
-│       KING      │
-│                 │
-│      () ()      │
-│       king      │
-│      () ()      │
-│                 │
-│     .-._.-.     │
-│       \_/       │
-│                 │
-│                 │
-│                 │
-│       CUPS      │
-│        14       │
-└─────────────────┘
+```tarot
+  ^~~i!!!!!!llIIIIII;IIII;IIIII;;;;;II;;I;I;;lllIIIII;;;;;;;:'
+  f):;II;;;I;;;;;;:;;IIIll;IIIIII;;;II;;I;lI;IIIlIIIIIIllllI)/
+  j+                                                        [x
+  n_                                                        }j
+  n~                                                        ]/
+  x~                                                        }(
+  f~                                                        1(
+  /~                           ':?l"'.                      {|
+  f_                     I|/zYLwpkdqwCvf;                   )t
+  j?                     L&bMW#padp*mo&w"                   }\
+  r]                     +hbakawwqpddp&]^.                  }t
+  x[                ^;i_?-{kZnc*mU(uaa}i-]?_l,.             }j
+  r}            ':+[-~I"'' -u ]z)f)Ywm^...',l+]]!^          [u
+  r1         .!]]~;^''''^^';x~zz++YO0k} '''''''"!]}I        [u
+  t)        +Y)^'''^^^'''^+|JQah0LCXh#O|'''''''''.^(/I      ]x
+  t)       }ZXf(|-!'',_jCpW8mYmL|(X|tL*&m{,''^^''',\YL[     ?r
+  f)       {00qMb00|cbo*hbph&kmJj|)uQhcupZC_,^'^]uQ0OUu     [x
+  f{        I{[i^LW%B@oO000Qw*0zYzXC|-^;)L0*a+;vb/1[}-^     }x
+  r}            ^Z$@*ZXZwO000w#Xkabz!~{tXdhbkQ(b| '":,^'    {n
+  j}          .  jML?,^~xOqwm0oW#UrobbkdbbZq0aJ0 iZwrnOx.   {c
+  r}           !CJ?;u0wpwXt\tm#WabwWaohaadX?:/JkI IhCLU'    }c
+  n{          |ax^^,ZQff/{/Qk8*MObcxbbka*kpU(:;nm- 0pq/     }r
+  x1        .uZ+"I~\qQnr}/0B@MWM0oJ~qQQB@8M*hmOjLb;XZY-     [r
+  f)        ub{xUY//M*a*vxM8@M#WYqp~XLXWB8JChhkOq*qpLc:     [x
+  j1       !hQtdqaL|0W&#Cnm*&M#8vuax\Ocd##aqZtfQ0Jkwq0/     ]n
+  x}      'm#mrUwpzbC/Jbbpwp#8##)!wdnXqUb8%awCaCX0akqqX     [v
+  x[     :QMk8hOwqwZomppkooq&8Mp{.|Cp?(LLZMqO*hQCpwMCm-.    -v
+  r]     ?dMM%#U~!J&%$mxZZmo%B8Zz~.]Qq|1nnxUka*%*LcOmn-1-^  ~n
+  n?      ]%0Wqu:!Lh%*fC}(O88a8M0n}}(0UzQ00mLCLw*O\}}I^I|/? ~c
+  v?     .CkcMaY~:+c#*#bxnQpazqpJzxt/rYCznnurvLOQpY,':^:x1? !c
+  u+     :8LnhM?::~JoaB8*ov[U{{1({fUOmUCQOmvUXv~)@Bf)curv,_])c
+  vl     'jnQa*[:::vkUwM*M/}0kw|I''")whhahQU1[,'{W@OxtrXxOdJ[x
+  xI      -|mhh(:,,tqqzwM8fU&akv;^^^[QZkp0u,'''')M$khLZL**b0wv
+  x}1([]: t-Ldax:,:tmbfCokxm#*mI'^^'(dQXZU;'''''xdBwanuu*CQbkr
+  vZZQru/ nl0*hZ+,"]LdtO#ofmpW*;'^^'_XQw0C:''''^UOBOC[nr#kohau
+  Xqu/zn}1uIQkkJ:,,-zpfUah/dZOm^^^^'ILnCU_,-'''?QX%LJ?uu*WW&Mx
+  zwLXxcYbt,cmpnfI,]YpYO#*jwpxY'^''',ukC]'-i'''/wr*UY-nYqqhbat
+  nqqkmUu01:XZmQ0l"[ZkmYMb)mwzj''''''c*w-{f '':Jhv0jX?tCQvv0b]
+  ukbbQXYL+:v0w*Q1:xwwOZMfcwzJ!'''''.nhkuc_'''(wazYqUIOb00QCd]
+  ubdWMhqd}~zk*M&|[bbCJwWnpXfz''''''.[hpCY-''ICJqYnqr{0kXUxn0}
+  uwnvuczpkZp*##&Yzmomo#wwX(Zf.'.'',,:pmOL{..!m(fq)wLXzqnvzYm1
+  vhZvrucUCk*d%Ma0JuQL0zzarnq[^i\nrfvinm0C_,:IfbzqYJZ0ZkOzvxZ[
+  vdOXurcjtb*XX-;;".)XvqbQOqZ/Q*BoM#OXjxx)/|vb#MoM0+^^^,(c/|Q[
+  nopq0CUCXpm- '''''';!I+tj|(1?Z*qbb?]{{]_+-]]{/rnUz]''+YjUCq?
+  x#abkwpkZv1-I;;II:,",,^''^'''UMddh[.'''^^'.'.    ''':Z#Q1tm~
+  jCQZwZ0apc/tnQCr}x0urXYJCvYQvuwOak0ZQX)}jXu?[/v]/u/jUUOCzjZi
+  xX|juccvzU0QXYx?~1j1)frttjvQLj??zjjr)\ttjnt:]t/~1f)||((nnUdi
+  rhmwLYcUYUQmbbdZQUzcvzcuucUYYLcuuuuuzXCQ0LXznuvzvuruzJCcuxQl
+  \(!!l+_i[-]__?~]1][}][]---?-_]??+---]?[][11))11}}}][[}1(1)C!
+  f+   Xp/-^|m[av-U}U[-    [)^    |[f-~j xI1tz?()1          j~
+  \~   XOuuI{m}kfQL\Z|U' :YJd|   ^d}_^,0lQ~nU}!t{Z~.!       v~
+  |)III~!:-+I!l+,!i:i_+;:;?_n+,:;;i{[!;_}]?1},i{?]!!}I::;;;;Ul
+  ^l;IIIIlI!!!!li!!!!!l!ii!~~i~i!!lIIl!llIIIlii!!!!!liiiiii!i.
 ```
 
 *emotional balance, diplomacy, compassion, wisdom, steadiness*

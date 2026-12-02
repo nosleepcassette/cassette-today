@@ -2,22 +2,60 @@
 
 **Seven of Wands (reversed)**
 
-```
-┌─────────────────┐
-│      SEVEN      │
-│                 │
-│      !! !!      │
-│     !! !! !!    │
-│      !! !!      │
-│                 │
-│     \\ | //     │
-│       \\|/      │
-│                 │
-│                 │
-│                 │
-│      WANDS      │
-│        07       │
-└─────────────────┘
+```tarot
+   I~~i~iiii~+~iii!!!lIII;;;::,,,:;IlI;;;:,""^^''''^^^''^'^^^.
+   0|??????--____-???-????][[]?[[[[}}[[[]]][}}}}[[]][]?-]]]-f[
+   L-;;;;;;;;;::::::::;::;:!nzYr0Uu],,,:,,,,,,,,,,,,",,,,,,")(
+   L-;II;I;;;;;:::::;;;;;I;;)OZfZYu;:::::::,:,,::,:,,,,,,::"){
+  .0~;;;;;;;;:::::::::::::::lll!llI:::,,,,,,,,,,,,,,,,,,,,,^)[
+   C~;II;;;;;;;:::::::::::::,,,,,,,,,,,,,,,,,,,,,,,,,,,:,,,^|?
+  .J!;I;;;:,:::::::::::::::::::,::,,,,,,,,,,,,,,,,,,,,,:,,,"t~
+  ^UII;;;:})I:::::::::::::::::,::,,,,,,,,,,",,,,,,,,,,,,,:,"jI
+  :X:;;;;~jbb(^:::,::::::,:,::,,,,,,,,,""""",,"""",,",,,,::"f!
+  ,X:;II;~tfkm(,,:::::::,,,,:,,,,,,",,,"""""""""",,",,,,,::"tl
+  ^J;;;;I;,IZ%bz~,::::::,,,,:,,,,,,,,,,,"","""",",,,,",,,,:"tl
+  'LlI;;;;;:lrkpC?,,,::::::,,,,,,,,,,,,,",,,,,",,,",,",,,,,"t!
+  'Jl;;;;;;;:lrq8hv]+:,:::::::,::,,,,,,,,,,,,,,,,,,,,,,,:,,^tI
+  "U;;;;;;;;:!vvzqBad0)::::::::::,,,,,,,,,"",",,,,,,,,,,,,:"tl
+  ,X:;:;:;;;::;,'}dMW#0;:::::::::,,,,,,,,,"""",,,,,,,,,,,:,"/!
+  ;Y:;:;:;;;;;:+jLcZm#o\:,::::::,,I!l,^",,,,,,,,,,,,,,,::::,ti
+  ;Y:;;;;;;;;;"xYfbdtOMqv~,;;;:~{qM&a0f},:::,:,,,,:::::::::"n_
+  ,C;;;;;;;;;;(\]jZ/:n#@8Z|I:itbB%ZCq8$8f::::::::,,::::::;;,j-
+  ^C;;;;;;;:;t["taht|}zJ0MZU}!w$M\Ut|rm$Ml::::::::::,::::::,\}
+  ,U:;;;;;;,r?';/QntxhmYY#MpqJZ#m?xncz*W(,:::::::,::::,::::,((
+  lz,;;:;;;,XX|nuX|]~kmbhhOwbpaCtnCzYha/^::::::::::::::::::"(/
+  +n,;;:::;;;]tnYwM8Z*Oh#bztCbbp0nnkYj~;,,:,::::,::::::::::")/
+  ~v,;:;:;:;:,,""]@$@dhW0ujf/zbdMbjnvY/cf;":::,::::::::::::"){
+  !X,:;::::::::::iL#o*8pQttffU~Jahbwf]--jX|^:::::::::::::::,)?
+  iY,;;;,:l:::::::,!-*0bntffu0zC{np&pC/r/\pXi::::::::::::::,|{
+  ~X,;;;}tk+::::::::;bp0tttttzX/1[[cobdkm*o*u,:::::,::;::::"/\
+  +v,;;iU*mt,::::::,?#pntf/tt/)([[xQ%MM*M8Mh(,::::,::::::::"/)
+  ?v:Il0p#r;::::::;,xkfffftt/|}[+/ZhbWB8mWkXt^::,::::::::::,|{
+  -r::~dMhi::,::;::^uqtjftt(]}C\)mbx!p*#BodcYfl,:::::::::::,\{
+  -njOJZ&n:Ift:;;,irczfjfft)tCcno*b~:I!!L@MdQYX:"::::::::;;,t{
+  [jfM*mM_I_d%Y~,{0UrjjjjfcYcCxLho-,;;;:Im$@oZbm)",:::::;;;,n]
+  }f:?OaO:;jahp;fwnjjjfffftvZCvLnLZ]";;;YCz#$Baokj\:::;:::;,v?
+  [t,]Z8wCn1wpd\anjtfftff\UZQndf_i|bu,:!qMx)tdokbWo/,;:::::"x+
+  ]t,rd#Jm{:UQaaLrffttttfLmzrwC[?_i-qv,,[dod":?tJ*ak_,:,::;,\[
+  ]t:UMZ:;I,vOhBpwqwOzvYpQjrCZ/nYQmQ0%-:,Lda+:,,"[LO01:-!;;:}t
+  }flb@n:;!]\LwouuuvQp**CzJqmzQaXjrvv#\,:1qWu^:;;,:nZ0Y*_:;;_r
+  {/]o@};;!XZUmonnfcCj+?_l+?]]}|pv\f\ud~:ImdZ^::::]pZmqp1:::_j
+  {\fWMi;I;I]phocfQU+!|b0\I,:?!'_Ow/()YL,,Y0#Yu:::1*a0xqJx[;]f
+  {tXMw;II;?C0h*bC(::!xk*q[;}kbn!;XQ|1(b!"{QaWj;:::p&avhOOZ]?t
+  1xQbv:I;!Ljuqdk!,;;;l0w%(-Jh8h+:"Zc1(m|:!UOW],;I,cBhLC-\]:}\
+  [Xm&};I:rJ(vadb[{l;I:JbWt"!0kht^,QU))nmi!/wkm;;;,)@8C,;:::()
+  ]OhhlIIlb\(x*dk0w?:;:jdWC,,}oqLU-]kY/\Ox,!LwB(:;_j8%bi;I;:|1
+  }oMY:I;]k)(Uqhkz!l;I:]pb#XI!mqdu{"(@qC08X"|pkq:;_m#B*1lII:(t
+  (b*\:I:jq/XU-bo0,;;::Imw%f;,rhk-,;;c8B*dm,IqC#+:;~|$*dUll;}r
+  \b*?;IIvYxd):m*k;:+[]i0qM_,,?d#XII:"18kXb)^fwMt,;,iWkkz0Onfu
+  |bmI;~qaUwaLILkMjCwYxjdhWdnQpko*nnj}lk8pQ0vYkq0,;;:p*bm#QL0X
+  |*QxXUhadqqZnCmobOn)?!Yd*b]])Yq&|+xXXhW8hmOwhM#]ll!O&pnZftxz
+  /oJpZQUCzczu(cOhQ]]?+~tppq-!;tqMz!livzxXZ0JvLbWptzu08hfY]l(j
+  jaYvUXcv0hQr\nqkw)(1}]|pZa(?-1Zhb?~-fcux\||txOmMLCfLBbCjnxw/
+  xL-Cw]_ijqYYcJbo*j///\tm0axYu|OO*rCOc{!;Il!~+nJbwLZv&ddXmOzf
+  cf Q/'  ^nnY}1qZ#Uuxjjnp0#0ZX?]OZO!/r)-__]\trxLw*junapwtjYQj
+  t)Ijn_II;jc{+!XnbmqXuccd0amxnj]Cub-{jftfjnuvXX00aY/\QhpYcJYt
+  ':;:,;;:;;:,:;;II!~_--_+!;;;!i!!IlI::;;I;;;Il!i!!~ii~~!~i+-,
 ```
 
 *overwhelm, giving up, defensiveness, exhaustion, vulnerability*

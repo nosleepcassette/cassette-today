@@ -2,22 +2,60 @@
 
 **Five of Swords**
 
-```
-┌─────────────────┐
-│       FIVE      │
-│                 │
-│      <> <>      │
-│        <>       │
-│      <> <>      │
-│                 │
-│       /|\       │
-│       /_\       │
-│                 │
-│                 │
-│                 │
-│      SWORDS     │
-│        05       │
-└─────────────────┘
+```tarot
+  '+i!!!iiiii!!!lllIII;;;::::,,,,;;;;:;;::::,,;:::::::;:;;::;'
+  ~nI!i!!!!!i!i!!ii!!!!iiii-/cf\x|i!!!lII!+{\z\;IIIllIIII;;;[|
+  +r'^^^^^'''''''''''''''''",fCU|,''''"l-]_-(}"'''''''''";^,(r
+  +j'^^^^^^^'''''''''''^^^^^,~{1-:^I_]]_iI(f:''',~(un(i})tt)rx
+  +j'^^^^^^^'''''''''^''^^^^',-}{j([_i!!Iin[',!]1[__()]+!!~+)j
+  ~r'^^^^^^'''''^',|YX{):''^:\J[ii!!!ii!1u?~[[?+!ll!!!!-(1{[]j
+  ?f'^^^^^^^^''''tj)]]?p[i1({-!!i!!!i!i!1|_~!lIlII;;i?{/):'.~j
+  [f'^^^^'''^''.]axlii_Y|}-!Il!!!!!l!!l!IIIlIIII;I?n}+:'''''+x
+  [f'"'^:]}v?I!i}t[i~ii!!I;;;lllllIIIllII;;;II!_}}1}'''^^^^'_n
+  ]/.,~{11YQ\ft}+!!i!!lII;;;;I;IlllII;::;;II~})]l"'!{''^^^^'_n
+  _C?){-~-t-~!!iiillIIIIIllIIl!!!!lI;;Il!![\)_"'^^ILL])^"^^'_v
+  ]c-_+++~!iiiii!!!ii!i!iiiiiii!!!!!!!!!+zYOQ+'^^'}wuQm"^^^'+v
+  }r~+++~~iii!!i++}{jxiiii~+-]}rri!l!!!!-({]:'''^^npYp/'^^^'_u
+  )f~+++~~~ii?11?:l{t}?}ft1{}fu{~_{n1[1}-;'''''''+0aXw:'''''~v
+  (t+++++~i])_,'.+u())-;Il"'!uQv11cX[I'' '''''^^'jbbQx.^''^'!u
+  )x+_++~-\{^.''',:''''''''+1t/_:','.!{?fuJY(},'~JhLp!''''^'!n
+  1n+_++(|l''''''''''''''^/Q\i^''^'1Z0wqMqLbok(,nZZ0z'''''''ln
+  )x+_~10/.'''''''''''''',]:'''''''+U?~fpZCCLZ01pmYp-'''.'!~-n
+  {j~+~]0]''''''''''''''''''^^'''''.xr+I[ZQobdCQpLUL^''.])?!}v
+  {xi]/)l'^''''''''''''''''''''''''^|n)I!f?1Qf/0mcw1 'I]n({)[u
+  }j|Y:''^''''''''''''''''',;^',I;''-ZrY01~l{bowCnq1~{(}_;\Ljn
+  {z\l'^'''''''''''l?_[?"i-?r?~}z-.fLvw%#t]\nqmpfQZXUj!..!t~}u
+  )).'''''^''.''^_{}-+rv(?l-t-}rl'?wvcJpMbOqdp0LjdYcczQ|.''.;n
+  }}''''''',I{-~)]il!l}+I;li-(1! !OcvzXYmakakQptLpvczvvZn"''ln
+  {} '',ll}\1vx{~!i!!I:;~[|1+:''!ZqOLQUXUqobmLZ\pQvvv00nbm,'Ix
+  |c11\(j)[~~i~~~~~l!_1)[+:'''^'/8M#omUXYq&*CdjJdYLmwh%Ok8X'Ir
+  \qj?i!l~-]}}~+_+i\v/l^'''^^^^'nakq&kzzzXZhUpjbmUWW8h*MBWQ^!n
+  (1Ili?{{{[cj|?+]\0):'^^^^'^^'IhapqqkUvcvXUpjLdXvLMawqh#8&t;x
+  (1_[1-I^'(j?xz|}~'.'''^^^''^,~dMbQkqwJUzwnQxkbYzC#Z0QdaMMw!f
+  /t-I^'^^^^'''"^''''''''',!+-_)adQmWMMhwjuYrnC0CLqw00maaoWQij
+  x+'''^"^^^^^^^^''',I""_}1|/|i[hQQh$hbabmah/dqvnbkQ0q#*#wYlij
+  n~I})l'':I^'^'^~?)tzt|1iIXt0nUWp*@pxhqYQa*Ut//|xWa*pUn~'''if
+  rt/z1,iLCCbi;[(|-i+}~I:II~CbQJfrbX:xbXcqMp0f[{uChddp+ ''''~j
+  xuzfc|jo8#WpdJ/lIl!;i]r]ijdYmUrz~'idpYvOXYUJXvnxxqakC^''''~x
+  vzt[]-t)f)UBMZkX]/n?-lY\[UazCWU(}jUaoCY0JxxrxnzXnJ&&mu^'''ij
+  YB%hqm*[,,xMbC*#}{)|_;"^+tvYfjX/[x8#qOLqmczunxL0uub8dLz[,.!j
+  X%M8$WwX''|wC*ah&8#qcxYcpLp*ZUOvfz#dZmJZ*zO0XwUCcvUMwOXqwzpn
+  rJxL*qtkz(vYZdChQvvUCnnzh#0OpZYCQbqQwZJJMYzpJpQa0vcMMC0LXma/
+  fxnUhQqWu")whOh0\?1/f/Mx)mCX0UnzX#mLbLZYkmvXwJwb#JupMOQqZbm|
+  f/]\nvdhXf0CbmCr1]()\z@jxaUuz0nn0kpkhQbzZmQuc0LZk#wOowbmpJQ(
+  |/{\/ubLjbmu*UXj(11u(x$M*LxtrQvumhZqkhWZOhpwwmwkkaWW*b0JcJZ\
+  /x|urmhnJ#CUaz\]n[+\-U%m)wjt/r0nvdmmmWCrfQLLwwhoMk##ZCr(t\Q|
+  t0YQCZbbpawpkUnzLnnCCL8#0qJXYYqcu0wmmaLuvncuZvL*bdmbdQvUXcp|
+  1n))(()uCxphv////tttttmbmjfjfjrLxzddphbfft//\|v*mmmmarf//|vt
+  {)~~~~~!cQmo?!!!!!!!!lrCu)I!lI+hvuQLLww;:::;;:!bqqpqM/i~_-tf
+  1(~-]_ii+Uumc+!ii!llI!LYr(~~ii+0bnuCUpf11(\/fjnmUnzXYwXXYuX)
+  })jt]x(\zvcn|n_!![|//(r0LxnrUwuQqznChLvcxjt|(|()ZJuuZxuOX1)t
+  1/(/nd0rurLZUv-!!JuvdZ0JCLv|X0(CnCuCQ!i!lIII;;;:?Q\/mYwdcjnj
+  1\-[tmaOvnJX{+~ii~{[~~~i!l}nnv0L(zczr:IIIIIllllIIQt|XmzL([tx
+  })rQLn()/xrxurt(}_i!!i!!i_-}xCXt||Uzz+IIIIIllllIlOj)|CYtl:]x
+  1)_?~iii!l!_1fnxr/|1?~liuvvuuuuzYzZYCj:;;IIIIIII;-uX\(fnY)]x
+  (x{{}}}[[]??-?[(xXcnxfr)]]]][[]???1LLL]++_++~+~~i!itXYXULO1r
+  ^llI;;;II;I;;;;::Il!!I!iI;;;;;I;;I;li~i!!!!!IIII;I!Ili+++~i:
 ```
 
 *conflict, betrayal, self-interest, defeat, tension*

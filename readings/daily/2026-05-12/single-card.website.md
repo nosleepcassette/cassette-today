@@ -1,22 +1,60 @@
 ## the card
 **Ace of Wands (reversed)**
 
-```
-┌─────────────────┐
-│       ACE       │
-│                 │
-│        !!       │
-│                 │
-│     \\ | //     │
-│       \\|/      │
-│                 │
-│                 │
-│                 │
-│                 │
-│                 │
-│      WANDS      │
-│        01       │
-└─────────────────┘
+```tarot
+  I-?---_+~+~iiiiii~iii~ii~i~ii~~~i~~~~~~~i~~~~~iiiiiiiiiiii!^
+  u(!iii!llllIIIIIIIII!lI;;;lll!ll!!!lllllI!!!!i!!iiiiii!!!!\/
+  ui                 ;Xf!?{;                                ?n
+  xi ............... ~LZwkC[  ............................. -u
+  c- .............. I--pzmmci; ............................ +x
+  c] ............. "mwc[qpqpMov'........................... -z
+  v- ..............^+l''0wLUwwo! .......................... ?u
+  Y_ .............    . (MqC0bJ'........................... ?x
+  X- .............^?' . ,WdQkO'............................ -j
+  v+ ............ xOQ?  ^kpQ*C ....  ...................... +j
+  v- .............i|1". 'bbq*L ...._;'..................... ?n
+  v[ .............      'p*WMz    !mQc'.................... -r
+  j? ...........  . .._['ahp*n ~i;'1f!..................... ]r
+  j- ..........'{uU/ vQz"obLhj UZO}   ..................... }f
+  /_ ..........')fupCCv",*q0a} "+~]!!'..................... ]f
+  r~ ...........  IXr:;viomLk+   IZZL+ .       ............ ?r
+  xi ............. '   |mqZCd~ '~':!". .I[|(|_' ........... -j
+  u~ ............   ... |MLCq{/0q?    -r|_!~}/c~........... ?j
+  r! ............?_,... ]M0Jm\L%r-,. (X!:!nn/f)x/  ........ ?f
+  x! ........    CZw+ . ]WQChY0|UqY..0(;;vu!-U()x]~' ...... ?j
+  n~ ...... "X|{.l(['.. [#Lq*8n ',:. mvI!i]n-iIlIi]rI ..... [x
+  xi .......'vCt'    .. ?8OqhC...  . [htIIm|;;[11cl}r  .... ]n
+  x~ ........ ' .'v{I.. ?W0dW+;OU}'.. ?Ov]b/;;f(nf?f/)! ... ]v
+  f+ ........... 'CZf.. +8Qqh",uJc'... ^b/tU)[~}1?i!i1Cz'.. ?x
+  j+ ..............' .. i#0kh'  . ......}/(jvf}[}){?_l!a( . [f
+  f~ .............. ... !MOZm|"  .......'/|_l;I;Ii)(1x}Xn'. ?/
+  j+ ..............    ._&wJz1/   ..... t{:Ii1)f?l;)1}Q}\O' ?t
+  t? .............  '!!![&dx~~rI   .... f{:;[v[)k+;]x~#f}Q. ]u
+  \- ...........    tI..1&kw' ^)?.  ...."t1iIi+)c!irrLui(Y" [n
+  t] ............  :v' .}BW*L'  -};   .. .jL)][jt}}1|j[:^ur ?r
+  j_ ...........  [?(i ,~paw%-   ')}'    /c,|t]'i,'''^[uIO| -r
+  n? ..........   ri^__?][Uk&(     l|_'..[ui}(x'.'.'^".tOr. _j
+  c? ..........   !n[!:~[]j0hZ,     ,(~ilI[cf?^'':|,^"In+_f,_n
+  n- ..........   rI ;??]~1i/h}I:        .)?''''.,cx-][I''+Z)x
+  r_ ..........   i|}l:I]It\Z| ':        iu ^^'"+'.",^''^",LL|
+  r- ...........   }t:!+)invU,           'ui^'':u"''''^^"^{OX/
+  t? ....... ..... '_-_-xrvQZiIIl!-}i?{|I+{x\|rXt:^^^""""lvY{/
+  f?....... :' ....   .')BqMn;I;;:!-{C~r/-i?(Jj1/Z~,::;+/Yr'1(
+  \? ..... +CX' ....... |MQ*\    )]l;f|n??]-:i?i~hu[)uc1+^  |/
+  j? .... }L}Xx_' ..... /WmM} . ().''':x\I,",,;]YU[)\Xi  .. |/
+  j- ... ~Y+:;fu/ ..... ]%hM~ . c!''''I+[|\1}jZ){fn/[" .... ){
+  j?'.  'QcncnZXw[  ... !M8WI   -u"''')-ul";~]x.      ..... {)
+  jOmCUYCq0qzjjczQxi'''  ?(~  ^' i/}iI;[c:^+r;              1|
+  jWoawUUQzf/\||||fnXLLn/){1tXQUj}?|\/\tjt|}I;l+/zt|[?|/}+/|0\
+  fwUJYvrf//t//\|||||rvXJCZmwZZ0ZZOQOmufpqmZw0mpwmbJnZnna0mmh(
+  fJ//11)((1}{())(((((((\||tjjffjjrxqX\|Qwj(1_-}(umvu0JzQU*#*1
+  tCj\[?_~i!ll!i!~??__]}11[()j0OJrrrUOd*OJvnunrjtnXpaZahCb%h#)
+  \p0QJYUCCJYcXXzzXUXzXXUCLQJUL0QvzYowXQt/frjfrnnncZdX#UrOpcZ|
+  \/l~xut!]xnY}fxx/~+___++-_{j]-]][jf](|(_}x(+f/}jft)])1|tf]z|
+  t) }wJo!o/:r;Joj]    .(/'.^UU,tc~U~'mC&~,dhfQ}'kZlZf fxtc 1f
+  f|:m?,kvCwn)^QZ?]^  }Crb?  'pp~]k{ cu:pYIQ_wW-.kb!qn;z((q_vn
+  \LucjjzYjuXzjnuur\\(tjz0)1){fc()x({u/}tnjv)(u||zYzr{tujj\|Oc
+  ',:,:;::I;:;IIIIl!l!!!i!iiiii!i~ii!!!~!!~i~~i~~i~~~_+~~~++_:
 ```
 
 *delays, low energy, false start, hesitation, creative block*

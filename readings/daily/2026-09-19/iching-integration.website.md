@@ -45,81 +45,233 @@ this movement, through lines 4 and 5, leads you to Hexagram 39 — Hardship (蹇
 
 the single card, the Wheel of Fortune reversed, sets a stark tone for your day: things feel stuck. the gears aren't turning in your favor, or perhaps they're turning backward. there’s a sense of resistance, a feeling that external forces are working against you, or that you’re simply not moving forward. it’s frustrating, this stalled energy, this feeling of being caught in a loop that doesn't serve you. it’s a moment of waiting, not by choice, but by circumstance.
 
-```
-┌─────────────────┐
-│      .-.-.      │
-│   .-(  O  )-.   │
-│   /  ROTA   \\  │
-│   |  /-+-\\  |  │
-│   |  | X |  |   │
-│   |  \\-+-/  |  │
-│    \   O    /   │
-│     '-.__.-'    │
-│        /|\\     │
-│      /_|_\\     │
-│          |      │
-│                 │
-│        X        │
-└─────────────────┘
+```tarot
+  !~llIIII~l;;;:,Iil!!Il+!;II;::;;IIIIII;ii!!;;!l!II!:::::::,^
+  vx}-~~irrl;l~}xm0QJ];!)U(i]/r1//{+~ii-jf}]tLY1_(-!|L]{\tjnzn
+  vXUxt1]v-_vJCcUu0p}    ?Y^I!\Zm)/{?]1r]  ^:~: .:;+[YcJvLz)1n
+  zZnmqUj(.Co0ULCtZ[   .Iz[,;]/cJxt|jYYX;!fv}?-_(\J0nxzCvC(^_u
+  nbtvULLt,*U/ZzqU~.-z(}1~,::I;:-\rLxuvwQfQ)1|'t/UkpQOCYtI,:-x
+  r}fZXZULXm1UqO("  I]z|iii]+??/J"'!'iwpcCvt[,It/qp0CfY|:,:"]n
+  uu_|UpQUCf\crX-;'   -v~fkpLLpp0r. ;LJ~10Cu'^"'1Oqmu(?~][}1tx
+  xruj!/t"OCq0" '-c.  '  rCmmv0wQY\_Zz'  I(r]^'''|wpn,jti,"Ixn
+  xI ^' }!+Yt];l-mz     ,wuJntCzUzkZj.    "I}f1|':Yru}d!    +u
+  ji';i+~n/Cz-}uCCC;    .-LnC}]0YdQc^     )~:_rx};v)CCwYxXCv/r
+  f/)-l!+[(-?}v):,j|_     ?wUX{OLYt)]i   ^{|Y0qCYZvIi-)(xv_'+r
+  j{.     IiI;;~]f|]~{'   ~t-tC(-]?i"]- 1tiI;?0w}!}.        ~j
+  jl            !dv\[v\-^ ;fxUmzt|j|(fi ~+_?[\J+            ~j
+  j~           I]wfr-^;~}x "QqqO\!lIi)rl     '^             ~j
+  (;       1}~?fun"^_' I+f.]zv-a1;,::,l/-.                  ~j
+  /l     lfu-_?+I-]+Uj!I'  ._/}jxnu-,,,]u\1-^               ~x
+  /!     ,tn^,,,::(uCY||j](xzCZ0OCQ0zt~j_,/|j.            . +u
+  /~     ^|Xi,:::;i}/uJJCUzxfUOhpqvxzCCLpY/[[               _n
+  |i     .^lc{,:,I1nzv/)}}}}]{|&U){}}{1(jC0ni          ..   ~j
+  /+        +X^ItUXuLJ{111)(\/tux//(1111}]1YmC{]      ,r'   ~f
+  t~        t)10v/UwtOu(uYYXvuXkzuXYUXx|11(Wk|Q8C~:",~XC:'''it
+  f~  ;:";_xZwO|}{)J|jQOr(1{[\m#x[{1(fcCX\1zJ1[nWY]??_l_{|0,it
+  x+:~Y(jCUYkm11)1}|0YnZj}{{}/h%u}{1{[{JmOX}11{}/a)^,,::":(nXt
+  n_-Q|+\rxQk/(()1rbx}{)xXf1}(w*t}{}(cCn()QO1{{{]f#-:!,:][^+zj
+  x~ -j1jjthu)(11|hj}1{1{)nzjn0kvf|vLx}[}1}0U]]][?Z0~q-'uZ:,?j
+  n)~x/)1tCovOLZ/CZ{1fxj1{{QZJuLtZbz}{/n|}[1h((([-/W1hQ[ub("]j
+  fC![(ff)xkh#c#UpLZJWh&LzObnQo*bLUaLbdkqdXJknxCpLcM|mL0CQo-?j
+  (]I!+_|fLb|cXn{wC11xcr)(tmuL0hQv0O/fQLux\fhnxXaom*?bCmLCpt_t
+  (n{j({}?-kt}{{{xa){{}}}1rmwQYdLdq(][[}}[]fb1/|1]Yb[hc0ZOCQ{f
+  (n1t|(()}Qw}{11}Xm(}{1fCY|[}tZ(}/Uv)[}}](bf]]?-[#qmwOmqnLqvt
+  t-l~_-?}u/&X[11{}vZftCz)[}}vCkYn{}jJx{]rZt??]?-OkZdXL8t'!]}f
+  r?:I[1|({-_OY{{{{[jL0X[]?]]rO*Jx}]?[XwYUt-]]-[0*LYnLUot,:"+j
+  u];itt?~i!;;c0\](JQ))uYzxt|ffb}{(txzYuX/Ov)?|b*XrzZwJbi,:,_j
+  f?:;l-}1)/]?"[JXXM/-?-?{\rYkXYLznj/1]?xqCJuQ&*jnCXvXU?,::,_j
+  \1_??i,::1/Z],:[vQu1]?--?-]Lpc8|-_-?-{ucYzOObcJUnYU1,,:::,-t
+  |-"^;[|;:;+_}[:,,!|XLYf(}]-xMk%\?[}(twqQmZLZCLCLz]:":::::,-t
+  /'.-  U{+;:::::::;!f0q*khbwQCLZwpbbdqQ0obZJLpbJ{"^",::::,"+t
+  jnIz-'!:[nllI::IfUCCYXYULQOmOLUCCLUYXULQOZkap1";+?-!:,,"I]\/
+  rwLvj|-;')~i[/+,;II;,:::;li{uLqdpw0dokOQOQz{,_f|]+-{j?_}C!_t
+  f(xvvrurx|;  ;O--1}[)!",,,,"^"l-(rz0ZLQz)l^^!C,     "cf:{iIj
+  t}{xzzqCzYUt:.?[Y:,.;Y1-l,:::,,"^^^l[}i;!)xjCz      .I-i  Ir
+  \-.icuvzUzvr\. "' jf.+~!f?",:,,,,:))[{\t(f^.}i  ':-\UJvJI+/n
+  ti  '/0vXnuCn~'x(?tU{! "friI",,,"X('  '!]rj}: i(jzdqqX}^xL(n
+  |~ .,!?)\LLXUf\t()]!v, I""!\/,"^,w! .')/,nanJrnLZ0vuui.?Y]?v
+  \~!~!::,:;i)vLn1^~rjj;,"+,  O{i()1)i~?pXzCkttZpamxf1tvYnCJun
+  )n?'';-i''''';;^'fu1\:^"m1:(Ol;r_~?}+]QQqoji_{rr|+:/i][nqznu
+  1Zj}]_[c(!I;;I],,?{]tf-|Xi?)X+:;1][}fQ(||]i[];"^,!\Cr{}nut]n
+  }]-c1nuJUvi;;;_~_~rt((1Q1?]-[)[-I,"^";'''""''^^^''!+~~i:i+ln
+  )u{[)]](}}{??]--__?][[1{?---+[){{+[]ii--+?]]?-++__-i-?_?-i}u
+  }(c?Z;tnu-Urn!n/?C,      1^  {p{{x/:z?0/X-uc?c}!/"dX1)xz] :n
+  {I-L!c}\z+Uvn~Xj-Oi?'  -j1U" jpI urIv?w|n,ju tXtxlp)Q[Uv{I?x
+  {]"l";:ii:_-_+??_++~,,:!?+j;;i_::,_-;I]I~-??;I}[-_[lii-_+~}r
+  ,!l!!!!l!i!!ll!ilIll!!!!l!!!!I;IllII!!li!!lI!!IIIIIl;;I;;II"
 ```
 
 
 then the three-card spread gives you the psychological arc that explains this feeling. you’ve just walked away from something significant with the Eight of Cups in the past — you were disillusioned, you needed more, so you left. that takes a lot out of you. now, in the present, the Four of Swords reversed shows up, screaming for rest, but you're too restless to take it. you’re burnt out, but you feel like you *should* be doing something. you’re trying to recover, but you’re rushing it, perhaps even inviting old conflicts back in by not truly stepping away. it’s a critical moment for proper convalescence that you’re resisting. and the future? the Fool. a brand-new beginning, a leap of faith, an adventure. it’s coming. but you can’t get there from here, not like this.
 
-```
-┌─────────────────┐
-│     \  |  /     │
-│      -- * --    │
-│        .-.      │
-│       (o o)     │
-│      /|_|\\     │
-│       / \\      │
-│       /  \\__   │
-│     / cliff \\  │
-│   /_________\\  │
-│          /\\    │
-│       /  \\ ^^  │
-│          dog    │
-│        0        │
-└─────────────────┘
+```tarot
+  "+i~i!i~i!iiii~i!iii!i!i~++-+~_--?]??----_-+_+~i-+~~~~~~ii!.
+  }jl~ii~+~~++++-_~+++~~~~+++_~~~++_(/tt//t/nvunuJZ!llllllllY+
+  (('^^^^^^'''''''''''''^^'''l}}-'^'';!~+_?[}11(\m(         n?
+  |f'""""^^""""^^^^^^^^^""""'(n1u^"^^;lll!i_-[)(|Uc         j-
+  |r'"^^^^^^"""""^^^^^^""""""^;l""":li?{[]?[}1)11)J\'       f]
+  ff'^^^^^"""""^^"^^^"^^""""""^^"""~+!li+]])t?]--}]ru|i"''^;c[
+  f/'^^^^^^^^^"^^^^"^^^^"^""""""""''':~~!ijka1|0vI1+\(Xv/ccvp1
+  /\'^^^^^^^^^^^^^^^^^^^^^^"""^''^[uCOQQwk%#QfJawr;[-(?x]rjf01
+  ff'^^^^^^^^^^^^^^^^^^^^^""^'!XQp&ZXY0hW8wbqjnmaU|-:f:n?t/\Z1
+  /|'^""""^^^^^^^^^^^^^^^"^^'!XwJh*a0XmQ/]LXnJfQZoo~1+_j_f}(q\
+  /1'""^^^^^^^^^^"^"^^"^""^"10(jxtop*h!''{C}UkaJnaM/f'|?-/I|Cf
+  f{'""^^^^^"^^^"^"^^^^^^^^'{Yj()LtQkq;^";tzk&oJdaC)!'_,??I)[x
+  t}'"""^^^^^^^^^^"^^^^'',I1UY|(rw}pdL~^"^:1)[++-!'^^"^"^^"^}u
+  t['^^^^^^^^^^"^^^^'''(ZaapXf[[tCUJ]''^""^''''''^^"'"u/n}^'{X
+  /}'^^^^^^^^^^^^'''!/ZB@&mXuffuUmppqc?:'^"""""""^^"-ftQZY,'[X
+  /{'^^^^^^^^^''"_jwo##Lq*b{fYC*owpbqwdO|!''^'''^'''}ZUC)}^'[X
+  f{'^^^^^^'':[vQma0UUd)uChhkmQZUwo*hbkawpr}~+}_i[t/jLmbOf"^]X
+  j}''''''I)YZ0czddXYmdmb#ZkLZ\jZCpWaMWoQmaa*hot?*dz(\tUY+''}Y
+  f?^_?+/CwOv)]ip0hd#bpbwWo*JpvOmhq{vWZmuxQLkOZXQw#+'''''^^'}X
+  ujZ&oOZQUv;;?|uCq#B8hUxpYooaJ*ku; }havjjU0bkqqh~i^^^^^^^^'{u
+  cbU|fntuOr}[kpmUzOa8X\fCwwa*wm_'^^'-hZwzZbpXucb-'^^^^^^^"'}x
+  u[.'',:|J-l"X0bYYnUk0OXpQww0bJ'^"""'~wopMaQuuOqOi''^^^^^"')c
+  x}'"^^^'''^^:,1ZZYzphmmdpMoWWk};'^^"'^\Z*bhYzYwou[]''''""'1v
+  t1'^^^^^^^^^^^.]OWZkpmwwQokdM*ar]'^""^'iYx\pmQww0bpnft)^"'1u
+  (1'^^^^^^^^^^^^'!rpMLk*#mQ0rvbmCbv,'^^"''!?nYwqmUCZwCX{^^')n
+  \)'^^^^^^^^^^^^^'.zOYpmpmmYmQp*%WoQ|I''^^'''^^,",I!:'''"I'{x
+  |1'^^^^^^^^^^^^^'+a00hcLdaZmCmWk%#mbbx~:^"^^^^^^^^^^^''[C{(x
+  t1'^"^^^^^^^^^^^'UWoq#hcbMWZkbkqwdZuk@*}'""^^^^^"''^,]^zI!xx
+  f)'""^"^^^^^^^^^'jwWM8%*hB#wLvYW#dLvf(i^"""^^^^^')t:rn/). _r
+  ||'""""^"^^^^^"^^'"l_(pv1xwUbzXQCnI'''^""""''";l1u?)~ . '^)r
+  |('"""""^"^^^"^^^^^'' j1^,:]Q),,?t{}I'""""^]-nncul    ,_[]rr
+  \('"""""^^^^^^^^"^^^^'~XI;;+t|/-:,I?c{,^^'lf/1':.  ..ir}?\wr
+  |\'"""""^^"^^^^^^^""^^'[z:I:\lI}){~,;Qru"iju[ .  '^^'rOUOW8j
+  \\'"""""""^^^"^^"""""^^'C[:,1\^'"i/t]j|wQx]]'""+;!I,,;LvcMWj
+  j/'""""""""""^::^^"""""'}Cl-fQ['^]\tLxX%11ri,:[m(j{)l,Xx\#8r
+  t\'""""^"^^'"I/-+_,^^^^'|q[-1Z1!_i','+tqJ.:tr:+Y]!.0j+mXbB$r
+  ||'""^^+}_-]++^  l[[_ii+?UY\Yq!".',',:(jQ{/x]_m- !tCuqahhMBx
+  ||'^"![[' !_?_?I'  '^,;I:,n;UU~,:;:::;~v\xCt[}X,!c/hhhZLLq*j
+  ff+_}~' ,C0UjxzZOU+"'^'.'?z.fQ(:;;-tzvmZc0pZtn)i_-Imhqhn\ab/
+  t1^:. .:zutrnrv\1jY{))\vuz]-1UpjnZqkQqZdpzCuxjf0fi+?ijCqYq&f
+  |1.'",,;|nm0fcOZXYJOwbBk\/mhoaMhqp00OwhppqOQZwOwobZc_lIX#OOj
+  \f,I;;;I;!qoqp0CL#ahXxdYvuuunwaCvvUZOqkLYczvC0qkOXuC}z'~kCdr
+  (j;IIIIIII~CX\)/X0**ZUu)}_i!?_vW#8o%b&pxn/tm0XdCnrf[)fUlmhmr
+  )t;lIIIIII~JpaoYvuzu](czb*b#BM*BW%a%#WapkmnOWZUxj|i[(uQCXhdn
+  (tIllIIIIIli_?caBL|(nkUvnfzk%B*88%MW%#8$B8WWhpnmmYzCmXmYkpon
+  |tIlI!IIII;;:_i(0qM&pYC0k8@&%@&B%M**%M%%BB8**WW#ohdboa*#WM%x
+  tx~?\rj]-+[1fnX1[?)[-rqB%#&#B%oW&8#o%W%*h*hoM&BB$@$$BBB&*aWn
+  jmzXvjuXmwOCmzXXLCJOUYz%8MW%BWo%B@WWB@$%WWWWM$$$$$$$$8%&MM%v
+  fc[[}{||(|11{1)\((|nt\(t\\t/tt/)1tf(11(jr\{//\(|\tffjfffrrYn
+  \1   '|\O?]_w;1w'Yn|,     ,wz}j!X[+c]]U~Iu]~hI            in
+  \1     )Z  ~#i}a^0Y/I     'aC; -h_;Qu1O!:Cx;&{}]  -;      ~u
+  (/ii~++]}!i](?-|}t/r{++~~+[t\-++[||(-_1||)_[/|(-+~{]+i!ill)v
+  ':;;IllI;;llI!!lil!ii~iiiiilIIllIIIIlIIIlIl!llli~~i+-++_+++:
 ```
 
 
-```
-┌─────────────────┐
-│       FOUR      │
-│                 │
-│      <> <>      │
-│      <> <>      │
-│                 │
-│       /|\       │
-│       /_\       │
-│                 │
-│                 │
-│                 │
-│                 │
-│      SWORDS     │
-│        04       │
-└─────────────────┘
+```tarot
+  ;+~___-]]?]]-][[[]]]]?---_+~~~_-+_-+++~ii+~~++~~+~+~~++iIl,
+  n8&MB%&WZW@BZp&qb##buf~+m*C||\|tr/]????--?--????]]]]]]]?+_LI
+  t**zhq_mohB%q(f|(ObO)[  Ukzh(vYZjl                        U!
+  (Y#qOZkLq/8bZJr,zYpq((  vhCn11UX1-''''''''''''''''''''''''C~
+  (&O)zp#J*a&WhLLtQCab(t  rpr Iu_~[f(~!~~~_{r)_~~ii!]()+~_~+Z+
+  )op0W#*p#M@#mak*kbx|]f  tpx ij  (xC;     \xU'     tnY^    z?
+  }0MM#*h*a0**k*##pWaa(j  (Zv !r  u-d_     u\k;     1/w!    v[
+  (]{wak0b*hW8kd&8M#kW/f  (qz !x[[J_Jx?-I]+J/p|+~l+~v-Jfi+^ n{
+  ([ .nzvhpm8BMWB8abaMjf  {pc !x()X1jZt\ittr100/)?)rj]zJ(r! x)
+  t} -*|YjvpWB*#0OpCOMfj  [qX !j .Ljvd^   ~O/Oq'   -0j0O    j(
+  fc']%hw^_Z*$%#tQJdooxr  ?ZY.lf  /jJn    'vn{u.   ^n|c/    j|
+  f$| p&8u(8B@WBhMbmhMtn  _ZJ'If  )(cf     nj]n    '/]n(    j\
+  t%r b*pdn*$@Oa*kapb8zx  iQL'Ir  1\ct     ft]r .  '/}n(    j|
+  fWw}wu~upM$$wJ#odoOMnu  lL0,;j  {/zt     /f{r    .t}r1    j(
+  x&#hnuxzdXb$#MWb#db8uu  IZm::x  }fXf     |f)j    .\}j{    x)
+  upWm'',,j+q@MMb0bwOqux. ;Zp;"n  [rXf     \r(j     /1j{    v)
+  uwap))jXLmWBWWkwCkOpzr. :Qql'u  ]rcj     /r|j     t)r1    v(
+  nMoM*LJk*aB$#&kkhahhCx. "Lp!.u  -xXj     /n\/     t(n{    v1
+  /bqOZQJCQQZwbbdqpwbqzX' ^0k~ c. +rUt     (u/\     t\x}    c1
+  ((""^^^^^^^^^^^^^^^^"]| '0h- c' ~nX/     {ut\     ftx]    u1
+  |-                    u:'Lh? n^ ixc/     }uj|     /fx?    c)
+  t]                    !r.Qo] u" !nz\     ?vr)     |jr-    v(
+  /]                     j_0M1 j: !uY/     _vx1     |xj?    u|
+  \- ....................;XmM} f; !uX|     _Xv{     \xj-    u\
+  |)-?]?--??]]]]----???[{]XM#v.tI !vY|     ~Yz}     (xr_    n/
+  (+                      lOZz.fi lvU(     ~CU}     )ur_   .rt
+  \_                       '!  \~ IvY(     iUU?     }vn~    jf
+  /_                           |+ IYZ(     !QO?     }Xci    fj
+  \?                           (- '}ni["   ')x^     ;vn^    /f
+  (?                           +1--~xkhUj?--++-?----_-?+++~+ut
+  (-                               ?oh0xLl'                 1t
+  (-                              "J*/^'r,                  1f
+  (+       I:  .,lii~~+~~i!!I+?{1]}jQCtCaY(~^      "^,:l:   1j
+  ({::Ii?tX[wmX{wQxruJzuXzUOQaW&v/^.n|[hpOhw|{}:^_})I/jtpc^ 1j
+  (n--i!!L#jq#Ot*kLnxx/rrvxjrzJ8kZQZk^.cC;[LaObOYw1+/q*oh$x )f
+  1t]])(xhBa*&$@%&#hdmQZL0CQLUXwMB@$J.'-MhhaUmOqU0UpkW&k&$h^)f
+  (BB&%BB$$B$$@$$opkbwQQLXrvX0QoM$$d;'1/zhbw1.''ik*%Oa8bW%8aJt
+  /8#hhWW*ahkbkM#**M8&&&&&&#&%@$BB$X1CutfWOMU:,?08%%&WMhW%@@$t
+  \|::;II:,,,"",;!l!iii!!!~+-_--?!Y#q@#w%8ammUJwo&MM#MM&aM$8@\
+  {zxujttf/t(|\\)(|{})()())11()1]1/YOLCXzn(}(||)(rf/ft\\/tddWt
+  [8$$@%8%WBW888W&B&#M8#WWMW8%W#hM%qdhhkM#paMba&k&obo*kqkpdb*r
+  }WWMWWW&&&&&888%%%%BBBBBBBBBB@@BB@@@@@@@$@@$$@$$$$$$$$$$$$$f
+  1CYUUUUJCJLLLLQ00Q0O0OZ00ZZOZZOO0O0OZZmmwZ0O00OO0OZZZOOOmZbf
+  |/??---___+-_________-?---???-?-????][[[[[[[[{{{{1)))()))|Xt
+  (unvuuvvvunvvuvvccczzzczXXXXXccccnnnnnnxxxxrrrrrjjfrffffftUt
+  |-''...'.''''''''''^^^^^^^^"""",,,,,,:::::::;;;:1vt;IIIl!!rf
+  )["+_--~~ii+_---?--_-_+___+~~__++__++_---+_-__n|x(v!!i[?~'\j
+  (};vUcYUJC0LO0QQZmqqwwmwZmwOmm0ZZQ0Z0QLLQLUUCU*hJ1bXxCu)n,ff
+  |[''^"""",,,,::;;Ill!ii~~+-_-?-][]{1{{{1))))|\xzO)C1][/vqCct
+  ({IlII;;;;;;;;;;;;:,,,,,""""^^^^^''''''''.'.... (n{ ':XqbL0f
+  /Cxxrjfjfxxxxrxnxnxnurxxxrjjf/tfjxrrjjffttffrf//fnftt/xz0umf
+  |j{()11111111{{{}111))1)))))))11{}{}}}}}}}{{)111{{))))1))1U/
+  .,,;:::::::::,,,,::;;;;;;;;;;I;;;IIIIll!!!ii~~+~~+++++__--?"
 ```
 
 
-```
-┌─────────────────┐
-│      EIGHT      │
-│                 │
-│      () ()      │
-│      () ()      │
-│      () ()      │
-│      () ()      │
-│                 │
-│     .-._.-.     │
-│       \_/       │
-│                 │
-│                 │
-│       CUPS      │
-│        08       │
-└─────────────────┘
+```tarot
+  'i~_+++_???+____----_+~~+___-----_~~+~~~+____~ii!!!lI!!i~_i.
+  \Ltfffftttt\\\tttttftftffttt//\//ffttffttt//ttfjjjfjjjjjjjb+
+  fz?[[[[}][[[[[[[[][[[[[]|YXxUUUJj][[[[[[[[[[[[[[[[[[[]][]?Q+
+  fv]}[}}}}}}}[}}}}[}}}}}}[tkkJqpkr[}}}}[}}[}[}}}}}[}}[}}}[]0i
+  |U]}}}}}}}}[[}}}}}}}}}}}}fvvxuvcx{[}[}}[}[}}[[}}}[}}}[}}[]0]
+  (z]}}}}}}}}}}[}}}}}[}}}[}[[][][][}}}}[}}}}}}[}[}[}}}}[}}}]Q?
+  tu]}}}}}}}[[}}}}[}}}}}}}[}[[[}}}}}}[}}}}}}}[[[}[}}[}}}}}}]C~
+  tz]}}}}}}}}[}}}}[[}}[[}}}}[}[}}}[}}}}[}}}}[[}[}}}}}}[[}}[]Q!
+  /Y]}[}}}[}[{{{{{}}}[}}}[}}}}[}[}[}}}}}}}}[[[}}}[}}}}[}}}[]LI
+  /Y]}}}}}[)(]}\/tj){{[}}[[}}[[}}}}}}}}[}}}[}[}[[[}}[}}}}}[[ZI
+  tX]}}}}[f),(|_;'':I])}}[}}}}}}}}}[}}}[[[[[}}}[[}}}}}[[[}[[Z;
+  |Y][}}[/t.tv'+|!'})'-1[}}}}}[}}[}[}[}}[[[}}[[[[}}}[}}[[}}[L:
+  |Y]}}[]r1 zr ';:!;;.i)[[}}}[}}}}}}}}}}}[}}}[}}}[[}[[}}[}}[O:
+  |X]}}[}1x;:J|:'+)I'~(}[}}[}}}[}}[[[}[[}}[}[[[[[}[[[}}}}}}[Z:
+  |Y]}}}}[1t]!(r/)\rf(}[[[}[[}}}[}}}}}}}[[}[}}}}}}[}}}}}[[[[O;
+  |X]}}}}}[[)()))\t(}[}}[[}}[}[}}}}}[[}}[[}}[}}}[[[}}}}[[}}]OI
+  \z]}}}[}}}}[[}}[[[}}}}}}}}}}}}[[}}}[}}}}[}}}}}}}[}}[}[}}[[C:
+  (X]}}}}}}[}[[}}}[}}[}}}[[}}}}}}[}}}[[}[}[[}}[[]]][[[[[}}[[L,
+  1Y]}}[}}}[[}[}}}}}}[}[}}}}[[[}}[}}[}}}[}}[[]]1nJn|1{}[][[[Q:
+  tX]}}}[[}}[[[}}}}}}[}[}}[[[}[[}[[}}}}[[]]]{vC0d$@W0vucz1]]QI
+  fz]}}}}}}}}}}[}[}}}}[}}}}}}}}}}}}}}}}[{JCvh$$8%$$@%amb8kY{LI
+  tc]}}[[[[}}}}}}}}}}}}}[}}}}}}}}[[[[[]1p$@MB$8##@$B@8&W@BB#*l
+  fv]}}]11][}[}[}}}}}}}}}}}[}[}}[[})|/no$#LzhB#W%$@@@BkdM8W$$i
+  jv][]c#kz{[}}[}}}}}}}}}}[}}[}[}]C8B@$$8od##B@@%%@@$$$*a%%$@i
+  tu]{C$$WMb{[}}[}}}}}}}[}}}}}}[]f%$$%d0LOwpaW@$$$$$WM$@@@*@$}
+  \QbM$@B@@$d{]}]][}[}}}}}}}[}}[tM$$@wCUQQLLLQd**BBmca$$B@B@$}
+  |@$B8kcmW%@hf(Xu}][}}}[[}}[[]f%$$$%QQQQLOkLLLLCd8qqB$BBB$$@1
+  /$&B&kf|X&&BB8B8Ox|[][[]}[[}x#$$$$#QQQQQQh0LLLLZB$W$@$$@$$@}
+  |$a&*&Y|{U8&M8&a#&oU/{fu))ZoB$$$$WOQQQQQLObQLL0#$@W$$B%@$$$)
+  ($W8ppaCt)d$###fjw8@Mo#*qh8%$$$$BZQQQQQQQLbOLL*$$8W$8|~[CqW\
+  ($$8kq#bt\f0wkam||O8%BW*apvuucvZ#QQQQQQQQL*dZ*$$$a8Mb0u?_co\
+  \$$W*pdwrt(/tfjxxrYodb%$$BYncx+JoLQQQQQQL0#&@$$@&wOj\\xcLLmf
+  |@@$$8MdOQZqmwqpakp8aLk%$$$$$@khWppbpopOpOk&$$$Bkm|'''''lfZ/
+  /&#****hqdbYcCUZhkqOwk*#ohkbqdwQQJJacn0CbX8@W*abhwCLXvvvuup/
+  )p**q0ZvbbqqwZdM&&atkZZqhpdmwh[:;:!q{}hp&W$BMdZLwadxfnnxxnO|
+  (@$@$$$@8dl'I_j0#%@#WY'']Q#$$C!!i]U(|hMh$X{(1w*aWB*zUqCvxrQ(
+  uC/1/xnxjxY:''{UWdh$$$z.,nQW#Jc)?rhJdU8qo#] '\JOam()((/rnn0\
+  rpzv/[-(t{/Y:]UhUXzzzvCf-upqm*&#QCpo#wCn\vw: ]JpL)1)11111{ct
+  u$$B#8%@#ZnOQUkq(i~!!l/mX0Wx!{xuzp0Ucj(|((c0xYQh(()1111{1{v/
+  xW$$$@$WwLZk#Ucwrvbpbmw*wbaCC&WuxzxtYQrrkQch*dkCj\(()(())}c/
+  rZZaMWB8Ob@@ptZh#BM$@$$axUk@$BC\mp]irY;fc)q@nLovfZkUnjrxzqm/
+  f*qZkCXUUYZ*?tQdBBB%&%wxiuu88MZZwf|(/YCv~;Zq_jcc_k#)~!!lt&Uj
+  fdXXCULQLLMz,(/)mYzzQYX;';;jdLYvxunrnxrrjdWl.~~/zYCxjjr/Jhuv
+  tJcpaowz1vO1(|((fdpwCzxrnnnuQbwUnrUvOpO0b*j{(t|(zUzzx\txQqYz
+  jCUp*zvQZp#&kLd0Yo*abM&QYbQucppwp*wU#mznLm0ZhQbMX|}[?~[UcfYn
+  x)Ilff")qM$b];iUi?cb%$z;:izi[d*B@p!"_zl;Xq8@j'!X+)jmb*p?''{j
+  j1liltc)p#0il!l]Utq%@CllI;!n+/qBpi;l,}u'|Oa|^:"_x^'ch0\vY_)j
+  /}!~!1QXw*rl!!!;tOZmq]!!II:1dUmMf:IIIlQJZqC":;;;ZqJmhO&kZf/v
+  t)i~~+ho0d+i!!!I[0dOvllllI:1%&hZlI;;;,zM0a/":;;:vWbafz*qYv0u
+  f)~~iUWXnZfI!i!~vfqQJ;lI!I+OkncJ;:;;,iaY{QY::;:]dCv0v:uu!:j)
+  r)i!j&//rxQ]I!iv}uuvYf;Il~UOjuzwr,:,ILb?t?uv,,i0QIncU|-|,:n1
+  vj{cMU[vXXYZ\{Cfv|jurCn]1OOX)kdkoL}]LhxjYUJqc{Qb/]||(Or}1}L[
+  :++]?++~~+~+-+-~_i~ii~?+-?-++__-+]_iil!!lI;:;:,^":;:,:;liiI'
 ```
 
 

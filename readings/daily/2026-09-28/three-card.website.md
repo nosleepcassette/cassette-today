@@ -4,22 +4,60 @@ this morning, the high priestess quietly set the tone for all of this — a whis
 
 **Seven of Wands** (Past)
 
-```
-┌─────────────────┐
-│      SEVEN      │
-│                 │
-│      !! !!      │
-│     !! !! !!    │
-│      !! !!      │
-│                 │
-│     \\ | //     │
-│       \\|/      │
-│                 │
-│                 │
-│                 │
-│      WANDS      │
-│        07       │
-└─────────────────┘
+```tarot
+   I~~i~iiii~+~iii!!!lIII;;;::,,,:;IlI;;;:,""^^''''^^^''^'^^^.
+   0|??????--____-???-????][[]?[[[[}}[[[]]][}}}}[[]][]?-]]]-f[
+   L-;;;;;;;;;::::::::;::;:!nzYr0Uu],,,:,,,,,,,,,,,,",,,,,,")(
+   L-;II;I;;;;;:::::;;;;;I;;)OZfZYu;:::::::,:,,::,:,,,,,,::"){
+  .0~;;;;;;;;:::::::::::::::lll!llI:::,,,,,,,,,,,,,,,,,,,,,^)[
+   C~;II;;;;;;;:::::::::::::,,,,,,,,,,,,,,,,,,,,,,,,,,,:,,,^|?
+  .J!;I;;;:,:::::::::::::::::::,::,,,,,,,,,,,,,,,,,,,,,:,,,"t~
+  ^UII;;;:})I:::::::::::::::::,::,,,,,,,,,,",,,,,,,,,,,,,:,"jI
+  :X:;;;;~jbb(^:::,::::::,:,::,,,,,,,,,""""",,"""",,",,,,::"f!
+  ,X:;II;~tfkm(,,:::::::,,,,:,,,,,,",,,"""""""""",,",,,,,::"tl
+  ^J;;;;I;,IZ%bz~,::::::,,,,:,,,,,,,,,,,"","""",",,,,",,,,:"tl
+  'LlI;;;;;:lrkpC?,,,::::::,,,,,,,,,,,,,",,,,,",,,",,",,,,,"t!
+  'Jl;;;;;;;:lrq8hv]+:,:::::::,::,,,,,,,,,,,,,,,,,,,,,,,:,,^tI
+  "U;;;;;;;;:!vvzqBad0)::::::::::,,,,,,,,,"",",,,,,,,,,,,,:"tl
+  ,X:;:;:;;;::;,'}dMW#0;:::::::::,,,,,,,,,"""",,,,,,,,,,,:,"/!
+  ;Y:;:;:;;;;;:+jLcZm#o\:,::::::,,I!l,^",,,,,,,,,,,,,,,::::,ti
+  ;Y:;;;;;;;;;"xYfbdtOMqv~,;;;:~{qM&a0f},:::,:,,,,:::::::::"n_
+  ,C;;;;;;;;;;(\]jZ/:n#@8Z|I:itbB%ZCq8$8f::::::::,,::::::;;,j-
+  ^C;;;;;;;:;t["taht|}zJ0MZU}!w$M\Ut|rm$Ml::::::::::,::::::,\}
+  ,U:;;;;;;,r?';/QntxhmYY#MpqJZ#m?xncz*W(,:::::::,::::,::::,((
+  lz,;;:;;;,XX|nuX|]~kmbhhOwbpaCtnCzYha/^::::::::::::::::::"(/
+  +n,;;:::;;;]tnYwM8Z*Oh#bztCbbp0nnkYj~;,,:,::::,::::::::::")/
+  ~v,;:;:;:;:,,""]@$@dhW0ujf/zbdMbjnvY/cf;":::,::::::::::::"){
+  !X,:;::::::::::iL#o*8pQttffU~Jahbwf]--jX|^:::::::::::::::,)?
+  iY,;;;,:l:::::::,!-*0bntffu0zC{np&pC/r/\pXi::::::::::::::,|{
+  ~X,;;;}tk+::::::::;bp0tttttzX/1[[cobdkm*o*u,:::::,::;::::"/\
+  +v,;;iU*mt,::::::,?#pntf/tt/)([[xQ%MM*M8Mh(,::::,::::::::"/)
+  ?v:Il0p#r;::::::;,xkfffftt/|}[+/ZhbWB8mWkXt^::,::::::::::,|{
+  -r::~dMhi::,::;::^uqtjftt(]}C\)mbx!p*#BodcYfl,:::::::::::,\{
+  -njOJZ&n:Ift:;;,irczfjfft)tCcno*b~:I!!L@MdQYX:"::::::::;;,t{
+  [jfM*mM_I_d%Y~,{0UrjjjjfcYcCxLho-,;;;:Im$@oZbm)",:::::;;;,n]
+  }f:?OaO:;jahp;fwnjjjfffftvZCvLnLZ]";;;YCz#$Baokj\:::;:::;,v?
+  [t,]Z8wCn1wpd\anjtfftff\UZQndf_i|bu,:!qMx)tdokbWo/,;:::::"x+
+  ]t,rd#Jm{:UQaaLrffttttfLmzrwC[?_i-qv,,[dod":?tJ*ak_,:,::;,\[
+  ]t:UMZ:;I,vOhBpwqwOzvYpQjrCZ/nYQmQ0%-:,Lda+:,,"[LO01:-!;;:}t
+  }flb@n:;!]\LwouuuvQp**CzJqmzQaXjrvv#\,:1qWu^:;;,:nZ0Y*_:;;_r
+  {/]o@};;!XZUmonnfcCj+?_l+?]]}|pv\f\ud~:ImdZ^::::]pZmqp1:::_j
+  {\fWMi;I;I]phocfQU+!|b0\I,:?!'_Ow/()YL,,Y0#Yu:::1*a0xqJx[;]f
+  {tXMw;II;?C0h*bC(::!xk*q[;}kbn!;XQ|1(b!"{QaWj;:::p&avhOOZ]?t
+  1xQbv:I;!Ljuqdk!,;;;l0w%(-Jh8h+:"Zc1(m|:!UOW],;I,cBhLC-\]:}\
+  [Xm&};I:rJ(vadb[{l;I:JbWt"!0kht^,QU))nmi!/wkm;;;,)@8C,;:::()
+  ]OhhlIIlb\(x*dk0w?:;:jdWC,,}oqLU-]kY/\Ox,!LwB(:;_j8%bi;I;:|1
+  }oMY:I;]k)(Uqhkz!l;I:]pb#XI!mqdu{"(@qC08X"|pkq:;_m#B*1lII:(t
+  (b*\:I:jq/XU-bo0,;;::Imw%f;,rhk-,;;c8B*dm,IqC#+:;~|$*dUll;}r
+  \b*?;IIvYxd):m*k;:+[]i0qM_,,?d#XII:"18kXb)^fwMt,;,iWkkz0Onfu
+  |bmI;~qaUwaLILkMjCwYxjdhWdnQpko*nnj}lk8pQ0vYkq0,;;:p*bm#QL0X
+  |*QxXUhadqqZnCmobOn)?!Yd*b]])Yq&|+xXXhW8hmOwhM#]ll!O&pnZftxz
+  /oJpZQUCzczu(cOhQ]]?+~tppq-!;tqMz!livzxXZ0JvLbWptzu08hfY]l(j
+  jaYvUXcv0hQr\nqkw)(1}]|pZa(?-1Zhb?~-fcux\||txOmMLCfLBbCjnxw/
+  xL-Cw]_ijqYYcJbo*j///\tm0axYu|OO*rCOc{!;Il!~+nJbwLZv&ddXmOzf
+  cf Q/'  ^nnY}1qZ#Uuxjjnp0#0ZX?]OZO!/r)-__]\trxLw*junapwtjYQj
+  t)Ijn_II;jc{+!XnbmqXuccd0amxnj]Cub-{jftfjnuvXX00aY/\QhpYcJYt
+  ':;:,;;:;;:,:;;II!~_--_+!;;;!i!!IlI::;;I;;;Il!i!!~ii~~!~i+-,
 ```
 
 *defense, perseverance, conviction, courage*
@@ -28,22 +66,60 @@ you’ve been here before, standing your ground. it wasn't easy, was it? the sev
 
 **Four of Pentacles** (Present)
 
-```
-┌─────────────────┐
-│       FOUR      │
-│                 │
-│      [] []      │
-│      [] []      │
-│                 │
-│      .-+-.,     │
-│       \_/       │
-│                 │
-│                 │
-│                 │
-│                 │
-│    PENTACLES    │
-│        04       │
-└─────────────────┘
+```tarot
+  :?---????____+++++~++~~~+~~++~++_++_+++++++++~~~iii!i!ii!ii"
+  jt++-]}}[??]?-_____-???]]1||((|(|([??--???----?----__+++++xr
+  n_                       "l}b~Lcul'                       [n
+  n+ ..  ..    .        .. .+{Q_\Z|!  .             .     . [n
+  x~ ...                 .. '. '. ''      ..         ..     -n
+  r+   .     . .         .                .      .   ..     ~/
+  u+    ..  .    .       .        . .      .                !|
+  r~                   .      .    ..     .         .       !f
+  f_          .      .                 . .        .      .. lr
+  t}    ... .     .. .   .     ..  ..                .   .  Ij
+  |{ .             .       .       .    .                .  Ix
+  |}      ..     .                   .   .                  ;u
+  (}          .        .     .                     .        Ij
+  t1      ..    . .    .          ...          .  .     .   lj
+  1] . .      ....         ."::".                           !j
+  1-   .           .     ,|j|rt/j|" ..      .      ..   ..  !f
+  ?_ ... .              ~L\i!zj"I}Ci .      . .       ..    ~f
+  }- .        .         O[_j0{jUf,}Q                   .    ~j
+  (- ..                 zj 1ntjYl jc            .           +t
+  /-     .   .      .   'unx]II1|vY^   .        .      ..   ~\
+  /?         .      .   ^ruQY|1uQvc:                  ...   ~t
+  /] . .                'OuJCxrrzLO'    .     .. .       .  +x
+  t[   .          .     'k$oqXfmLB8~                        +r
+  ({   .           ..    lZz[tn|(8*CzJt);         ..     .  +n
+  \_   .        ..    ;)|Q*%CUdJb$$$$$$$Wpc'                ~u
+  |+     .      ..  !z&$$$*cxuLQm$%##W%8B$$m^      .        iv
+  /+     .          L$$$$kOJ/-|t[|CW8*oaaW$$}     .      .  lr
+  \+ .             :#$$@&bYi,;vJ!":[M@B&W&8$b'  .         . !n
+  (~     .   .     .w$$8&8![xJ)1Oxt'z$@@B%B$$i .   ..  .    !v
+  /~   .     .   . .wB8&MBf -Utfcv'iq%**a%$$8:  .           in
+  f~   .         . ^MB&MMB@Jc\!:!xzYJzv#&$@%)       .      .ir
+  fi     .. .   .   C$%Wo*W&Mbwqbk%n?tq@$$$8' .    .        ~f
+  |i  ..  .        ^U$$%%%8%%BBBBhpUmB$$$$WU'     ..    . . it
+  )_   .      ..  ?*$$$$$$$@$@B$$$$$$$$$$&1  .        ..  . ir
+  ji        .   . }Baakh#B$@%%%@@@B@$$@$$8;   .  '{I        ix
+  /!     .        iq##oMao#&&%$$$@B%B@$$B$Xi     /oh}     . +n
+  f!+(:.  :_:    1cqM#oMaaaao*#MW%$$B$$$B@$#r!/t^nuZ0,ii'   ~j
+  juC}l':'}Yh^ +(OXbM#aMaaaaaaao%*8%@@@@$$MjJr$%uu?vZr0z? l,+t
+  j/b+ +tf}\WI[Yn%(C&MoMaaaaaaaa%M#8%W&$$$M?X~qCCC1vWpx|m0pwq/
+  nQOvXUtwdOYCC}zO[Ukoa&##o*####%Wd#M&M@B@81abp+ZWjX&wj{*&WkW/
+  xvUkmqMCbWho*bq*})nu}Yvf//rccxCm|uJCXW%$j-qo#}QkfJZr1\JL*q*j
+  xL/z++0qLxC#WLiq\^I?[qqC01-]]?vW&@WcxMW8_+hhhkwwOJ-]{v-"/)//
+  rC+?)\Qp0U*%8&cCt^:"!h$bLf',:^-db%b!~##|'-Mo#ob*h0\]xX\zcwd)
+  ubOZodmZZQmM%kdpr}/Jnq0cLq(,"+vOQmmvf0X+~\M*aMap*0UnU0cdk*o)
+  fj||||/ttt\uJfrnjfrrpJn0)lfLv[;}pCLbYn\f\{YqLvxrnf\\(f//x/v(
+  \!        If,;(XvrtU00Z1.,uzUx,:_zUQ0tXYu? |o''''''''''.''1t
+  r!        ixi(]I^',l+(Xztc1 'xUrxU(_I;Ii[f{Un        '?c[ }|
+  r~     ..  ifttt||t/f/1-;     'I]|fxnnnzYvt~    ..  ,Uohz'{(
+  r+    ..     ':lI::'.     ...         ..            ^nmJv|j|
+  f~    ..                  ...                        '(i, {t
+  ni                                                    ;'  {\
+  x\[]????]??-]??-?--__++~i+~++~~~~~~i+~~~iiiiiiiii!iiiiiii+u(
+  .",::,::::::::;;;IIIIllII!!!!!!!iiii~~~~~~iii~~iiiiiiii!i-]'
 ```
 
 *security, control, conservation, stability*
@@ -52,22 +128,60 @@ now, in the present, you’re holding onto that ground. the four of pentacles is
 
 **Ace of Pentacles (reversed)** (Future)
 
-```
-┌─────────────────┐
-│       ACE       │
-│                 │
-│        []       │
-│                 │
-│      .-+-.,     │
-│       \_/       │
-│                 │
-│                 │
-│                 │
-│                 │
-│                 │
-│    PENTACLES    │
-│        01       │
-└─────────────────┘
+```tarot
+  ,]-?]????--??]--__++~~ii~~~~~~~~~i~~i~~~i~~~~~~~~~+~~~iiii!'
+  tb+-?---?-??][[[[[}[}}]]{[[[[[[[[]][]][[[[[][[[[]][]][[[[[z)
+  tm                      .                                 )|
+  \m .......'....'......'....................'............. 1|
+  |m ................................................'..... }/
+  \O ......'............................................... [t
+  fw ...................................................... ]r
+  fw ...........'.......................................... -f
+  t0 ...............................................'...... _x
+  \0 ...     ...................   .''^^''.   ............. ~u
+  /Q .'"i-?}-l:' ...........'" 'I-})|///\((}-!^  .......... iv
+  /m?[zq/!li~!-}]: .'....... i1|\/\|)1}}1)(///\1~. .........lu
+  |wt(}C\      .:{1.....'. ,/t|\1-I,"'-('",I_1t\\j~ ....... !u
+  |U;+__......... ?\..... +u}f);^^""";uz-^""^',[x1f( ...... ix
+  \X '  ........'. Xi .. iX-vi''^^^^'/_;c^^^^^^':u{j| ..... ~u
+  /m(\\:'''  '"... U[ ..'Y+zi:}?-??-(X_~vr_?_+?{;^J~Ci..... +c
+  /p|[Ut|1-rt[+/^ +O".. iz?j':)r/]i~U+ii!U-!]tx(;'{j)f '..' -c
+  fQu{^'. +c;~t}'!O~ .. -u{/'"'"i11v(''''[Y11i^'^^_c?x  ... ?c
+  rzJ'    [O/1/i|x: ....:J~z'"""^'-U))_+1{X['^"""'t)jtI"  . [u
+  nz01.++' '!l^ X| ..... j(t('"""^u!l|nx|llc,"""'+ziC+jX  . [x
+  zv|L-fu!?(/jn/w1 .....  n1nflI:|U1[l^^!{)Xt'^^[n-cI|Z!  . [x
+  n0x!'^?Y/?l;l;"/r'   ."-1x?{]?]fr([~;,^'"~-,-/\(x:.c~  .. [r
+  jmX+}{bU'.';l'  0)i_?[]~'       '"l?}??]--jv\(t] 'C~  ... [j
+  fvwz):UC" irfvI1|~I"'           I-    .'^(vfmZ' ,Zt  .... }x
+  /h0.. ;uf]ltmLvr!              .IjuXjrt-~)r/c- !m|  ..... [r
+  |QL' . '_())),."{r'             ,,iC_,''. .^",_X}  ...... }x
+  \|[u)^'~!', l!:. }t  ^?]iI,'.     ^I .^;!~+-??[~  ....... [r
+  /1 InXn}f?|:~,(''1XrU)+!l~_???-~!:"?-?})}-~I,^.  ........ ]r
+  /[;Cj!/_?ruc|1fjv|':xU!      .':i++]?~!".     .....'..... ]\
+  /}xL)\,  '+1t//{"  ,ffr ......          ................. ])
+  /|\z|_^ ..     ,~-l,_xl....'............................. ]f
+  \f^ux]}:.   :!|"}txY]^ .................................. }n
+  \t '}/)(}-+]fx1:'"jc..................................... ]u
+  (f . ^l_?]{[?j|cuvf"..................................... [v
+  1r ...   .   ',::^ ......................  .............. -t
+  1j ............  ....'............... ^''i!,",'.......... ?/
+  1r ..................................(dZLMqkdbmX" ..... . ?t
+  -f ..'.............................'u$#@%ZhhbM8BU, ...^I^:?(
+  ~| .. .. ....................^,.. 'z%%%Z]I!:!Lb%@m_.  ^Zz|](
+  {ni "t^,-;jv'      .':  . .' |1  ~u8B&%f.  '[}L8W$wI;!v%%JO|
+  }bw{/vcbh|XkY[[{f;+Yi":[x[[XYpL-\k$B%BMf(\-|{]Q*W$@*W&$@@$$/
+  }B8*##&8Wh8*&#8WBW88akk#M&&@B88%B%@%W%WY(1i:^!pB@@BBB@%B$B$/
+  }@8W#BmmdXzdB$$@8MmM$B88WMW%#8%88&&8W%&n,,,,'Iq%B*W%@B%@BB@/
+  )pvCh@fzvpOLW%$%uj\Q8&*dp&#&B&B#&BB%W@%#x;"!|t*o#o8*L00*W@B\
+  1qxZw&W8q%WaUv88m1oqMJUwq8#h#&M#M8M8W%B%an-z8M%MoW&kfcv|O*B/
+  (%wpQJUmb#YopZzmwZL#bqbZXxjt|xnufxrYQL0C0(~}\QbmZQXJJqdOkwbf
+  \%bh0CUaoMphdzxzXowpCzdQj)/\}(|{1/f}zzlII;II_|mQvYzvnpmMBMMf
+  \%M8pm0oMWho*mZXm8k#buZmczfctuXnnXLcQqj}+__-1Ymd0YYLOp*o*po(
+  )vfzz()xvc|vYux1()1)/vnnjruuf/x}/vxvnxx1ff{-{fxfn\1nnxjxujC(
+  r[|cb!U[:/"bw1I  l~..pvfjcw/!~Wf!Yl+a(~]vQz[w-(tb^ YU1?Zfrf(
+  xxn^zzUv]["qO1{"fYw( dr^ vm]i_pfOc '*[;r;~hJq;^[o;~ZL??z(kU{
+  Xz|?{\]tr/[\/t|]/1Z/]j)-?/f(\)f-/f?}x)f(_-xt\j\(nfjvvjjunxd{
+  ,ii+~i~i!i~ii!+-+___-_+__~ii~~i+~~++!~~~~~ii~~~+i~~++__++_?"
 ```
 
 *missed chance, poor planning, scarcity, instability*
