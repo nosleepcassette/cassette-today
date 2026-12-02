@@ -906,7 +906,8 @@ body.chaos-glitch .card-name {
       var raw = lines[i];
       var t = raw.trim();
       // ── code fence toggle ──────────────────────────────────────────────────
-      if (t.indexOf('```') === 0) {
+      // open on any ``` line; close only on a bare ``` (art lines may start with backticks)
+      if (inCode ? t === '```' : t.indexOf('```') === 0) {
         if (!inCode) {
           closeList(); closeParagraph();
           inCode = true; codeBuf = []; codeLang = t.slice(3).trim();
