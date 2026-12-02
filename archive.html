@@ -287,6 +287,32 @@ body.chaos-glitch .card-name {
 .reading-body em { color: var(--dim); font-style: normal; }
 .reading-body hr { border: none; border-top: 1px solid rgba(255,176,0,.10); margin: 1rem 0; }
 .reading-body h3 { color: var(--muted); font-size: 12px; letter-spacing: .15em; text-transform: uppercase; margin: 1rem 0 .3rem; }
+/* card art: imagewalker renders, 64 wide. line-height 1.2 keeps the card's proportions
+   (imagewalker assumes a cell twice as tall as wide); font shrinks to fit, never above 14px */
+.reading-body .card-fit {
+  container-type: inline-size; margin: 1rem 0; padding: .75rem 1rem;
+  background: var(--glow2); border: 1px solid var(--border); border-radius: 4px;
+}
+.reading-body .card-art {
+  margin: 0; font-family: 'Courier New', monospace; font-weight: 700; white-space: pre;
+  line-height: 1.2; letter-spacing: 0; color: var(--accent); text-shadow: 0 0 6px var(--glow);
+  font-size: min(14px, calc(100cqw / (var(--n, 64) * .6))); overflow: hidden;
+}
+.reading-body .hexagram-art {
+  font-family: 'Courier New', monospace;
+  font-size: clamp(11px, 1.1vw, 14px);
+  line-height: 1.6;
+  color: var(--accent);
+  text-shadow: 0 0 8px var(--glow);
+  white-space: pre;
+  background: var(--glow2);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: .75rem 1.25rem;
+  margin: 1rem 0;
+  overflow-x: auto;
+  letter-spacing: .02em;
+}
 .reading-body ul { padding-left: 1.5ch; margin-bottom: 1rem; }
 .reading-body li { margin-bottom: .3rem; }
 .slot-missing { color: var(--muted); font-size: .85rem; font-style: italic; padding: .2rem 0; }
@@ -686,10 +712,28 @@ body.chaos-glitch .card-name {
 
   function mdToHtml(md) {
     var lines = md.split('\n'), html = [], inList = false, inParagraph = false;
+    var inCode = false, codeBuf = [], codeLang = '';
     function closeList() { if (inList) { html.push('</ul>'); inList = false; } }
     function closeParagraph() { if (inParagraph) { html.push('</p>'); inParagraph = false; } }
+    function esc(s) { return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+    // same fence rules as index.html: ```tarot = card art sized to the column, other fences = art blocks
+    function codeBlock(buf, lang) {
+      if (lang === 'tarot') {
+        var n = 0; buf.forEach(function (l) { if (l.length > n) n = l.length; });
+        return '<div class="card-fit"><pre class="card-art" style="--n:' + n + '">' + esc(buf.join('\n')) + '</pre></div>';
+      }
+      return '<pre class="hexagram-art">' + esc(buf.join('\n')) + '</pre>';
+    }
     for (var i = 0; i < lines.length; i++) {
-      var t = lines[i].trim();
+      var raw = lines[i];
+      var t = raw.trim();
+      // open on any ``` line; close only on a bare ``` (art lines may start with backticks)
+      if (inCode ? t === '```' : t.indexOf('```') === 0) {
+        if (!inCode) { closeList(); closeParagraph(); inCode = true; codeBuf = []; codeLang = t.slice(3).trim(); }
+        else { html.push(codeBlock(codeBuf, codeLang)); inCode = false; codeBuf = []; }
+        continue;
+      }
+      if (inCode) { codeBuf.push(raw); continue; }
       if (t === '---') { closeList(); closeParagraph(); html.push('<hr>'); continue; }
       var hm = t.match(/^#{2,3}\s+(.+)/);
       if (hm) { closeList(); closeParagraph(); html.push('<h3>' + inlineFormat(hm[1]) + '</h3>'); continue; }
@@ -703,6 +747,7 @@ body.chaos-glitch .card-name {
       if (!inParagraph) { html.push('<p>' + inlineFormat(t)); inParagraph = true; }
       else html.push('<br>' + inlineFormat(t));
     }
+    if (inCode) html.push(codeBlock(codeBuf, codeLang));
     closeList(); closeParagraph();
     return html.join('\n');
   }
