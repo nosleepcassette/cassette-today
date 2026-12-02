@@ -1,35 +1,9 @@
 /* app.js (chart page): form -> chart -> wheel + tables + chart code + get-it-read block.
    No network calls except this site's own files. */
 {
-/* ---------- pay + shop settings: edit these, nothing else needs touching ----------
-   venmo: the username without the @. Empty = Venmo buttons fall back to ko-fi.
-   etsy: one listing URL per tier/bundle id. Empty = the button opens the shop front. */
-const PAY = {
-  venmo: "keaghoul",
-  kofi: "https://ko-fi.com/nosleepcassette",
-  shop: "https://nosleepcassette.etsy.com",
-  email: "bitch@cassette.help",
-  etsy: { t1: "", t2: "", t3: "", newclient: "", crisis: "", poly: "", saturn: "" },
-};
-// same copy and prices as about.html
-const TIERS = [
-  { id: "t1", name: "tier 1 · the quick hit", price: 5, time: "15 minutes",
-    what: "Current sky snapshot (top 3 transits) plus a single tarot card or a single hexagram. One paragraph, fast and direct." },
-  { id: "t2", name: "tier 2 · the deep dive", price: 12, time: "1 hour",
-    what: "Natal essentials (Sun, Moon, Ascendant, Venus, Mars), top 5 current transits, and a 3-card spread or a full I Ching cast. A 1-page synthesis for your question. Add-ons: +$5 full natal table, +$5 I Ching and tarot combo, +$3 PDF." },
-  { id: "t3", name: "tier 3 · the oracle report", price: 25, time: "24 hours, PDF",
-    what: "Full natal table, top 10 transits, Celtic cross, I Ching with relating hexagram, and a monthly forecast. 3 to 5 pages. Add-ons: +$10 weekly transit breakdown, +$15 yearly overview." },
-];
-const BUNDLES = [
-  { id: "newclient", name: "new client special", price: 10, time: "reg. $17",
-    what: "A deep dive with the full natal table included. A strong introduction to your chart and where you are right now." },
-  { id: "crisis", name: "crisis support", price: 30, time: "reg. $36",
-    what: "Three deep dives in one week, three different questions, 4-hour turnaround. For when things are actually a lot." },
-  { id: "poly", name: "polycule / relationship special", price: 25, time: "reg. $35",
-    what: "Natal analyses for two people plus a joint divination reading. Additional charts $10 each (send one code per person)." },
-  { id: "saturn", name: "saturn return special", price: 30, time: "",
-    what: "Your Saturn return window: natal Saturn, exact conjunction dates, what's being restructured and what's being built." },
-];
+/* ---------- pay settings + reading menu come from ../menu.js (generated from
+   natal-beats/about/menu.py, the same source as the about page) ---------- */
+const PAY = MENU.pay, TIERS = MENU.tiers, BUNDLES = MENU.bundles;
 
 const $ = id => document.getElementById(id), esc = BF.esc, W = WHEEL;
 let CH = null, F = null, LOOK = "dark";
@@ -83,15 +57,15 @@ function render(f) {
 
 /* ---------- get it read: pay buttons + prefilled email ---------- */
 function venmoUrl(t) {
-  if (!PAY.venmo) return PAY.kofi;
+  if (!PAY.venmo) return PAY.shop;
   const note = `${t.name} (${(F && F.name) || "chart"})`;
   return `https://venmo.com/${encodeURIComponent(PAY.venmo)}?txn=pay&amount=${t.price}&note=${encodeURIComponent(note)}`;
 }
 function payButtons() {
   const row = t => `<div class="tier"><div><span class="nm">${esc(t.name)}</span> · <span class="pr">$${t.price}</span>${t.time ? ` <span class="tt">· ${esc(t.time)}</span>` : ""}</div>
-    <div class="row"><a class="btn sm" href="${esc(venmoUrl(t))}" target="_blank" rel="noopener">${PAY.venmo ? "Venmo" : "ko-fi"} $${t.price}</a><a class="btn ghost sm" href="${esc(PAY.etsy[t.id] || PAY.shop)}" target="_blank" rel="noopener">Etsy</a></div>
+    <div class="row"><a class="btn sm" href="${esc(venmoUrl(t))}" target="_blank" rel="noopener">${PAY.venmo ? "Venmo" : "Etsy"} $${t.price}</a><a class="btn ghost sm" href="${esc(PAY.etsy[t.id] || PAY.shop)}" target="_blank" rel="noopener">Etsy</a></div>
     <p>${esc(t.what)}</p></div>`;
-  $("paywith").textContent = PAY.venmo ? "Venmo" : "ko-fi";
+  $("paywith").textContent = PAY.venmo ? "Venmo" : "Etsy";
   $("tiers").innerHTML = TIERS.map(row).join(""); $("bundles").innerHTML = BUNDLES.map(row).join("");
   const body = `Tier: \nPaid as (name on the payment): \nMy question: \n\nChart code:\n${$("code").value}\n`;
   $("mail").href = `mailto:${PAY.email}?subject=${encodeURIComponent("reading: " + ((F && F.name) || "my chart"))}&body=${encodeURIComponent(body)}`;
