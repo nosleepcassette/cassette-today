@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T20:08:00Z",
+  "updated": "2026-12-03T15:09:16Z",
   "dates": {
     "2026-11-17": {
       "single-card": "The Fool (reversed)",
@@ -2387,6 +2387,9 @@
       "single-card": "Ace of Pentacles, reversed",
       "three-card": "Nine of Pentacles · The Lovers · Five of Pentacles (reversed) · #8%MWB8Y)tQakqjaBB## · dJU?nQ|8b(jkwU###pJmvZCLdbzZ/\n  +%MMk8d",
       "iching-integration": "Nourishing"
+    },
+    "2026-12-03": {
+      "single-card": "Wheel of Fortune"
     }
   }
 }
