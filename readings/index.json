@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T15:09:16Z",
+  "updated": "2026-12-03T17:05:31Z",
   "dates": {
     "2026-11-17": {
       "single-card": "The Fool (reversed)",
@@ -2389,7 +2389,8 @@
       "iching-integration": "Nourishing"
     },
     "2026-12-03": {
-      "single-card": "Wheel of Fortune"
+      "single-card": "Wheel of Fortune",
+      "three-card": "Ace of Cups reversed · The World · The Hanged Man"
     }
   }
 }
