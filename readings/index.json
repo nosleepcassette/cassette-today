@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T02:12:14Z",
+  "updated": "2026-12-07T02:20:46Z",
   "dates": {
     "2026-11-17": {
       "single-card": "The Fool (reversed)",
@@ -2399,7 +2399,8 @@
     },
     "2026-12-06": {
       "single-card": "The Empress, reversed",
-      "three-card": "Ten of Swords · Seven of Cups · Four of Wands"
+      "three-card": "Ten of Swords · Seven of Cups · Four of Wands",
+      "iching-integration": "Increasing"
     }
   }
 }
