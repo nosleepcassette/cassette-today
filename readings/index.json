@@ -1,17 +1,41 @@
 {
-  "updated": "2026-12-22T11:42:50Z",
+  "updated": "2026-12-23T19:33:23Z",
   "dates": {
     "2026-05-26": {
-      "single-card": "",
-      "three-card": "",
-      "iching-integration": "",
+      "single-card": "Four of Cups",
+      "three-card": "Four of Swords · King of Wands · Page of Wands",
+      "iching-integration": "Without Falsehood (#25)",
       "tags": []
     },
     "2026-05-27": {
-      "single-card": "",
-      "three-card": "",
-      "iching-integration": "",
+      "single-card": "The Tower",
+      "three-card": "The Emperor · Queen of Pentacles (reversed) · Five of Swords",
+      "iching-integration": "Contention (#6)",
       "tags": []
+    },
+    "2026-12-23": {
+      "single-card": "Five of Wands (reversed)",
+      "three-card": "The Devil · The Star (reversed) · The Moon",
+      "iching-integration": "Proceeding Humbly (#57)",
+      "tags": [
+        "Five of Wands (reversed)",
+        "The Devil",
+        "The Star (reversed)",
+        "The Moon",
+        "Proceeding Humbly (#57"
+      ]
+    },
+    "2026-12-22": {
+      "single-card": "The World",
+      "three-card": "Temperance · Queen of Pentacles · Nine of Swords",
+      "iching-integration": "Great Strength (#34)",
+      "tags": [
+        "The World",
+        "Temperance",
+        "Queen of Pentacles",
+        "Nine of Swords",
+        "Great Strength (#34"
+      ]
     },
     "2026-12-21": {
       "single-card": "Strength (upright)",
@@ -27,14 +51,160 @@
         "16 Delight · line 2 → 40 Relief"
       ]
     },
+    "2026-12-20": {
+      "single-card": "The Empress",
+      "three-card": "Death (reversed) · The Tower · Ace of Cups",
+      "iching-integration": "Exhausting (#47)",
+      "tags": [
+        "The Empress",
+        "Death (reversed)",
+        "The Tower",
+        "Ace of Cups",
+        "Exhausting (#47"
+      ]
+    },
+    "2026-12-19": {
+      "single-card": "Page of Cups",
+      "three-card": "King of Swords (reversed) · The High Priestess · Nine of Swords",
+      "iching-integration": "Little Accumulation (#9)",
+      "tags": [
+        "Page of Cups",
+        "King of Swords (reversed)",
+        "The High Priestess",
+        "Nine of Swords",
+        "Little Accumulation (#9"
+      ]
+    },
+    "2026-12-18": {
+      "single-card": "The Hermit",
+      "three-card": "Seven of Wands · The Moon · Ace of Swords (reversed)",
+      "iching-integration": "Abolishing The Old (#49)",
+      "tags": [
+        "The Hermit",
+        "Seven of Wands",
+        "The Moon",
+        "Ace of Swords (reversed)",
+        "Abolishing The Old (#49"
+      ]
+    },
+    "2026-12-17": {
+      "single-card": "Five of Cups",
+      "three-card": "Nine of Cups · The Moon · The Emperor",
+      "iching-integration": "Initiating (#1)",
+      "tags": [
+        "Five of Cups",
+        "Nine of Cups",
+        "The Moon",
+        "The Emperor",
+        "Initiating (#1"
+      ]
+    },
+    "2026-12-16": {
+      "single-card": "Seven of Swords",
+      "three-card": "Six of Pentacles (reversed) · Queen of Pentacles · Seven of Cups",
+      "iching-integration": "Fulfillment (#10)",
+      "tags": [
+        "Seven of Swords",
+        "Six of Pentacles (reversed)",
+        "Queen of Pentacles",
+        "Seven of Cups",
+        "Fulfillment (#10"
+      ]
+    },
+    "2026-12-15": {
+      "single-card": "Six of Wands",
+      "three-card": "Seven of Swords (reversed) · The World · Eight of Pentacles",
+      "iching-integration": "Growing Upward (#46)",
+      "tags": [
+        "Six of Wands",
+        "Seven of Swords (reversed)",
+        "The World",
+        "Eight of Pentacles",
+        "Growing Upward (#46"
+      ]
+    },
+    "2026-12-14": {
+      "single-card": "Seven of Pentacles (reversed)",
+      "three-card": "Page of Swords (reversed) · The Hierophant · King of Cups (reversed)",
+      "iching-integration": "Growing Upward (#46)",
+      "tags": [
+        "Seven of Pentacles (reversed)",
+        "Page of Swords (reversed)",
+        "The Hierophant",
+        "King of Cups (reversed)",
+        "Growing Upward (#46"
+      ]
+    },
+    "2026-12-13": {
+      "single-card": "The Fool (reversed)",
+      "three-card": "Six of Swords · Knight of Cups (reversed) · Ace of Wands (reversed)",
+      "iching-integration": "Nourishing (#27)",
+      "tags": [
+        "The Fool (reversed)",
+        "Six of Swords",
+        "Knight of Cups (reversed)",
+        "Ace of Wands (reversed)",
+        "Nourishing (#27"
+      ]
+    },
+    "2026-12-12": {
+      "single-card": "Page of Wands (reversed)",
+      "three-card": "Ten of Wands (reversed) · Eight of Cups · The Emperor (reversed)",
+      "iching-integration": "Without Falsehood (#25)",
+      "tags": [
+        "Page of Wands (reversed)",
+        "Ten of Wands (reversed)",
+        "Eight of Cups",
+        "The Emperor (reversed)",
+        "Without Falsehood (#25"
+      ]
+    },
+    "2026-12-11": {
+      "single-card": "Nine of Cups",
+      "three-card": "Five of Pentacles · Ten of Wands (reversed) · Six of Wands (reversed)",
+      "iching-integration": "Growing Upward (#46)",
+      "tags": [
+        "Nine of Cups",
+        "Five of Pentacles",
+        "Ten of Wands (reversed)",
+        "Six of Wands (reversed)",
+        "Growing Upward (#46"
+      ]
+    },
+    "2026-12-09": {
+      "single-card": "Justice",
+      "three-card": "The Emperor · Eight of Cups (reversed) · Ten of Wands",
+      "iching-integration": "Taking Action (#51)",
+      "tags": [
+        "Justice",
+        "The Emperor",
+        "Eight of Cups (reversed)",
+        "Ten of Wands",
+        "Taking Action (#51"
+      ]
+    },
+    "2026-12-08": {
+      "single-card": "Five of Pentacles (reversed)",
+      "three-card": "Eight of Cups · Justice · Queen of Swords",
+      "iching-integration": "Little Accumulation (#9)",
+      "tags": [
+        "Five of Pentacles (reversed)",
+        "Eight of Cups",
+        "Justice",
+        "Queen of Swords",
+        "Little Accumulation (#9"
+      ]
+    },
     "2026-12-07": {
       "single-card": "Wheel of Fortune, reversed",
       "three-card": "The Devil · Page of Pentacles · The High Priestess",
+      "iching-integration": "Innermost Sincerity (#61)",
       "tags": [
         "Wheel of Fortune, reversed",
         "The Devil",
         "Page of Pentacles",
-        "The High Priestess"
+        "The High Priestess",
+        "Innermost Sincerity (#61"
       ]
     },
     "2026-12-06": {
@@ -52,11 +222,13 @@
     "2026-12-04": {
       "single-card": "The Tower (reversed)",
       "three-card": "the high priestess · the magician · queen of pentacles",
+      "iching-integration": "Establishing The New (#50)",
       "tags": [
         "The Tower (reversed)",
         "the high priestess",
         "the magician",
-        "queen of pentacles"
+        "queen of pentacles",
+        "Establishing The New (#50"
       ]
     },
     "2026-12-03": {
@@ -132,27 +304,33 @@
     },
     "2026-11-23": {
       "single-card": "Seven of Pentacles",
-      "three-card": "The Hanged Man — past · Four of Pentacles — present · The Hierophant — future"
+      "three-card": "The Hanged Man — past · Four of Pentacles — present · The Hierophant — future",
+      "iching-integration": "Falling Away (#23)"
     },
     "2026-11-22": {
       "single-card": "Queen of Swords",
-      "three-card": "The Chariot · Five of Swords · The World"
+      "three-card": "The Chariot · Five of Swords · The World",
+      "iching-integration": "Dispersing (#59)"
     },
     "2026-11-21": {
       "single-card": "Page of Cups",
-      "three-card": "Past — The Lovers (reversed) · Present — Seven of Wands (reversed) · Future — Four of Pentacles (reversed)"
+      "three-card": "Past — The Lovers (reversed) · Present — Seven of Wands (reversed) · Future — Four of Pentacles (reversed)",
+      "iching-integration": "Childhood (#4)"
     },
     "2026-11-20": {
       "single-card": "Ten of Wands",
-      "three-card": "Nine of Cups · Knight of Cups · Six of Cups, reversed"
+      "three-card": "Nine of Cups · Knight of Cups · Six of Cups, reversed",
+      "iching-integration": "Keeping Still (#52)"
     },
     "2026-11-19": {
       "single-card": "Six of Pentacles",
-      "three-card": "past — knight of wands · present — seven of pentacles · future — temperance"
+      "three-card": "past — knight of wands · present — seven of pentacles · future — temperance",
+      "iching-integration": "Without Falsehood (#25)"
     },
     "2026-11-18": {
       "single-card": "Three of Swords (reversed)",
-      "three-card": "Seven of Swords, reversed · Three of Cups · The Chariot"
+      "three-card": "Seven of Swords, reversed · Three of Cups · The Chariot",
+      "iching-integration": "Falling Away (#23)"
     },
     "2026-11-17": {
       "single-card": "The Fool (reversed)",
@@ -755,11 +933,15 @@
       ]
     },
     "2026-09-28": {
+      "single-card": "The High Priestess",
       "three-card": "Seven of Wands · Four of Pentacles · Ace of Pentacles (reversed)",
+      "iching-integration": "Keeping Still (#52)",
       "tags": [
         "Seven of Wands",
         "Four of Pentacles",
-        "Ace of Pentacles (reversed)"
+        "Ace of Pentacles (reversed)",
+        "The High Priestess",
+        "Keeping Still (#52"
       ]
     },
     "2026-09-27": {
@@ -786,6 +968,30 @@
         "Nourishing"
       ]
     },
+    "2026-09-25": {
+      "single-card": "Seven of Pentacles",
+      "three-card": "The Magician · Three of Swords · Ace of Swords (reversed)",
+      "iching-integration": "Abolishing The Old (#49)",
+      "tags": [
+        "Seven of Pentacles",
+        "The Magician",
+        "Three of Swords",
+        "Ace of Swords (reversed)",
+        "Abolishing The Old (#49"
+      ]
+    },
+    "2026-09-24": {
+      "single-card": "Page of Swords",
+      "three-card": "Nine of Swords (reversed) · Four of Swords · Queen of Swords (reversed)",
+      "iching-integration": "Long Lasting (#32)",
+      "tags": [
+        "Page of Swords",
+        "Nine of Swords (reversed)",
+        "Four of Swords",
+        "Queen of Swords (reversed)",
+        "Long Lasting (#32"
+      ]
+    },
     "2026-09-23": {
       "single-card": "Three of Pentacles Reversed",
       "three-card": "[PAST] Queen of Pentacles (reversed) · [PRESENT] Nine of Pentacles (reversed) · [FUTURE] Seven of Pentacles",
@@ -799,23 +1005,27 @@
       ]
     },
     "2026-09-22": {
+      "single-card": "The Hermit",
       "three-card": "Judgement (reversed) · Ace of Swords · Ace of Cups",
       "iching-integration": "Joyful (#58)",
       "tags": [
         "Judgement (reversed)",
         "Ace of Swords",
         "Ace of Cups",
-        "Joyful (#58"
+        "Joyful (#58",
+        "The Hermit"
       ]
     },
     "2026-09-21": {
+      "single-card": "Two of Pentacles",
       "three-card": "The Hanged Man · Four of Swords · Two of Wands (reversed)",
       "iching-integration": "Proceeding Humbly",
       "tags": [
         "The Hanged Man",
         "Four of Swords",
         "Two of Wands (reversed)",
-        "Proceeding Humbly"
+        "Proceeding Humbly",
+        "Two of Pentacles"
       ]
     },
     "2026-09-20": {
@@ -843,11 +1053,15 @@
       ]
     },
     "2026-09-18": {
+      "single-card": "Knight of Pentacles (reversed)",
       "three-card": "Temperance · Judgement · Five of Cups (reversed)",
+      "iching-integration": "Abolishing The Old (#49)",
       "tags": [
         "Temperance",
         "Judgement",
-        "Five of Cups (reversed)"
+        "Five of Cups (reversed)",
+        "Knight of Pentacles (reversed)",
+        "Abolishing The Old (#49"
       ]
     },
     "2026-09-17": {
@@ -888,11 +1102,13 @@
     "2026-09-14": {
       "single-card": "King of Wands (reversed)",
       "three-card": "The Sun · Eight of Swords · Wheel of Fortune (reversed)",
+      "iching-integration": "Hardship",
       "tags": [
         "King of Wands (reversed)",
         "The Sun",
         "Eight of Swords",
-        "Wheel of Fortune (reversed)"
+        "Wheel of Fortune (reversed)",
+        "Hardship"
       ]
     },
     "2026-09-13": {
@@ -1018,11 +1234,13 @@
     "2026-09-03": {
       "single-card": "The Tower",
       "three-card": "The Sun · Five of Cups (reversed) · Queen of Swords (reversed)",
+      "iching-integration": "Adorning (#22)",
       "tags": [
         "The Tower",
         "The Sun",
         "Five of Cups (reversed)",
-        "Queen of Swords (reversed)"
+        "Queen of Swords (reversed)",
+        "Adorning (#22"
       ]
     },
     "2026-09-02": {
@@ -1040,11 +1258,13 @@
     "2026-09-01": {
       "single-card": "Wheel of Fortune",
       "three-card": "Seven of Swords (reversed) · The High Priestess · King of Wands",
+      "iching-integration": "Replenishing",
       "tags": [
         "Wheel of Fortune",
         "Seven of Swords (reversed)",
         "The High Priestess",
-        "King of Wands"
+        "King of Wands",
+        "Replenishing"
       ]
     },
     "2026-08-31": {
@@ -1170,23 +1390,37 @@
     "2026-08-21": {
       "single-card": "The Devil",
       "three-card": "The Moon · Two of Pentacles (reversed) · Five of Pentacles",
+      "iching-integration": "Needing",
       "tags": [
         "The Devil",
         "The Moon",
         "Two of Pentacles (reversed)",
-        "Five of Pentacles"
+        "Five of Pentacles",
+        "Needing"
       ]
     },
     "2026-08-20": {
+      "single-card": "Strength (reversed)",
+      "three-card": "Eight of Wands · Five of Swords (reversed) · Knight of Cups",
       "iching-integration": "Encountering",
       "tags": [
-        "Encountering"
+        "Encountering",
+        "Strength (reversed)",
+        "Eight of Wands",
+        "Five of Swords (reversed)",
+        "Knight of Cups"
       ]
     },
     "2026-08-19": {
       "single-card": "Six of Wands",
+      "three-card": "Strength (reversed) · Queen of Pentacles (reversed) · Four of Cups",
+      "iching-integration": "Decreasing",
       "tags": [
-        "Six of Wands"
+        "Six of Wands",
+        "Strength (reversed)",
+        "Queen of Pentacles (reversed)",
+        "Four of Cups",
+        "Decreasing"
       ]
     },
     "2026-08-18": {
@@ -1333,11 +1567,13 @@
     "2026-08-06": {
       "single-card": "Two of Pentacles (reversed)",
       "three-card": "Six of Wands · Ten of Swords · The Chariot",
+      "iching-integration": "Joyful (#58)",
       "tags": [
         "Two of Pentacles (reversed)",
         "Six of Wands",
         "Ten of Swords",
-        "The Chariot"
+        "The Chariot",
+        "Joyful (#58"
       ]
     },
     "2026-08-05": {
@@ -1366,9 +1602,8 @@
     "2026-08-03": {
       "single-card": "Nine of Pentacles (reversed)",
       "three-card": "Knight of Swords",
-      "unavailable": {
-        "iching-integration": "Eradicating (#21)"
-      },
+      "iching-integration": "Eradicating (#21)",
+      "unavailable": {},
       "tags": [
         "Nine of Pentacles (reversed)",
         "Knight of Swords",
@@ -1450,11 +1685,13 @@
     "2026-07-27": {
       "single-card": "The World (reversed)",
       "three-card": "The World · The Magician · Page of Wands",
+      "iching-integration": "Initiating",
       "tags": [
         "The World (reversed)",
         "The World",
         "The Magician",
-        "Page of Wands"
+        "Page of Wands",
+        "Initiating"
       ]
     },
     "2026-07-26": {
@@ -1539,14 +1776,28 @@
         "Travelling (#56"
       ]
     },
+    "2026-07-19": {
+      "single-card": "Knight of Pentacles",
+      "three-card": "Four of Wands · Queen of Wands · Knight of Swords (reversed)",
+      "iching-integration": "Decreasing (#41)",
+      "tags": [
+        "Knight of Pentacles",
+        "Four of Wands",
+        "Queen of Wands",
+        "Knight of Swords (reversed)",
+        "Decreasing (#41"
+      ]
+    },
     "2026-07-18": {
       "single-card": "Two of Wands (reversed)",
       "three-card": "Ace of Wands (reversed) · Nine of Pentacles (reversed) · Page of Pentacles",
+      "iching-integration": "Approaching (#19)",
       "tags": [
         "Two of Wands (reversed)",
         "Ace of Wands (reversed)",
         "Nine of Pentacles (reversed)",
-        "Page of Pentacles"
+        "Page of Pentacles",
+        "Approaching (#19"
       ]
     },
     "2026-07-17": {
@@ -1717,9 +1968,15 @@
       ]
     },
     "2026-07-03": {
+      "single-card": "Seven of Cups (reversed)",
+      "three-card": "Ten of Swords · Seven of Cups · Queen of Wands",
       "iching-integration": "Darkness (#29)",
       "tags": [
-        "Darkness (#29"
+        "Darkness (#29",
+        "Seven of Cups (reversed)",
+        "Ten of Swords",
+        "Seven of Cups",
+        "Queen of Wands"
       ]
     },
     "2026-07-02": {
@@ -1747,6 +2004,7 @@
       ]
     },
     "2026-06-30": {
+      "single-card": "Five of Wands",
       "three-card": "The Empress · The Star · The Hermit",
       "iching-integration": "Growing Upward (#46)",
       "tags": [
@@ -1755,7 +2013,8 @@
         "The Hermit",
         "mercury in cancer",
         "venus in taurus",
-        "Growing Upward (#46"
+        "Growing Upward (#46",
+        "Five of Wands"
       ]
     },
     "2026-06-29": {
@@ -1794,14 +2053,28 @@
         "Multitude (#7"
       ]
     },
+    "2026-06-26": {
+      "single-card": "Ace of Swords (reversed)",
+      "three-card": "Eight of Cups · Four of Swords (reversed) · Knight of Swords",
+      "iching-integration": "Diversity (#38)",
+      "tags": [
+        "Ace of Swords (reversed)",
+        "Eight of Cups",
+        "Four of Swords (reversed)",
+        "Knight of Swords",
+        "Diversity (#38"
+      ]
+    },
     "2026-06-25": {
       "single-card": "Five of Pentacles",
       "three-card": "Two of Swords · Queen of Pentacles · Nine of Cups (reversed)",
+      "iching-integration": "Multitude (#7)",
       "tags": [
         "Five of Pentacles",
         "Two of Swords",
         "Queen of Pentacles",
-        "Nine of Cups (reversed)"
+        "Nine of Cups (reversed)",
+        "Multitude (#7"
       ]
     },
     "2026-06-24": {
@@ -2154,14 +2427,26 @@
     },
     "2026-05-25": {
       "single-card": "Ace of Swords (reversed)",
+      "three-card": "Page of Wands (reversed) · The Tower · Two of Pentacles (reversed)",
+      "iching-integration": "Proceeding Humbly (#57)",
       "tags": [
-        "Ace of Swords (reversed)"
+        "Ace of Swords (reversed)",
+        "Page of Wands (reversed)",
+        "The Tower",
+        "Two of Pentacles (reversed)",
+        "Proceeding Humbly (#57"
       ]
     },
     "2026-05-24": {
       "single-card": "King of Pentacles",
+      "three-card": "Eight of Pentacles · The Devil · Four of Swords",
+      "iching-integration": "Growing Upward (#46)",
       "tags": [
-        "King of Pentacles"
+        "King of Pentacles",
+        "Eight of Pentacles",
+        "The Devil",
+        "Four of Swords",
+        "Growing Upward (#46"
       ]
     },
     "2026-05-23": {
@@ -2224,13 +2509,15 @@
       ]
     },
     "2026-05-18": {
+      "single-card": "Three of Pentacles",
       "three-card": "Six of Cups · Eight of Wands · The Tower",
       "iching-integration": "Abundance 豐",
       "tags": [
         "Six of Cups",
         "Eight of Wands",
         "The Tower",
-        "Abundance"
+        "Abundance",
+        "Three of Pentacles"
       ]
     },
     "2026-05-17": {
@@ -2326,6 +2613,30 @@
         "The World",
         "King of Cups",
         "Nourishing (#27"
+      ]
+    },
+    "2026-05-09": {
+      "single-card": "Three of Wands (reversed)",
+      "three-card": "The Lovers (reversed) · Four of Swords · Temperance",
+      "iching-integration": "Eradicating (#21)",
+      "tags": [
+        "Three of Wands (reversed)",
+        "The Lovers (reversed)",
+        "Four of Swords",
+        "Temperance",
+        "Eradicating (#21"
+      ]
+    },
+    "2026-05-08": {
+      "single-card": "Two of Swords",
+      "three-card": "Nine of Swords · Queen of Pentacles · The Fool",
+      "iching-integration": "Diversity (#38)",
+      "tags": [
+        "Two of Swords",
+        "Nine of Swords",
+        "Queen of Pentacles",
+        "The Fool",
+        "Diversity (#38"
       ]
     },
     "2026-05-07": {
