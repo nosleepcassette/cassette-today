@@ -93,7 +93,9 @@ const slug = () => ((F && F.name) || "chart").toLowerCase().replace(/[^a-z0-9]+/
 $("png").addEventListener("click", async () => {
   if (!CH) return; $("png").disabled = true;
   try {
-    const svgStr = W.svg(CH, { mode: LOOK, ...theme(), fontCss: await fontCss(), background: true });
+    // Firefox guesses a 2:1 box for an SVG with no size, which squashed the PNG
+    const svgStr = W.svg(CH, { mode: LOOK, ...theme(), fontCss: await fontCss(), background: true })
+      .replace("<svg ", '<svg width="2400" height="2400" ');
     const url = URL.createObjectURL(new Blob([svgStr], { type: "image/svg+xml" }));
     const img = new Image(); await new Promise((ok, no) => { img.onload = ok; img.onerror = no; img.src = url; });
     await new Promise(r => setTimeout(r, 150));          // give the embedded fonts a beat to apply
