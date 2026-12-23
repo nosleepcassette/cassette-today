@@ -77,4 +77,4 @@ this isn't just about being tired; it’s about a specific kind of internal pres
 and then there's saturn in pisces, making those boundaries you're trying so desperately to hold feel incredibly porous. it’s not just external demands; it’s the emotional currents, the collective anxieties, the unspoken expectations that are seeping in and making it harder to distinguish what's yours from what's everyone else's. this combination means your defensiveness isn't just a reaction to external threats, but also a struggle against your own perfectionism and the feeling that you *should* be able to contain it all. it’s okay if the sandcastle walls are crumbling. allow yourself to step back, to discern what truly requires your energy, and to let go of the need to be everything for everyone, or even everything for yourself. just breathe.
 
 ---
-*october 5, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 5, 2026 · archived at cassette.help*

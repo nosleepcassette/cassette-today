@@ -36,4 +36,4 @@ swords → wands → pentacles → cups. the week has moved through every suit. 
 
 ---
 
-*may 4, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 4, 2026 · archived at cassette.help*

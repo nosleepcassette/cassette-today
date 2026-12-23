@@ -78,4 +78,4 @@ then mars in taurus steps in, providing that grounded, unshakeable energy for th
 the universe isn't asking for a grand performance, but a persistent, honest effort. trust the process. the rewards are in the doing itself, and the quiet satisfaction of a job well done. you're building a foundation, not just a fleeting moment. keep at it.
 
 ---
-*september 20, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 20, 2026 · archived at cassette.help*

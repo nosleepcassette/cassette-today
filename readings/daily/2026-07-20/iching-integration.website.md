@@ -271,4 +271,4 @@ The hexagram, Travelling, sees the same situation from a structural layer, empha
 
 Practically, this means adopting a posture of humility and awareness, recognizing that success in current endeavors will come from perseverance and a willingness to take small, consistent steps rather than grand actions. It's about being mindful of one's surroundings, whether internal or external, and moving forward with a sense of caution and respect for the unknown. The insight here is to embrace the journey, not just the destination, and to find strength in humility and smallness, rather than trying to impose one's will forcefully.
 
-*july 20, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 20, 2026 · archived at cassette.help*

@@ -31,4 +31,4 @@ Choose one commitment and write down what you put into it, what you receive, and
 
 ---
 
-*2026-11-09 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-09 -- archived at cassette.help*

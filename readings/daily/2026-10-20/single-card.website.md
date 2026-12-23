@@ -75,4 +75,4 @@ today, finish one clean handoff. send the file with the right name, ask the spec
 
 ---
 
-*october 20, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 20, 2026 · archived at cassette.help*

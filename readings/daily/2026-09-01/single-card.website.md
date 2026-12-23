@@ -76,4 +76,4 @@ so, the wheel is spinning, and you're caught in its current, but your mind wants
 meanwhile, your moon in virgo is quietly, diligently, trying to sort out the emotional fallout, to make practical adjustments to whatever this turning point brings. you want to understand the mechanics, the details, the how-to of adapting. this isn't about grand philosophical acceptance yet; it's about the tangible steps, the small shifts you can make to feel grounded as the world tilts. the wheel of fortune says things are moving, and your sky says, "okay, but how do we organize this new reality?" it’s about finding your footing, even if the ground beneath you isn't quite stable.
 
 ---
-*september 1, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 1, 2026 · archived at cassette.help*

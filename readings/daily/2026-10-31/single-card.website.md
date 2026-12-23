@@ -74,4 +74,4 @@ A welcoming table also needs limits: not everyone who wants access is entitled t
 
 ---
 
-*2026-10-31 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-10-31 -- archived at cassette.help*

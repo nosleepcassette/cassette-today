@@ -75,4 +75,4 @@ this five of pentacles is a clear signal that something in your current experien
 you're being asked to examine where you might be resisting warmth, or refusing to acknowledge an open door. perhaps you've been so focused on the struggle that you've missed a solution, a kind hand, or a simple shift in perspective that could ease the burden. this isn’t about blame; it’s about gentle awareness. what small step could you take to move closer to that illuminated window, to find shelter from the storm you're weathering? the card doesn't promise immediate sunshine, but it does suggest that enduring the cold means eventually seeking the warmth. don't let the fear of asking keep you out in the snow.
 
 ---
-*august 16, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 16, 2026 · archived at cassette.help*

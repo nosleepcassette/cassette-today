@@ -199,4 +199,4 @@ this whole journey feels like a re-evaluation of what *true* security and indepe
 the moon in taurus, seeking comfort through steady routines and grounded practicality in your daily life, is the emotional anchor here. it's quietly whispering that genuine security isn't about superficial displays or constantly giving until you're empty. it’s about building something real, something that sustains *you*. so, the future seven of pentacles isn't just a suggestion, it's an imperative. you have to take that long, honest look at your investments — not just financial, but emotional, energetic, and relational. where are you truly putting your stake? what needs to be pruned, what needs more time, and what needs a completely different kind of soil? the sky is asking you to get practical, to get real, and to trust the slow, steady process of rebuilding something truly resilient.
 
 ---
-*september 23, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 23, 2026 · archived at cassette.help*

@@ -201,4 +201,4 @@ the knight of cups reversed in your present moment isn't just about being a bit 
 this present emotional inconsistency and avoidance are directly impacting your future, as shown by the page of pentacles reversed. the potential is there, the seeds are planted, but the follow-through is missing. mercury retrograde isn’t helping, making communication and forward movement feel sluggish, keeping you stuck replaying old narratives instead of writing new ones. the universe isn’t asking for perfection, but it is asking for presence and practical application. you’re being reminded that while the burden might feel heavy, it’s often the small, consistent actions — the daily tending to your inner garden, the commitment to one grounded step — that eventually clear the path. don't let the past's discouragement or the present's emotional fog keep you from the tangible opportunities waiting just ahead.
 
 ---
-*september 12, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 12, 2026 · archived at cassette.help*

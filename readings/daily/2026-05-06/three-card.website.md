@@ -44,4 +44,4 @@ pentacles continue to cluster across the week — king, seven of cups (interrupt
 
 ---
 
-*may 6, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 6, 2026 · archived at cassette.help*

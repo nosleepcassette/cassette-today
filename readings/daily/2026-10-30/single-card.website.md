@@ -74,4 +74,4 @@ You might also ask whether you need reassurance or simply a little time. Those a
 
 ---
 
-*2026-10-30 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-10-30 -- archived at cassette.help*

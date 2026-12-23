@@ -80,4 +80,4 @@ Fire sharpens when you let it. Pick the thing that actually matters and put your
 
 ---
 
-*october 24, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 24, 2026 · archived at cassette.help*

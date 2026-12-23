@@ -82,5 +82,5 @@ Today, pick one thing you've been carrying that isn't yours and set it down. Not
 
 ---
 
-*december 6, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*december 6, 2026 · archived at cassette.help*
 

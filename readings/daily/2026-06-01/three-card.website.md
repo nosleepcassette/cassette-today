@@ -202,4 +202,4 @@ the sky backs this up. mercury in taurus in the 10th is saying the next move is 
 
 the eight of wands is already moving. you just have to decide if you're moving with it, or watching it pass.
 
-*june 1, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 1, 2026 · archived at cassette.help*

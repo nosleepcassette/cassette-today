@@ -214,5 +214,5 @@ you do not need to confess everything to everyone. You do need to stop lying to 
 it begins with showing up.
 
 ---
-*november 18, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 18, 2026 · archived at cassette.help*
 

@@ -200,4 +200,4 @@ The Eight of Wands this morning was a warning dressed as momentum. Things are mo
 
 You already turned around from the grief. Now you have to turn toward the truth.
 
-*june 5, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 5, 2026 · archived at cassette.help*

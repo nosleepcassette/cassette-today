@@ -84,5 +84,5 @@ So the move is small and unglamorous: name the thing that ended. Out loud, or on
 
 ---
 
-*december 1, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*december 1, 2026 · archived at cassette.help*
 

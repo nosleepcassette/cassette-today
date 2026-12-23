@@ -75,4 +75,4 @@ the page thrives in empty airspace. without a crowded sky to filter through, the
 
 this is a good day to trust the small thing. the one that seems too delicate to matter. the universe isn't sending you a certified letter — it's a postcard from your own heart. you already know what it says.
 
-*July 13, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*July 13, 2026 · archived at cassette.help*

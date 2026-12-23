@@ -288,4 +288,4 @@ the future, Page of Wands, brings a spark, a new idea, an invitation, or a messa
 what this means for you today is a posture of patient non-action when it comes to big decisions or trying to force connections. don't try to push the river. instead, channel that virgo energy into discerning what’s truly yours, what principles you stand for. protect your internal landscape. resist the urge to perform or pretend things are more connected than they are. the "evil people" of the I Ching judgment aren't necessarily malicious individuals, but any influence that would pull you away from your integrity, from your "greatness." stand firm in your own worth. the period of disconnection will end, and the right people and opportunities will find you, drawn to the quiet strength you cultivated when everything else was at a standstill. wait for that page to arrive.
 
 ---
-*september 13, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 13, 2026 · archived at cassette.help*

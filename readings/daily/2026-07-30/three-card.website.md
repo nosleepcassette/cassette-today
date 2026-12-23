@@ -196,4 +196,4 @@ The Strength reversed that set the morning's tone — that's the voice that tell
 
 You don't have to forgive yet. You don't have to love grandly. You just have to let the next feeling in, whatever it is.
 
-*july 30, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 30, 2026 · archived at cassette.help*

@@ -66,4 +66,4 @@ the air is thick with possibility — and you can feel the weight of it, the den
 
 ## what it means together
 the empress, with her emphasis on slow, embodied growth — is being influenced by the sky's energetic, dynamic transits — venus in leo is adding a flair for the dramatic, a desire for pleasure, and beauty — mars in virgo is bringing a critical eye, a need for perfection — and jupiter in aries is expanding the scope, urging you to be bold, and take risks — together, they're creating a complex, multifaceted energy — that's both nurturing, and challenging — the empress is reminding you to trust in the natural rhythms of life — but the sky is pushing you to take action, to make things happen — it's a delicate balance — and one that requires you to listen to your own inner wisdom — to trust in your own ability to navigate the complexities of growth, and manifestation — you are the gardener, the artist, the creator — and the empress, and the sky, are here to support you, to guide you, as you bring your vision into being — 
-*august 7, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 7, 2026 · archived at cassette.help*

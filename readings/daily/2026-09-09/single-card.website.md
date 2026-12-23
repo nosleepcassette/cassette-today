@@ -76,4 +76,4 @@ The Empress, strong and fertile, is echoed beautifully by Venus in Libra and the
 But then there's Mercury Retrograde in Virgo, quietly suggesting you don't just throw all that lushness out into the world without a second glance. The Empress wants you to create, yes, but Mercury wants you to refine. It’s not about stopping the flow, but about making sure your public-facing efforts — what you present to the world, your work, your reputation — are as polished and intentional as the fertile ground you've been cultivating. Take your time. Review the plans, double-check the details. The abundance is there, ready and waiting. Just make sure you’re presenting it in its best light. It’s the difference between a garden wild with growth and one that’s been thoughtfully tended, designed to be admired.
 
 ---
-*september 9, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 9, 2026 · archived at cassette.help*

@@ -292,4 +292,4 @@ what this means practically: today, you're the one who holds the center. not bec
 
 and when the campaign is over — and it will be, because hexagram 24 is waiting — come home. the return is as important as the march.
 
-*june 3, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 3, 2026 · archived at cassette.help*

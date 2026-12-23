@@ -27,4 +27,4 @@ Choose one practical boundary you can keep. It could be a later reply, a clear n
 
 ---
 
-*2026-11-16 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-16 -- archived at cassette.help*

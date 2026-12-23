@@ -78,4 +78,4 @@ the universe is giving you a serious nod for your dedication to the craft. with 
 meanwhile, mars in capricorn is lending its formidable energy to your long-term goals, pushing you to put in the disciplined effort required to see things through. this isn't about instant gratification — it’s about building a legacy, a reputation, something that stands the test of time. the three of pentacles, then, becomes your current action plan. it's the specific project you are working on, the visible manifestation of that patient, persistent mars energy. you are quite literally building your future, brick by deliberate brick. every meeting, every detail you nail down, every collaboration you foster — it all adds up. this is where the rubber meets the road, where your quiet competence turns into undeniable progress.
 
 ---
-*may 23, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 23, 2026 · archived at cassette.help*

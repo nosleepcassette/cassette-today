@@ -76,4 +76,4 @@ the question isn't *what is the truth*. you already know it. the question is *wh
 
 if you've been waiting for a sign to cut something loose, this is it. if you've been holding onto a version of a story that's starting to fray, let it tear. the sword is in your hand, not at your throat. you get to decide where it lands.
 
-*june 20, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 20, 2026 · archived at cassette.help*

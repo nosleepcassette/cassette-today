@@ -291,4 +291,4 @@ Then look at what remains. If the smaller version still carries warmth, interest
 
 ---
 
-*2026-11-08 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-08 -- archived at cassette.help*

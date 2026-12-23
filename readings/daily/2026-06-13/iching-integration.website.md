@@ -301,4 +301,4 @@ the synthesis is this: you don't need to stop moving. you need to know what you'
 
 if you're in a wheel, the only way out is to stop running. just for a second. long enough to see the wheel.
 
-*june 13, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 13, 2026 · archived at cassette.help*

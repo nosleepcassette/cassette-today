@@ -88,5 +88,5 @@ The weight coming off may leave you disoriented. That is not proof you made the 
 
 ---
 
-*november 24, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 24, 2026 · archived at cassette.help*
 

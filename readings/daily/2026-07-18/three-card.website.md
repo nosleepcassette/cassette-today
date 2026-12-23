@@ -193,4 +193,4 @@ the undertone to all of this, the low hum beneath the surface, is a deep indecis
 but this isn't a dead end. the page of pentacles arriving in your future is a clear invitation to re-engage, to find your footing again, not with a huge leap, but with deliberate, practical steps. this is where you counteract that fear of change and the stalled sparks of the past. instead of waiting for a grand inspiration, you become the student. you pick up the tools, you learn the craft, you pay attention to the details. it's about investing in real skills, real knowledge, and real, tangible progress. this page tells you to stop overthinking, to stop hesitating, and simply start doing — with seriousness, curiosity, and a willingness to learn. build something solid this time. something you can truly rely on.
 
 ---
-*july 18, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 18, 2026 · archived at cassette.help*

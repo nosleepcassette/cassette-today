@@ -86,5 +86,5 @@ It probably will not. Annoying, how often the monster turns out to be a doorway.
 
 ---
 
-*november 26, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 26, 2026 · archived at cassette.help*
 

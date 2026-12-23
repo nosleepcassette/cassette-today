@@ -201,4 +201,4 @@ meanwhile, mercury’s retrograde in libra means your decisions are under heavy 
 you’ve done the deep work of letting go and recovering. now, the challenge isn't just to make a decision, but to trust the perspective you’ve gained through that process. the indecision isn't a failure; it’s a signal that the next step needs to be truly aligned with your new equilibrium. don't rush it. you're meant to adapt, to balance, to find your footing before you stride forward. that’s the real work now — translating all that internal wisdom into a grounded, confident outward move. when you’re ready.
 
 ---
-*september 21, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 21, 2026 · archived at cassette.help*

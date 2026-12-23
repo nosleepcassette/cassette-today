@@ -240,4 +240,4 @@ if nobody is available, begin with the first line: one unperformed pleasure, one
 
 ---
 
-*october 21, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 21, 2026 · archived at cassette.help*

@@ -206,4 +206,4 @@ the two of wands gave you the map. temperance is walking it, step by careful ste
 
 ---
 
-*november 15, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 15, 2026 · archived at cassette.help*

@@ -209,4 +209,4 @@ that initial, eager exploration (page of wands) set you on a path that led to bo
 the good news is that this present struggle isn’t a dead end. it’s the crucible from which your future expansion will emerge. once you re-gather your scattered will, once you bring your emotions back into alignment with your intentions, the three of wands promises that those ships will indeed sail. your long-range thinking, fueled by that initial enthusiasm and tempered by your experience, will pay off. the future holds tangible progress, clear vision, and a confident stride forward. it's all about finding that central point again.
 
 ---
-*august 15, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 15, 2026 · archived at cassette.help*

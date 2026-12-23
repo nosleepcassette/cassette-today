@@ -16,4 +16,4 @@ Your task is not to become less adventurous. It is to become more present inside
 
 The reversed Fool leaves you with a simple standard: move when the step is honest, not merely dramatic. If you are rushing, slow down. If you are hiding, take one grounded action. Let awareness travel with you.
 
-November 17, 2026 — archived at cassette.help — book a reading at ko-fi.com/nosleepcassette.
+November 17, 2026 — archived at cassette.help.

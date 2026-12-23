@@ -20,8 +20,8 @@ seven of wands energy under current transits: whatever you're defending today, d
 
 ### the thread
 
-*daily readings archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*daily readings archived at cassette.help*
 
 ---
 
-*may 10, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 10, 2026 · archived at cassette.help*

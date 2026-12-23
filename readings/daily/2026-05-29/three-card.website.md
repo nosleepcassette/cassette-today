@@ -200,4 +200,4 @@ Saturn retrograde in Pisces in the 8th is the asterisk on all of it. The Devil d
 
 The thread is simple: you broke a pattern, you got the win, and now you get to share the joy. The sky says the people around you are ready for that version of you. The only question is whether you'll let them in before you've finished proving you deserve to be there.
 
-*may 29, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 29, 2026 · archived at cassette.help*

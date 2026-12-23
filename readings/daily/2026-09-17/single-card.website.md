@@ -79,4 +79,4 @@ And in that fog, your communication and connection efforts are like wading throu
 This whole picture is less about actual, permanent destitution and more about a profound disconnect. It’s feeling like you’re on the outside looking in, even when you’re physically present. The struggle isn't just about what you lack, but about what you *perceive* you lack, and the quiet internal battles over your worthiness to receive. Sometimes the hardest part of being cold is remembering there's a door you can actually knock on, even if it feels terrifyingly exposed to do so. Your current task is to find a way to make noise. A small knock. A quiet word.
 
 ---
-*september 17, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 17, 2026 · archived at cassette.help*

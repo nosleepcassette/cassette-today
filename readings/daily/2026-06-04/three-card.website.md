@@ -201,4 +201,4 @@ you're healing, even if it doesn't feel like healing. you're moving, even if the
 
 keep standing there. keep looking. the dirt will do its work.
 
-*june 4, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 4, 2026 · archived at cassette.help*

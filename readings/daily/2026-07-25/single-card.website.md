@@ -69,4 +69,4 @@ the heat of the moment can be overwhelming, and it's easy to let emotions dictat
 
 ## what it means together
 so, what does this mean for you? it means that your usual MO — charging forward, speaking your mind, and pushing boundaries — needs a serious adjustment. the knight of swords reversed is a warning that your actions, right now, are more likely to harm than help. and the sky isn't exactly supporting your usual impulses, either. the moon in virgo wants you to slow down, be more thoughtful, and consider the consequences of your emotions. mercury in leo is flashing warning signs about your tendency to be a little too self-absorbed in your communications. and mars in gemini is reminding you that your energy is all over the place, and you need to focus. it's time to take a step back, reassess your approach, and find a more balanced way forward. 
-*july 25, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 25, 2026 · archived at cassette.help*

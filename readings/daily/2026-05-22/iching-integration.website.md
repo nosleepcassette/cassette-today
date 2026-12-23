@@ -285,4 +285,4 @@ the nine of cups is real — the satisfaction is not fake. but it was always goi
 don't try to un-reverse the magician. don't try to re-erect the seven of wands. let the thunder do its work. set your life in order in the aftermath. the spoons and chalices stay in your hands — you don't have to drop them just because the room is shaking.
 
 ---
-*may 22, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 22, 2026 · archived at cassette.help*

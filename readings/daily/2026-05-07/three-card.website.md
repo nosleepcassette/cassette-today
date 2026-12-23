@@ -36,4 +36,4 @@ the three of wands reversed from this morning is the frustrated version of this 
 
 ---
 
-*may 7, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 7, 2026 · archived at cassette.help*

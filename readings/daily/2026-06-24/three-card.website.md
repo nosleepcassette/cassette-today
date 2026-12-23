@@ -206,4 +206,4 @@ The Devil reversed this morning was the key. You’re not breaking chains. You�
 
 Take the swords. Leave the cups. The world is already complete without you carrying all of it.
 
-*june 24, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 24, 2026 · archived at cassette.help*

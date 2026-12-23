@@ -77,4 +77,4 @@ what "old wounds" are you tending by reliving them? what "immaturity" keeps you 
 start small. identify one pattern, one memory you keep cycling through. acknowledge its hold. then, gently, release. you don't need permission to evolve.
 
 ---
-*september 30, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 30, 2026 · archived at cassette.help*

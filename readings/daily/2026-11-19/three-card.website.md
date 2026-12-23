@@ -206,5 +206,5 @@ The Pisces Moon in the sixth house brings tenderness into the machinery. Your ro
 
 So take the next step, but do not sprint past the evidence. Let the work mature. Let people demonstrate reciprocity. Let your identity become less of a declaration and more of a practice. The heat is still there. It just does not get to run the entire household.
 
-*november 19, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 19, 2026 · archived at cassette.help*
 

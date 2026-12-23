@@ -76,4 +76,4 @@ it's not about being reckless or impulsive — it's about being thoughtful and i
 you're being asked to take a close look at your motivations, and to make sure that you're acting from a place of integrity and authenticity. 
 it's a time for courage and conviction, and for trusting your inner voice. 
 you've got this. 
-*august 24, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 24, 2026 · archived at cassette.help*

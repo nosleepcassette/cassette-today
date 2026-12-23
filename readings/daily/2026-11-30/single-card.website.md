@@ -84,5 +84,5 @@ So today, keep your conclusions to yourself for one hour. Say the thing you mean
 
 ---
 
-*november 30, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 30, 2026 · archived at cassette.help*
 

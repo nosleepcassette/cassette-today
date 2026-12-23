@@ -77,4 +77,4 @@ mercury in virgo isn't helping. it's running a constant commentary on every inte
 
 what would it look like to let someone see you without the staging? to let the fire just be warm instead of impressive? the queen of wands upright trusts her heat. reversed, she's afraid the flame won't be enough unless she makes it a spectacle. the sky's saying you don't need the spectacle. you need the rest that comes after you stop proving you're worth watching.
 
-*august 5, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 5, 2026 · archived at cassette.help*

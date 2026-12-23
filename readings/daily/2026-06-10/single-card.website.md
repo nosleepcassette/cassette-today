@@ -76,4 +76,4 @@ The thread here is permission. Permission to stop. Permission to feel the shape 
 
 Let yourself be done. The next thing will find you when you're ready.
 
-*june 10, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 10, 2026 · archived at cassette.help*

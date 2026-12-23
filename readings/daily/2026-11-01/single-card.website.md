@@ -74,4 +74,4 @@ A middle path can still include a firm no. Moderation is not an instruction to t
 
 ---
 
-*2026-11-01 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-01 -- archived at cassette.help*

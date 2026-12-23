@@ -33,4 +33,4 @@ The future position (Queen of Wands) is the pivot. She doesn't arrive because th
 Mercury and Mars in Aries are both screaming forward in the career house. Your mind and your drive are aligned and they want movement. Jupiter in Cancer says your self-worth is ready to back that movement up. The sky agrees with the queen. The only thing still aligned with the stall is habit.
 
 ---
-*2026-04-27 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-04-27 -- archived at cassette.help*

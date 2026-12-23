@@ -79,4 +79,4 @@ so give the day one concrete move toward whatever the cold is. not the whole cam
 then let it be enough. the five of pentacles is not a card you satisfy by winning. it's a card you answer by refusing to keep walking past.
 
 ---
-*2026-11-10 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-10 -- archived at cassette.help*

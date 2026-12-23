@@ -300,4 +300,4 @@ What this means for you, right now, is a call to identify the "spoiled" element 
 The King of Wands future isn't about ignoring the mess, but about leading the charge to clean it up. Before you can confidently ignite that vision, you need to address the decay. This means stepping back from the immediate desire for results, and instead focusing on mending the foundation. It could be a conversation where you redefine terms, an ending of a commitment that isn't serving you, or a complete overhaul of your approach. The "misfortune" of Hexagram 54 isn't punishment; it's a signal that the current path is unsustainable. Your task is to apply that Queen of Swords clarity, tempered by Queen of Cups empathy, to the work of Remedying, to fix what has been spoiled, so that your future King of Wands can build on solid ground.
 
 ---
-*august 30, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 30, 2026 · archived at cassette.help*

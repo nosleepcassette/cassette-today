@@ -282,4 +282,4 @@ and then the future, the six of pentacles. this card is about balance, reciproci
 so, what does this mean for you today? you are in a profound period of inner strengthening. the past cleared out what was no longer serving you, and now you’re being asked to consciously, patiently, build your internal reserves. don't rush to "do" or "achieve" in the external world just yet. your work is to gather yourself, to learn from history (your own and others'), to refine your skills, and to understand your own power on a deeper level. trust the intuitive pull of the moon, even when it feels murky. the destination is a place of genuine, balanced exchange, where your generosity flows from a deep, authentic well. practice your craft daily. prepare your vessel. you have somewhere important to go, and the journey requires this quiet, deliberate, powerful accumulation before you set sail. build your mountain.
 
 ---
-*september 16, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 16, 2026 · archived at cassette.help*

@@ -51,4 +51,4 @@ the goose gets to the clouds eventually. it just doesn't do it in one flight.
 
 ---
 
-*october 10, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 10, 2026 · archived at cassette.help*

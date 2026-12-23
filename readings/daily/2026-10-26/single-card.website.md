@@ -76,4 +76,4 @@ the bittersweet feeling of the six of swords is amplified by venus in scorpio. y
 
 ---
 
-*october 26, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 26, 2026 · archived at cassette.help*

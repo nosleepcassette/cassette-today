@@ -271,14 +271,7 @@ body.chaos-glitch .card-name {
 .project-name a:hover { text-decoration: underline; }
 .project-desc { color: var(--dim); font-size: .88rem; line-height: 1.4; }
 
-.kofi-btn {
-  display: inline-block; color: var(--accent); text-decoration: none;
-  border: 1px solid var(--border); padding: .3rem 1.4ch; font-size: 1rem;
-  letter-spacing: .05em; margin: .3rem 0 .5rem;
-  transition: border-color .15s, box-shadow .15s;
-}
-.kofi-btn::before { content: '→ '; }
-.kofi-btn:hover, .kofi-btn:focus-visible { border-color: var(--accent); box-shadow: 0 0 16px var(--glow); outline: none; }
+
 .intake-note { color: var(--dim); font-size: .78rem; line-height: 1.5; }
 .gfm-section {
   margin: 1.1rem 0 .6rem;
@@ -1221,7 +1214,7 @@ body.chaos-glitch .card-name {
   <div class="help-row"><span class="key">:fx crt</span><span class="help-desc">CRT (default)</span></div>
   <div class="help-row"><span class="key">:fx vhs</span><span class="help-desc">VHS + noise</span></div>
   <div class="help-row"><span class="key">:fx chaos</span><span class="help-desc">maximum damage</span></div>
-  <div class="help-row"><span class="key">:kofi</span><span class="help-desc">support the work</span></div>
+  <div class="help-row"><span class="key">:book</span><span class="help-desc">venmo / etsy</span></div>
   <div class="help-close" id="help-close" tabindex="0" role="button" aria-label="Close help">[ close ]</div>
 </div>
 
@@ -1399,7 +1392,7 @@ body.chaos-glitch .card-name {
     if (cmd === 'archive') { window.location.href = 'archive.html'; return; }
     if (cmd === 'samples') { window.location.href = 'samples.html'; return; }
     if (cmd === 'about') { window.location.href = 'about.html'; return; }
-    if (cmd === 'kofi') { window.open('https://ko-fi.com/nosleepcassette', '_blank'); return; }
+    if (cmd === 'book') { window.location.href = '../about.html#book'; return; }
     if (cmd === 'help') { if (helpPanel) helpPanel.hidden = false; }
     else if (cmd.indexOf('theme ') === 0) { setTheme(cmd.slice(6).trim()); }
     else if (cmd.indexOf('fx ') === 0) {

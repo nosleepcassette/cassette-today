@@ -54,4 +54,4 @@ Let the new movement remain small for a while. It does not have to announce itse
 
 ---
 
-*2026-11-06 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-06 -- archived at cassette.help*

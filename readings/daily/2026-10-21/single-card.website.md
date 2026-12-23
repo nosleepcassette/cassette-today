@@ -77,4 +77,4 @@ you don't need to love every minute of doing something well. you do need some wa
 
 ---
 
-*october 21, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 21, 2026 · archived at cassette.help*

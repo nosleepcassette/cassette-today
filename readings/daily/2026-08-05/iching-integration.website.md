@@ -303,4 +303,4 @@ The tears in line 5 are the pivot. The Four of Cups finally looks up because som
 
 What you do today: hold on. Don't grip. Don't strangle. Just keep your hand on the thing that matters and let it burn through whatever needs burning. The gathering will happen on its own. You don't have to call anyone. The fire will do that for you.
 
-*august 5, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 5, 2026 · archived at cassette.help*

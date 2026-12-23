@@ -192,4 +192,4 @@ the thread connecting these three cards is about the lag between an event and yo
 
 ---
 
-*may 15, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 15, 2026 · archived at cassette.help*

@@ -70,4 +70,4 @@ Belonging is not the absence of friction. It's a condition in which truth can be
 The difficult move is to tell the truth without trying to control the response. Confession is not a lever that guarantees harmony. Let the truth arrive, then give the relationship or project time to show what it can support. Strength becomes useful when it can stay present without taking over.
 ---
 
-*2026-10-31 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-10-31 -- archived at cassette.help*

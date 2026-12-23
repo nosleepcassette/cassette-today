@@ -282,4 +282,4 @@ the I Ching makes it clear: this isn’t just about feeling tired or unmotivated
 the future four of swords, which might look like simple rest, takes on a new dimension here. it's not just a break; it’s the necessary pause *after* the initial work of remediation has begun. you can't truly rest until you've committed to setting things right, to stepping outside the old frameworks (line 6) and setting higher goals for yourself. the true relief of hexagram 40, the deliverance, only comes after you’ve faced the decay head-on. your personal power (magician) can only be truly restored when the inherited and accumulated spoils are acknowledged and actively worked on. don't just patch the surface; go for the deep, foundational repair. your true power lies in that commitment.
 
 ---
-*september 10, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 10, 2026 · archived at cassette.help*

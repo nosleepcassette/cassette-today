@@ -289,4 +289,4 @@ the I Ching provides the structural layer beneath these tarot cards. hexagram 13
 the relating hexagram, 62, *little exceeding*, is the quiet wisdom that lands after all this. after the bold vision of harmony, after the internal and external struggles, the real task isn't to make grand, sweeping gestures. it's to focus on the small things. your three of wands vision, while expansive, needs to be grounded in meticulous, careful action. don't overdo it. the harmony you seek, the fellowship you forge, will be built not through overwhelming efforts, but through consistent, precise, and humble steps. the page's enthusiasm and the chariot's drive need to be tempered by this understanding: the biggest changes often come from the smallest, most deliberate actions. lean into the struggle, yes, but then build with precision and care.
 
 ---
-*august 15, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 15, 2026 · archived at cassette.help*

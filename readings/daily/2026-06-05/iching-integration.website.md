@@ -303,4 +303,4 @@ practical posture: let the eight of wands energy move through you without trying
 
 bring it together. that's where this is going.
 
-*june 5, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 5, 2026 · archived at cassette.help*

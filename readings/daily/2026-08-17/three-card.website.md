@@ -202,4 +202,4 @@ the thread here is about sustaining that initial spark without letting it burn o
 
 ---
 
-*august 17, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 17, 2026 · archived at cassette.help*

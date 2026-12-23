@@ -197,4 +197,4 @@ it's a complex, and multifaceted picture, but the underlying message is one of h
 you have the power to create the life you want, to stand up for what you believe in, and to protect what matters. 
 it's time to take that power, and to run with it.
 
-*august 7, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 7, 2026 · archived at cassette.help*

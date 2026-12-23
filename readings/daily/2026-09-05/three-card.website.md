@@ -201,4 +201,4 @@ But the journey isn't without its pitfalls. As Mars blazes in Leo, demanding tha
 
 ---
 
-*september 5, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 5, 2026 · archived at cassette.help*

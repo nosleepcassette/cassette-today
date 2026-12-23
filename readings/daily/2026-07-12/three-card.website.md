@@ -202,4 +202,4 @@ Because the path ahead points to a period of feeling exposed, perhaps a bit fina
 
 ---
 
-*july 12, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 12, 2026 · archived at cassette.help*

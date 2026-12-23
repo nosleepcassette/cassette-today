@@ -238,4 +238,4 @@ then let the response have its own pace. the restless knight doesn't need to be 
 
 ---
 
-*october 23, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 23, 2026 · archived at cassette.help*

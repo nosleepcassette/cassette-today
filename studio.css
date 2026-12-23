@@ -1,0 +1,75 @@
+@media screen {
+:root { --bar-h:46px; --sky:#a5dbde; --hi:#ffebb5; --a:var(--accent); --line:var(--border); }
+.tui-top {height:46px}
+.tui-main {top:46px}
+.tui-top .tui-nav {display:flex; align-items:stretch; gap:0; flex:0 0 auto}
+.tui-top .tui-nav a {min-height:44px;display:flex;align-items:center;padding:0 .65rem;letter-spacing:0;font-size:13px}
+.tui-top .tui-nav .nav-book {color:var(--accent);font-weight:bold}
+.tui-nav a.active {box-shadow:inset 0 -2px var(--accent)}
+.tui-nav a:focus-visible, .tui-main :focus-visible {outline:2px solid var(--accent);outline-offset:-2px}
+.tui-top .tui-mode{line-height:24px}
+.tui-bottom {height:29px}
+.tui-main {bottom:29px}
+.tui-main .section-label,.reading-body h3,.slot-share,.archive-banner,.slot-pending {color:var(--dim)}
+.tui-main .slot-share, .retry {min-height:44px}
+.tui-main [hidden]{display:none!important}
+.tui-main .reading-body p,.studio p,.studio blockquote,.studio ol {font:normal 17px/1.55 -apple-system,BlinkMacSystemFont,Arial,sans-serif;letter-spacing:.005em;text-shadow:none;color:var(--fg)}
+.studio p,.studio blockquote,.studio ol {margin:0 0 .8rem}
+.studio ol{padding-left:1.3em}
+.studio li {margin-bottom:.5em}
+.studio a,.strip a,.retry,.notice a,.tui-footer a:hover,.studio summary {color:var(--accent);text-underline-offset:.19em}
+.studio summary {cursor:pointer;min-height:44px;line-height:1.45;padding:.75rem 0}
+.studio .tag,.strip,.notice,.studio .meta,.studio small {font:12px/1.6 var(--font,monospace);letter-spacing:.06em;color:var(--dim)}
+.studio .tag,.strip {text-transform:uppercase;color:var(--accent)}
+.strip,.notice{margin:.55rem 0 1rem}
+.retry {border:none; background:none; font:inherit; text-decoration:underline; cursor:pointer}
+.studio .actions {display:flex;gap:.6rem;flex-wrap:wrap;margin:.8rem 0}
+.studio .actions a,.book-link {border:1px solid var(--accent);color:var(--accent);text-decoration:none;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 .85rem;font:bold 14px monospace}
+.studio .actions a:hover,.studio .actions .hot,.book-link:hover {background:var(--accent);color:var(--bg);text-shadow:none}
+.studio .actions a:focus-visible {outline-color:var(--fg);outline-offset:3px}
+.inner.reader {max-width:1000px}
+.reader .ab,.reader #book,.reader .tui-footer {max-width:690px;margin-inline:auto}
+.studio .hero {display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:3%;padding:2rem 0}
+.studio .art {color:var(--accent)}
+.studio svg {width:100%;display:block}
+.studio .hero h1 {font-size:clamp(46px,7vw,82px);margin:.25em 0}
+.studio .read {display:grid;grid-template-columns:1fr 2fr;gap:4%;border-block:1px solid var(--border);padding:2rem 0;margin-bottom:2rem}
+.studio blockquote {font-size:clamp(21px,3vw,28px);line-height:1.32}
+.studio blockquote em,.studio .offer h3 {color:var(--accent)}
+.studio .offer {border-top:1px solid var(--border);padding:1rem 0}
+.studio .offer h3 {font:normal 1.25rem/1.6 monospace;margin:0 0 .4rem}
+.studio .offer small {display:block}
+#offer-newclient {padding:1rem 1rem .35rem;border-left:3px solid var(--accent);background:var(--glow)}
+#book,#sample {scroll-margin-top:1rem}
+.card-name {overflow-wrap:anywhere}
+@media(max-width:850px){.tui-top .tui-title,.tui-top .tui-leds{display:none}.tui-top{justify-content:space-between}}
+@media(max-width:660px){
+.tui-top .tui-mode{display:none}.tui-top .tui-nav{width:100%;justify-content:space-around}
+.tui-top .tui-nav a{font-size:clamp(10px,2.55vw,13px);padding:0 .14rem}
+.tui-top{padding:0 3px}.studio .hero,.studio .read {display:block;padding:1rem 0}
+.studio .art{max-width:300px;margin:1rem auto 0}.studio .read blockquote{margin-top:1rem}
+}
+@media(max-width:470px){
+.tui-top{height:89px}.tui-top .tui-nav{display:grid;grid-template-columns:repeat(6,1fr)}
+.tui-top .tui-nav a{font-size:13px;justify-content:center}
+.tui-top .tui-nav .nav-book{grid-column:1/-1;border-top:1px solid var(--border)}
+.tui-main{top:89px}.slot-header .slot-title{letter-spacing:.04em}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}#noise-canvas{display:none}}
+}
+@media screen {
+.date-list {grid-template-columns:minmax(0,1fr)}
+.date-entry,.date-cards,.card-tag {min-width:0}
+.card-tag {white-space:normal;overflow-wrap:anywhere;font-size:14px}
+.date-count,.date-key {font-size:15px}
+#search-input {max-width:85%}
+.tui-top .tui-nav a,.studio .tag,.notice,.strip,.studio summary,.slot-share,.reading-body h3,.section-label,.tui-main .slot-time {font-family:'Courier New', monospace}
+.tui-top .tui-nav a{letter-spacing:-.02em}
+.tui-main .slot-share,.notice,.reading-body h3{font-size:13px}
+.tui-main .card-name::before,.tui-main .card-name::after,.tui-main .banner-mobile-inner::before,.tui-main .banner-mobile-inner::after{content:none}
+.studio .actions a {gap:.5em}
+.slot-title,.slot-time {letter-spacing:.03em}
+@media(max-width:520px){.date-entry{display:grid;grid-template-columns:1fr auto;gap:.3rem;padding:.65rem 0}.date-cards{grid-row:2;grid-column:span 2}.date-count{grid-row:1;grid-column:2}}
+@media(max-width:630px){.tui-top .tui-nav a {font-size:12px}}
+@media(max-width:360px){.tui-top .tui-nav a {font-size:11px}}
+}

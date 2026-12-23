@@ -1,5 +1,5 @@
 /* natalbeat.js: a natal chart, read as a drum machine. Browser port of
-   engine/natalbeat.py. Pure functions, no network, no LLM, no randomness:
+   engine/natalbeat.py. Pure functions, no network, no randomness:
    the only "dice" are hashes of the chart itself, so a chart always makes
    the same beat.
 
@@ -385,7 +385,7 @@ function toMidi(comp) {                                        // SMF type 0: dr
 }
 
 /* ---------------------------------------------------------------- 5. reading
-   The "why your beat sounds like this" text, assembled from the chart. No AI. */
+   The "why your beat sounds like this" text, assembled from the chart. */
 function reading(A, comps) {
   const rs = SIGN_NAMES[A.rising], el = A.elements, mo = A.modes, pct = x => Math.round(x * 100);
   const out = [];

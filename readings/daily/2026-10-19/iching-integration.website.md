@@ -226,4 +226,4 @@ before you enter the next room or conversation, decide three things: what you ca
 
 ---
 
-*october 19, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 19, 2026 · archived at cassette.help*

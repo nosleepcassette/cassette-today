@@ -195,4 +195,4 @@ the high priestess steps in right here, offering a vital counter-balance to that
 you can't effectively build the emperor's lasting structures, those firm boundaries and strategic plans, if you're still reeling from the past's speed and the present's overwhelm. the foundation for that future stability, for that disciplined authority, is being laid right now, in this quiet, intuitive space. trust that inner voice, because it’s guiding you to exactly what you need to put into place next. it's the high priestess who holds the blueprint for the emperor’s reign — a blueprint drawn from intuition, not just logic. your future self, the emperor, will absolutely thank you for listening now.
 
 ---
-*october 5, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 5, 2026 · archived at cassette.help*

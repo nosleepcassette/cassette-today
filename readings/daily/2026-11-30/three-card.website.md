@@ -212,5 +212,5 @@ The Emperor then takes the emotional peace of the present and turns it into some
 
 The future is not asking for armor. It is asking for architecture.
 
-*november 30, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 30, 2026 · archived at cassette.help*
 

@@ -195,4 +195,4 @@ now, judgement arrives, not as a harsh condemnation, but as a necessary jolt. it
 the beauty here is in the future card: the five of cups reversed. the reckoning of judgement, that deep dive into what truly matters, allows you to finally process the emotional baggage that contributed to the knight of pentacles' slump. you’re not just moving on from a situation; you’re moving on from the *feeling* of being stuck in grief or disappointment. it’s a profound shift from passive acceptance of a loss to active engagement with what remains, with what’s possible. the stagnation breaks, not because you forced it, but because you answered the call to rebirth, and in doing so, found a path to release the old hurts. you’re not just moving, you’re moving forward.
 
 ---
-*september 18, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 18, 2026 · archived at cassette.help*

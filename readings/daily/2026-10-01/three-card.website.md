@@ -202,4 +202,4 @@ the page of pentacles in your future is your invitation to take this deep-seated
 
 ---
 
-*october 1, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 1, 2026 · archived at cassette.help*

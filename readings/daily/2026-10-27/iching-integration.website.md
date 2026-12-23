@@ -298,4 +298,4 @@ the future, illuminated by the three of cups, is a celebration. this isn't a vic
 
 
 ---
-*october 27, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 27, 2026 · archived at cassette.help*

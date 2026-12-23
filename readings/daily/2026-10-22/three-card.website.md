@@ -196,4 +196,4 @@ and where are you headed? the six of cups is a beautiful destination, a gentle b
 
 ---
 
-*october 22, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 22, 2026 · archived at cassette.help*

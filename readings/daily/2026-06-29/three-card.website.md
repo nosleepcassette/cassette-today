@@ -200,4 +200,4 @@ Venus in taurus in the 5th house is the quiet counterweight. It wants you to rem
 
 You don't need to figure out the whole transformation. You just need to stop fighting the one that's already happening. The clarity will come when you're done using your mind as a shield instead of a blade.
 
-*june 29, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 29, 2026 · archived at cassette.help*

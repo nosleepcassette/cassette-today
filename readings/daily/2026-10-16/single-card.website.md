@@ -80,4 +80,4 @@ today, choose one position worth holding and one demand you can stop answering. 
 
 ---
 
-*october 16, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 16, 2026 · archived at cassette.help*

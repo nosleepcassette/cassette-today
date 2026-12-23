@@ -212,5 +212,5 @@ The Empress reversed isn't asking you to become cold. She's asking you to stop o
 
 ---
 
-*november 29, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 29, 2026 · archived at cassette.help*
 

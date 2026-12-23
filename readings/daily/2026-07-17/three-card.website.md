@@ -203,4 +203,4 @@ then, something broke through — perhaps a wave of quiet kindness, a nostalgic 
 but the universe, in its wisdom, knows that even the most determined charge needs a moment to integrate, to truly understand where it’s going. the hanged man isn’t a punishment for your speed; it’s an invitation to absorb the impact of your actions, to let the dust settle, and to see the landscape you’ve created with fresh eyes. it’s about letting go of the *need* to control the outcome, after having so forcefully set things in motion. the challenge is to find grace in the pause, to trust that the new perspective will reveal its own kind of forward path, one that doesn't rely on brute force, but on profound inner knowing. you’ve moved from rigid protection to decisive action, and now, to an enlightened release.
 
 ---
-*july 17, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 17, 2026 · archived at cassette.help*

@@ -201,4 +201,4 @@ the sky underscores this mental energy. your sun in gemini is naturally curious,
 temperance offers the way forward, a gentle hand to guide you out of the mental labyrinth. it asks you to stop fighting, to stop trying to force a single, perfect solution. the past comfort of the nine of cups, the one venus in cancer still yearns for in your deepest self, isn't lost — it’s just temporarily obscured. temperance suggests that by blending the analytical mind with the quiet wisdom of your heart, by allowing for imperfections and accepting the flow, you can find your way back to emotional ease. this isn't about ignoring the anxiety, but about integrating it into a larger, more balanced perspective. use that queen of swords energy to discern what's real worry and what's just your mind playing tricks, then let temperance guide you toward a steady, healing pace. you don't have to fix everything at once. just start mixing.
 
 ---
-*june 15, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 15, 2026 · archived at cassette.help*

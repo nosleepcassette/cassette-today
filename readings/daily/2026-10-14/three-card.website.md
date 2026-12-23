@@ -206,4 +206,4 @@ The Three of Pentacles in the future position isn't a promise — it's a directi
 
 ---
 
-*october 14, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 14, 2026 · archived at cassette.help*

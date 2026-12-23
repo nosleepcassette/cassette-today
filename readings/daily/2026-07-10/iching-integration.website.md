@@ -285,4 +285,4 @@ together, the tarot and the i ching tell a powerful story of internal architectu
 the thread here is self-sufficiency, not as isolation, but as a robust foundation for engagement. you are establishing your own wellspring, and once it’s secure, you become unbound. don’t let the noise of others—their envy, their opinions—distract you from the profound work of tending your own flame. trust the gentle nudges of your intuition, the new ideas that spark within you. this isn’t just a new beginning; it’s a re-establishment of your core self, preparing you for a journey where your inner world is your most reliable guide.
 
 ---
-*july 10, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 10, 2026 · archived at cassette.help*

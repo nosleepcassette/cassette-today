@@ -317,4 +317,4 @@ What this means practically: you have a retreat to make today. It might be from 
 
 Cheerful retreat. Everything serves to further.
 
-*june 21, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 21, 2026 · archived at cassette.help*

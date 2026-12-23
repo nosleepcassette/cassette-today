@@ -294,4 +294,4 @@ practically: today is not a day for grand gestures. it's a day for showing up to
 
 do the next small thing. don't argue with the shape of the day. it's not going to change for you. but you can still walk through it.
 
-*june 4, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 4, 2026 · archived at cassette.help*

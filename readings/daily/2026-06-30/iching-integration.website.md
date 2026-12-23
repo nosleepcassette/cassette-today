@@ -293,4 +293,4 @@ What this means practically: you don't need to figure out the whole trajectory t
 
 The relating hexagram says you'll come back around to something you thought was finished. Don't be surprised when the return shows up. It's not regression. It's the spiral completing its first full turn.
 
-*june 30, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 30, 2026 · archived at cassette.help*

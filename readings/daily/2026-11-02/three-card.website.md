@@ -202,4 +202,4 @@ Leaving something draining can make any new structure look like rescue. That is 
 
 ---
 
-*2026-11-02 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-02 -- archived at cassette.help*

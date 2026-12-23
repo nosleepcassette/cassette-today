@@ -191,4 +191,4 @@ Now, Death arrives to dismantle that structure, or the way you relate to it—an
 The Three of Swords in the future isn’t a random act of cruelty, but a consequence—a necessary one, if you want real healing. it’s the emotional gravity of what you’re releasing, the honest grief for what had to fall away. you’re being asked to fully acknowledge the pain of separation, or to face a truth that’s been hidden or denied by the old way of doing things. it’s the raw honesty that comes after the big change, the tears that clear your vision and wash away old illusions. it might hurt sharply. but it’s the only way to truly integrate this profound transformation, to move beyond those old patterns of dependency, and finally stand on your own solid ground, truly unburdened. this is where you heal deeply.
 
 ---
-*august 3, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 3, 2026 · archived at cassette.help*

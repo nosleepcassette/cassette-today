@@ -281,4 +281,4 @@ the future, the emperor reversed, is the stark warning of what happens if you mi
 this entire picture—the ten of pentacles as your grounded goal, the past overreach, the present defense, and the future warning—is beautifully framed by hexagram 62. you are absolutely meant to build something strong and lasting, a real legacy, but you get there by honoring the small, by focusing on careful, consistent work. the hexagram 36, brilliance injured, is the ultimate caution: if you lean into the reversed emperor energy, if you ignore the quiet wisdom of the mountain and the thunder, your light will be dimmed. protect your brilliance by tending to your immediate sphere, by maintaining your boundaries without becoming rigid, and by remembering that true strength, right now, comes from a deep respect for the subtle power of the small.
 
 ---
-*september 15, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 15, 2026 · archived at cassette.help*

@@ -78,4 +78,4 @@ The sky offers no weather. That’s the point. You can’t blame the planets for
 
 ---
 
-*july 8, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 8, 2026 · archived at cassette.help*

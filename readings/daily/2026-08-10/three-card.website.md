@@ -203,4 +203,4 @@ that ten of wands, finally reversed, is the direct result of that long assessmen
 this release, this necessary collapse, leads you directly to the lovers. you’re not making a choice from a place of exhaustion or obligation anymore. mercury in virgo in your first house is grounding you in the present, demanding precision and clarity about who you are and what you’re putting out into the world. this isn't a vague decision; it's a very specific, detailed alignment with your core self. the help you’ve been finding, that five of pentacles (reversed) undertone, is what allows you to make this choice from a place of recovery, not depletion. you are moving towards a union that is honest, supported, and entirely yours.
 
 ---
-*august 10, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 10, 2026 · archived at cassette.help*

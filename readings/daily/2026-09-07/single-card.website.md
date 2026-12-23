@@ -79,4 +79,4 @@ then mercury steps in, offering a thousand different angles to second-guess your
 it’s the perfect storm for a nine of swords moment — when your internal landscape feels more threatening than any external reality. your meticulous mind, your desire for fairness, and your deepest, most amorphous fears are all collaborating to keep you awake. the key isn’t to fight the thoughts, because you can’t argue with a nightmare. but you can wake up from it. acknowledge the pattern, let the feeling arrive, and then gently, firmly, remind yourself that the sun will rise.
 
 ---
-*september 7, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 7, 2026 · archived at cassette.help*

@@ -79,4 +79,4 @@ then there's mars in gemini, making these conflicts quick, verbal, and sometimes
 this isn't just a fight; it's a deeply felt, verbally charged contest with hidden stakes. you need to ask yourself if you’re fighting for something real, or just to prove a point. the "victory" promised by the five of swords often leaves you with nothing but a bitter taste. consider the long-term impact of winning this way, on yourself and on others. sometimes, the true strength lies in walking away, in choosing not to engage in battles that diminish everyone involved.
 
 ---
-*july 9, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 9, 2026 · archived at cassette.help*

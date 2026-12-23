@@ -283,5 +283,5 @@ this is where hexagram 42 turns directly into relating hexagram 21 — biting th
 
 ---
 
-december 6, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette
+december 6, 2026 · archived at cassette.help
 

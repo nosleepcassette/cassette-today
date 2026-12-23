@@ -277,4 +277,4 @@ the I Ching sees that the source of enthusiasm is within you, ready to achieve g
 the core message is clear: release yourself from those self-imposed prisons. trust the magnetic power of your own delight. the I Ching is telling you that this is the moment for enthusiasm, for making music, for inviting others into your vision. the tarot is showing you the internal blocks preventing that thunder from truly resonating. your job isn't to force the outcome, but to embody that genuine delight, to take the leap of faith that the fool reversed is currently avoiding, and then to *respond* (hexagram 2) to the movement that naturally follows. don't doubt the power of your core joy. let it ring out.
 
 ---
-*august 31, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 31, 2026 · archived at cassette.help*

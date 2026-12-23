@@ -197,4 +197,4 @@ the thread here is about learning to build something lasting, something solid, e
 but this isn't a permanent state. the hermit arrives not as a quick fix for your current hardship, but as an antidote to the very pattern that led you here. it’s a call to pause, to stop chasing external warmth or validation, and instead cultivate an internal resilience. this isn't about giving up; it’s about a deeper, more diligent kind of work — the quiet, focused apprenticeship of your own soul, which echoes that initial undertone of the eight of pentacles. you're being asked to reflect on what truly sustains you, to understand the wisdom gained from past mistakes, and to find your own inner guidance. the warmth you seek might not be in the brightly lit window, but in the lamp you carry, carefully lit and protected within your own quiet space.
 
 ---
-*september 20, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 20, 2026 · archived at cassette.help*

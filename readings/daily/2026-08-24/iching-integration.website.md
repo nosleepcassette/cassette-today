@@ -271,4 +271,4 @@ The interaction between the changing lines of the hexagram and the tarot cards a
 
 Practically, this means embracing a posture of simplicity, authenticity, and patience. It means recognizing when we are out of alignment and taking steps to return to our true nature, without forcing or manipulating circumstances. It involves trusting in the natural order of things and allowing events to unfold without interference, just as the image of thunder rolling under heaven suggests. The day ahead is about perseverance, innocence, and a deep trust in the universe's ability to restore balance and harmony when we align ourselves with truth and simplicity.
 
-*august 24, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 24, 2026 · archived at cassette.help*

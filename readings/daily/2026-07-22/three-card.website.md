@@ -203,4 +203,4 @@ the moon in pisces amplifies this, pulling you deeper into your feeling world, m
 but this isn't a permanent state. the eight of wands is the exhale after the deep dive. it’s the sun coming out after the moon has done its work. you are being asked to sit with this ambiguity, to trust your gut feelings even if they don't make logical sense right now. the messages you're receiving, the insights bubbling up, might be symbolic, dreamlike. don't dismiss them. this period of feeling your way through the unknown is priming you for a rapid shift. once the moon's veils lift, once you've truly felt and processed what the devil holds for you, the path will clear. and then, things will move. swiftly.
 
 ---
-*july 22, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 22, 2026 · archived at cassette.help*

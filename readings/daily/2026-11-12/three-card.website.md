@@ -197,4 +197,4 @@ this morning's card was Three of Pentacles: craftsmanship, teamwork, skill. that
 so here's the move: treat today's work as practice. one task, done with care, in coordination with someone else if possible. the nine of swords shows up when you isolate with your worry. the three of pentacles is the antidote -- collaboration, planning, skill applied to something concrete. do that today, and the future stays open instead of collapsing into fear.
 
 ---
-*2026-11-12 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-12 -- archived at cassette.help*

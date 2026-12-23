@@ -4,12 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#05070a">
-<title>NO SLEEP CASSETTE · natal chart</title>
+<title>NO SLEEP CASSETTE · natal chart</title><script>
+ window.nscStore = {getItem(k){try{return localStorage.getItem(k)}catch{return null}},setItem(k,v){try{localStorage.setItem(k,v)}catch{}}};
+ </script>
 <meta name="description" content="Draw your natal chart wheel from a birth date, time and place. Computed in your browser.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='12' fill='%2305070a'/><circle cx='50' cy='50' r='34' fill='none' stroke='%23ffb000' stroke-width='5'/><circle cx='50' cy='50' r='16' fill='none' stroke='%23ffb000' stroke-width='3'/><line x1='16' y1='50' x2='84' y2='50' stroke='%23ffb000' stroke-width='4'/></svg>">
 <link rel="preload" href="../beat/fonts/NoSleepDrip-Regular.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../beat/chrome.css">
-<script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('nsc-theme')||'amber')}catch(e){}</script>
+<script>try{document.documentElement.setAttribute('data-theme',window.nscStore.getItem('nsc-theme')||'amber')}catch(e){}</script>
 <style>
 /* fonts are self-hosted so the wheel looks the same everywhere and PNG export can embed them */
 @font-face{font-family:VT323;src:url(fonts/vt323.woff2) format("woff2");font-display:swap}
@@ -94,22 +96,42 @@ ol.steps{margin:.4rem 0 1rem 1.4em;color:var(--dim);max-width:72ch}ol.steps li{m
   #wheel{max-width:600px;break-after:page}
 }
 </style>
+<link rel="stylesheet" href="../studio.css">
+<link rel="stylesheet" href="../deck/phosphor.css">
+<script src="../deck/config.js"></script>
+<script src="../deck/deck.js" defer></script>
 </head>
-<body>
+<body data-page="chart">
 <div class="crt-vignette" aria-hidden="true"></div>
-<div class="tui-bar tui-top" role="banner">
+<div class="mobile-head"><button type="button" aria-expanded="false" aria-controls="bays" id="rack-open">☰ rack</button><a href="../index.html">NSC / CHART</a><a href="../about.html#book">book ↗</a></div>
+ <button type="button" hidden id="dimmer" aria-label="Close rack"></button>
+ <div id="apparatus" aria-hidden="true"><pre id="engrave"></pre></div>
+ <script src="../deck/machine.js"></script><script src="../deck/draw.js"></script>
+ <div class="plaque" aria-hidden="true">NSC • MODEL 86</div><div class="lamp"></div>
+ <div class="screen-keys"><button id="zoom" aria-label="Toggle large screen">[ + ]</button>
+ <button data-switch="theme">mono</button><button data-switch="effects">vhs</button><button data-switch="type">vga</button></div>
+ <div class="signal" aria-hidden="true"></div>
+ <div class="monitor-label"><span>◉ &nbsp;NO SLEEP CASSETTE</span><span> / &nbsp;CHART</span><span class="progress"><i></i></span><span>PT</span> <time id="pacific-clock"></time></div>
+ <div class="tui-bar tui-top" role="banner">
   <span class="tui-mode">CHART</span>
   <span class="tui-title">NO SLEEP CASSETTE · natal chart</span>
-  <nav class="tui-nav" aria-label="Site navigation">
-    <a href="../index.html">today</a><span class="nav-sep">·</span><a href="../archive.html">archive</a><span class="nav-sep">·</span><a href="../samples.html">samples</a><span class="nav-sep">·</span><a href="../beat/">beat</a><span class="nav-sep">·</span><a href="../about.html">about</a>
+  <div class="rack-label">N S C &nbsp; / &nbsp; SELECT</div><nav id="bays" class="tui-nav" aria-label="Site navigation">
+    <a href="../index.html">today</a>
+    <a href="../archive.html">archive</a>
+    <a href="../samples.html">samples</a>
+    <a href="../chart/index.html" class="active" aria-current="page">chart</a>
+    <a href="../beat/index.html">beat</a>
+    <a href="../about.html">about</a>
+    <a class="nav-book" href="../about.html#book">venmo / etsy</a>
   </nav>
-  <span class="tui-leds" aria-hidden="true"><span class="led led-rec">●</span><span class="led led-pwr">●</span><span class="led led-live">●</span></span>
+  <button aria-label="Open the archive" class="tape-door" data-tapes><span>C - 6 0 &nbsp; • &nbsp; A</span><b>✛</b><b>✛</b></button>
+ <div class="meters" aria-hidden="true"><span>▮▮▮▮▮</span><br><span>▮▮▮</span></div><span class="tui-leds" aria-hidden="true"><span class="led led-rec">●</span><span class="led led-pwr">●</span><span class="led led-live">●</span></span>
 </div>
 
 <main class="tui-main" id="main" tabindex="0" aria-label="natal chart">
 <div class="inner wide">
   <h1 class="drip">natal chart</h1>
-  <p class="lede">Enter a birth date, time and place to draw the wheel: every planet by sign, degree and house, the aspects between them, and the element balance. It's computed on this device and nothing you type is sent anywhere. Want to hear it? <a href="../beat/">Turn it into a beat.</a></p>
+  <p class="lede">Enter a birth date, time and place to draw the wheel: every planet by sign, degree and house, the aspects between them, and the element balance. It's computed on this device and nothing you type is sent anywhere. Want to hear it? <a href="../beat/index.html">Turn it into a beat.</a></p>
 
   <form id="form" autocomplete="off">
     <div class="form">
@@ -150,7 +172,7 @@ ol.steps{margin:.4rem 0 1rem 1.4em;color:var(--dim);max-width:72ch}ol.steps li{m
           <button class="btn ghost" id="png" type="button">download PNG</button>
           <button class="btn ghost" id="print" type="button">print</button>
           <button class="btn ghost" id="share" type="button">copy link</button>
-          <a class="btn ghost" id="tobeat" href="../beat/">make it a beat</a>
+          <a class="btn ghost" id="tobeat" href="../beat/index.html">make it a beat</a>
         </div>
         <p class="meta noprint" id="sharenote"></p>
       </div>
@@ -164,22 +186,27 @@ ol.steps{margin:.4rem 0 1rem 1.4em;color:var(--dim);max-width:72ch}ol.steps li{m
 
     <section class="noprint" id="getread">
       <h2 class="drip">get it read</h2>
-      <p class="lede">The chart is free. The reading is the part you pay for: pick a tier, pay for it, and send your chart code. Readings come back by email.</p>
+      <p class="lede">The chart is free. For readings by email, check the <a href="../about.html#book" target="_blank" rel="noopener">Venmo / Etsy menu ↗</a>.</p>
       <ol class="steps">
         <li>Copy your chart code. It holds your birth data and placements, so whoever reads it sees exactly this chart.
           <textarea class="code" id="code" readonly rows="3" aria-label="your chart code"></textarea>
           <div class="row"><button class="btn ghost sm" id="copycode" type="button">copy chart code</button><span class="meta" id="codenote"></span></div></li>
-        <li>Pay for a tier below: directly (<span id="paywith">Venmo</span>) or on Etsy.</li>
+        <li>Keep your name, question and chart code out of the payment note.</li>
         <li>Paid directly? <a id="mail" href="#">Email the code</a> with your question. On Etsy, paste the code into the personalization box when you check out and you're done.</li>
       </ol>
-      <h3>tiers</h3><div class="tiers" id="tiers"></div>
-      <h3>bundles</h3><div class="tiers" id="bundles"></div>
-      <p class="meta">Single readings, from one tarot card to a yearly overview, are on the <a href="../about.html">about page</a>. Prices are negotiable and trades are welcome: just ask.</p>
+      <a class="book-link" href="../about.html#book" target="_blank" rel="noopener">venmo / etsy ↗</a>
     </section>
   </section>
 
   <p class="foot">Planet positions from <a href="https://github.com/cosinekitty/astronomy">astronomy-engine</a> (MIT); places from <a href="https://www.geonames.org">GeoNames</a> (CC BY 4.0); symbols in Noto Sans Symbols (OFL). <a href="../beat/LICENSES.txt">licences</a>.</p>
 </div>
+<div class="growth" aria-hidden="true"><pre>           .::::.                  .-~~-.                       .:::.
+    _     /: .  :\    .--.       .' .: . ':         .::.       /:.  .\     _
+ .-(:)-. /.:  :. :\  /: . \     /:. .  :. .\    _  / . :\     /:  .  :\ .-(:)-.
+(_______)\________/ (______)   (____________)  (:) \____/    (________)(_______)
+   ) (      |  |      ) (         \|   |/       |   ) (         |  |      ) (
+.,.| |....,.)  (..::..| |...::...,.|   |.,..::..|.,.| |..::..,..)  (...::.| |.,.</pre></div>
+ <footer class="credit"><a href="../deck/CREDITS.txt">type credits</a> &nbsp; / &nbsp; NO SLEEP CASSETTE</footer>
 </main>
 <script src="../beat/astronomy.min.js"></script>
 <script src="../beat/chart.js"></script>
@@ -187,5 +214,11 @@ ol.steps{margin:.4rem 0 1rem 1.4em;color:var(--dim);max-width:72ch}ol.steps li{m
 <script src="../menu.js"></script>
 <script src="wheel.js"></script>
 <script src="app.js"></script>
-</body>
+<div class="transport" aria-label="Display controls">
+ <button type="button" title="Previous" aria-label="Previous" id="back">◀◀</button>
+ <button type="button" title="Stop effects" aria-label="Stop effects" id="stop">■</button>
+ <button type="button" title="Play effects" aria-label="Play effects" id="play">▶</button>
+ <button type="button" title="Next" aria-label="Next" id="forward">▶▶</button>
+ <button type="button" title="Archive" aria-label="Archive" data-tapes>▲</button></div>
+ </body>
 </html>

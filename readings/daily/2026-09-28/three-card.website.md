@@ -203,4 +203,4 @@ but saturn in pisces is quietly, subtly, eroding the very definition of those bo
 the ace of pentacles reversed in your future suggests that the new opportunity, the fresh start, is there. it is. but it’s struggling. it can't quite take hold because the soil isn't ready, or the conditions aren't right. this isn’t about a lack of potential, it’s about a lack of reception. if you’re clenching so tightly to what you have, if you’re so focused on defending past gains, how can you open your hand to receive something new? the high priestess, whispering from the deep, knows that sometimes the greatest security isn’t in holding tight, but in trusting the flow. in allowing for a little mess, a little uncertainty, for something radically new to grow. it’s time to decide if the security you’ve built is a fortress, or a cage.
 
 ---
-*september 28, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 28, 2026 · archived at cassette.help*

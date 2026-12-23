@@ -186,4 +186,4 @@ so, how do these cards relate to each other — what's the thread that runs thro
 it's interesting, because the Two of Cups, which was the single card this morning, was all about partnership, attraction, and harmony — and that sets a tone for the whole reading. It's like, you're being called to find that harmony within yourself, to trust your inner voice, and to communicate clearly with others. 
 the moon in virgo, venus in leo, and mercury in libra all support this — they're all about attention to detail, heart, passion, balance, and communication. It's a time to get clear, to trust your emotions, and to speak your truth. 
 you're not alone in this — you've got your inner guidance, and you've got the support of the universe. It's a time to trust, to have faith, and to take the next step — not impulsively, but with awareness, and with a sense of curiosity and wonder. 
-*august 18, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 18, 2026 · archived at cassette.help*

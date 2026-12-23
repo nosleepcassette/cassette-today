@@ -86,5 +86,5 @@ So the practical read: name one obligation out loud, to another human being, and
 
 ---
 
-*november 20, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 20, 2026 · archived at cassette.help*
 

@@ -80,4 +80,4 @@ this is the kind of momentum that feels like loneliness at first. nobody's cheer
 
 keep your shoulders down. your eyes on the horizon. the horses know what you want — they just need you to mean it.
 
-*june 14, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 14, 2026 · archived at cassette.help*

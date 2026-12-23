@@ -13,7 +13,7 @@ the kind where you can finally exhale.
 you put in the work.
 now, you get to enjoy it.
 
-full reading at cassette.help · book yours → ko-fi.com/nosleepcassette
+full reading at cassette.help
 === WEBSITE (single-card, gemini) ===
 ## the card
 

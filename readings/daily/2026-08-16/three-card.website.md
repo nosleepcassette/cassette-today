@@ -192,4 +192,4 @@ you're being asked to navigate this landscape with courage, with heart, and with
 it's a lot to take in. 
 but you're ready.
 
-*august 16, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 16, 2026 · archived at cassette.help*

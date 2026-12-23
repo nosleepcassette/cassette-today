@@ -275,4 +275,4 @@ The tarot and the I Ching see the same thing from different angles — both are 
 
 Practically, this means that today, we should carry a sense of humility, of openness, of being willing to receive what is being offered. We should be mindful of our own needs, and the needs of those around us, and approach them with a sense of care, of attention. We should be careful about what we're putting into our bodies, and what we're putting out into the world. And we should trust that the act of nourishment is not just about what we're doing, but about how we're doing it — that the universe is always providing, always nourishing, and that we just need to be in the right place, at the right time, with the right posture.
 
-*august 9, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 9, 2026 · archived at cassette.help*

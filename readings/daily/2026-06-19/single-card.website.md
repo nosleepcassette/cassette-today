@@ -80,4 +80,4 @@ this is not a day for half-measures. pick one thing. the one you keep circling b
 
 if you're waiting for a sign, this is it. the table is set. the tools work. you're the one holding them.
 
-*june 19, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 19, 2026 · archived at cassette.help*

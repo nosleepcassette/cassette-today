@@ -272,4 +272,4 @@ The I Ching complicates the tarot by adding a sense of the larger, universal for
 
 Practically, this means that you should carry a sense of patience, and of gradual growth, into your day. Allow the great forces of the universe to shape you, and don't try to force your will upon the world. Take small, daily actions that will eventually accumulate into something great and powerful. Keep your own counsel, and allow the world to unfold without your constant interference. 
 
-*august 2, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 2, 2026 · archived at cassette.help*

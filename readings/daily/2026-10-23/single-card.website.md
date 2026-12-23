@@ -77,4 +77,4 @@ if the answer is still no, let it be a considered no. you don't have to manufact
 
 ---
 
-*october 23, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 23, 2026 · archived at cassette.help*

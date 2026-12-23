@@ -76,4 +76,4 @@ the fix isn't to put the fire out. it's to stop using it as a weapon. charisma w
 
 ---
 
-*july 28, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 28, 2026 · archived at cassette.help*

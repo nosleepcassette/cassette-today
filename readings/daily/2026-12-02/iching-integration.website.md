@@ -284,5 +284,5 @@ You cannot out-think a material shortage by starving your own capacity to receiv
 
 ---
 
-*december 2, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*december 2, 2026 · archived at cassette.help*
 

@@ -300,5 +300,5 @@ Mercury in Scorpio gives the day its knife. Ask the question you have been circl
 
 The practical instruction is simple: increase what makes you more honest, more alive, and more capable of choosing. Reduce what keeps you frightened, fogged, or performing generosity in exchange for love. Make one clean move across the water. Then pay attention to what you are feeding with it.
 
-*november 28, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 28, 2026 · archived at cassette.help*
 

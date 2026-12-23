@@ -76,4 +76,4 @@ think of it as the quiet hum between movements. you're not idle; you're cultivat
 
 ---
 
-*october 25, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 25, 2026 · archived at cassette.help*

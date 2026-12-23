@@ -196,4 +196,4 @@ the knight of pentacles reversed is the undertow — it's the feeling of being s
 
 stay. that's the whole reading.
 
-*july 15, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 15, 2026 · archived at cassette.help*

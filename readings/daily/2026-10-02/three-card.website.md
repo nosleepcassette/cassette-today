@@ -34,4 +34,4 @@ today, let a pause become a steering decision. answer the message that clarifies
 
 ---
 
-*october 2, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 2, 2026 · archived at cassette.help*

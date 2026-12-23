@@ -82,4 +82,4 @@ saturn in pisces is the real tension here. you're being asked to trust structure
 
 what this means together: you're ready for a teacher, but you have to admit you're a student first. that's the trade. the hierophant doesn't hand you the keys unless you're willing to be the one who locks up at night.
 
-*june 4, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 4, 2026 · archived at cassette.help*

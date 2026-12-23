@@ -77,4 +77,4 @@ which can be liberating.
 or terrifying. 
 depending on what you're facing. 
 either way, it's real. 
-*july 21, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 21, 2026 · archived at cassette.help*

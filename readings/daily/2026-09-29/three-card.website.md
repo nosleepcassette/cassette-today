@@ -199,4 +199,4 @@ but the collapse, as brutal as it was, cleared the path. it wasn't just an endin
 and that's exactly what makes the two of cups in your future so potent. it’s not a superficial attraction. it’s a partnership forged in the fires of your past, grounded in the honest reckoning of your present. you’ve learned what you won’t tolerate, what you truly deserve, and what genuine mutuality feels like. this connection will be different, built on a foundation of clear-eyed truth, not on the exhausting pursuit of an unattainable ideal. you’ve done the work, and the universe is ready to meet you halfway.
 
 ---
-*september 29, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 29, 2026 · archived at cassette.help*

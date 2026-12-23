@@ -289,4 +289,4 @@ the thread here is about identifying what exactly you’re defending. is it wort
 the future, the Knight of Cups, offers a profound shift. after the defense, after the difficult work of remedying and the necessary stripping away, there's an opening for a new, gentler emotional landscape. this knight comes bearing feelings, intuition, a tender offering. it suggests that once you’ve done the hard work of addressing the decay, of letting things fall away, you’ll be open to a more authentic, heart-centered experience. this isn't about fighting anymore. it's about receiving, about connecting. the isolation of the Five of Pentacles gives way to a sensitive, empathetic engagement with the world. the work you do now, the uncomfortable truths you face, are clearing the path for this emotional renewal. you are being asked to clean house, to mend what's salvageable, and to release what's not, so that you can step into a space of genuine feeling, unburdened by the past's slow rot.
 
 ---
-*august 16, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 16, 2026 · archived at cassette.help*

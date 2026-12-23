@@ -84,5 +84,5 @@ There is room for reconciliation, but begin with yourself. Let the old version o
 
 ---
 
-*november 18, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 18, 2026 · archived at cassette.help*
 

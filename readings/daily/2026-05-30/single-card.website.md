@@ -76,4 +76,4 @@ the temptation with this card is to treat it as a finish line — to think "okay
 
 if you feel restless, that's the old habit of striving talking. don't mistake stillness for stagnation. the nine of pentacles knows that true refinement happens in the pause — in the decision to not add anything, to not fix anything, to not prove anything. you've already proven it. the garden is full. the falcon is fed. you can sit down now.
 
-*may 30, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 30, 2026 · archived at cassette.help*

@@ -204,4 +204,4 @@ rest doesn't owe anyone a dramatic comeback. let the next connection be measured
 
 ---
 
-*october 23, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 23, 2026 · archived at cassette.help*

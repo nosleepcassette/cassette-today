@@ -78,4 +78,4 @@ There's a particular kind of power in being the person who makes things feel saf
 
 So here's what she's asking you today: what needs your hands, not your worry? What can you stabilize, even a little, right now? You don't need to fix everything. You just need to be where you are, doing what you do, with the full weight of your attention behind it. That's enough. That's always been enough.
 
-*june 9, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 9, 2026 · archived at cassette.help*

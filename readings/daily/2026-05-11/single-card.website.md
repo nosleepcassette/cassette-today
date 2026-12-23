@@ -73,4 +73,4 @@ mercury in gemini is not helping. it is feeding you a hundred different rational
 the sky is amplifying the friction, but the card is asking you to sit in it. you do not need to accelerate out of this discomfort. you need to let the engine cool. doing nothing right now is harder than doing the wrong thing, which is exactly why it is the only move you have. let the impulse crest and break. watch it die down. you will still be here when the smoke clears, and you will be glad you did not set the house down around you just to feel the heat.
 
 ---
-*may 11, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 11, 2026 · archived at cassette.help*

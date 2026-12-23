@@ -206,5 +206,5 @@ So: this week, name the thing you've been circling and pick a direction. The Two
 
 ---
 
-*november 26, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 26, 2026 · archived at cassette.help*
 

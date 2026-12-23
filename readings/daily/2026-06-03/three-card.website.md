@@ -187,4 +187,4 @@ the key is to stay grounded and focused, even as things are changing around you 
 it's a complex mix, but the basic idea is that you're moving forward, and you need to be ready to adapt to changing circumstances — stay grounded, stay focused, and trust that you've got the skills and resources you need to navigate whatever comes next. 
 you're not just reacting to things as they come up; you're looking ahead, anticipating what's next. 
 and that's a good thing. 
-*june 3, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 3, 2026 · archived at cassette.help*

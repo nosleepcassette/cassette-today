@@ -19,4 +19,4 @@ The reversed Ace brings your attention back to the ground. You do not need certa
 
 ---
 
-*2026-11-08 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-08 -- archived at cassette.help*

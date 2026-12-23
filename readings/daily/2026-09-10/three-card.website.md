@@ -197,4 +197,4 @@ the journey from the king of pentacles to the king of cups is a profound shift, 
 you’re being called to see through any veils, to trust your gut when things feel off, and to lead with genuine compassion, even when facing illusions. it’s a demanding kind of work, this emotional truth-seeking. and that’s precisely why the four of swords waits for you in the future. it’s the quiet after the storm, the essential pause needed to integrate the deep emotional intelligence you’re cultivating now. you’ve been doing a lot, holding a lot — it’s okay to step back, to let the dust settle, and simply *be*. you’ve earned that peace.
 
 ---
-*september 10, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 10, 2026 · archived at cassette.help*

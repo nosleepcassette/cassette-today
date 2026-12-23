@@ -77,4 +77,4 @@ this isn’t just a moment of indecision; it’s a full-on audit of your allegia
 the real tension arrives with venus square pluto, pushing you into a corner where relationships, partnerships, and your sense of fairness are being ruthlessly tested. you're being asked to make a choice that could fundamentally alter a significant connection, and the stakes feel incredibly high. this isn't just about what you *want*; it's about what you're willing to sacrifice, or perhaps more accurately, what you refuse to compromise on. the moon in scorpio ensures that whatever decision you arrive at, it will be rooted in a deep, perhaps unsettling, emotional truth. it’s time to stop ignoring the uncomfortable feelings, the hidden currents that have been pulling you off course. you have to face the real reason for the *conflict* within, and then, slowly, deliberately, choose your truth.
 
 ---
-*september 8, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 8, 2026 · archived at cassette.help*

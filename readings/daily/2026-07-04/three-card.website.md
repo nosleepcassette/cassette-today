@@ -194,4 +194,4 @@ You're being invited to integrate the lessons of the past, and bring them into t
 It's a time for refinement, discipline, and discernment — but also for action, variety, and self-expression. 
 The key is to find a balance between these different energies — to stay grounded, while still allowing yourself to explore, and grow.
 
-*july 4, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 4, 2026 · archived at cassette.help*

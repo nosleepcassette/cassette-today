@@ -198,4 +198,4 @@ the five of swords isn't a prophecy. it's a warning — and warnings are gifts i
 
 you've got the receipts. you've got the structure. now don't let someone else's desperation drag you into a fight that isn't yours.
 
-*july 31, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 31, 2026 · archived at cassette.help*

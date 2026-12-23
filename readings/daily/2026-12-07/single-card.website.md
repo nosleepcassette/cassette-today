@@ -86,5 +86,5 @@ Let the wheel pause without chasing it. Look at what remains when the momentum d
 
 ---
 
-*december 7, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*december 7, 2026 · archived at cassette.help*
 

@@ -88,5 +88,5 @@ Let the old thing warm you. Then say what you need.
 
 ---
 
-*november 29, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 29, 2026 · archived at cassette.help*
 

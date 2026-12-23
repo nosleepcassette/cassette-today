@@ -209,5 +209,5 @@ The Empress reversed wants you to stop waiting for something to grow in a pot wi
 
 ---
 
-*december 6, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*december 6, 2026 · archived at cassette.help*
 

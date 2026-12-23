@@ -34,4 +34,4 @@ choose one practical truth to put on paper. what do you have, what do you need, 
 
 ---
 
-*october 6, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 6, 2026 · archived at cassette.help*

@@ -199,4 +199,4 @@ Now, you’re in the messy, brave process of seeing that. The Devil reversed is 
 The thread here is about simplifying. It’s about recognizing that the fear that drove your past actions created a present bind, and now, releasing that bind will require you to drop the endless juggling. You cannot carry everything forward. You cannot maintain the old facade while building a new reality. The solution isn't to find a better way to juggle, but to decide what truly matters, and let the rest fall. The freedom you’re seeking means less, not more.
 
 ---
-*october 28, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 28, 2026 · archived at cassette.help*

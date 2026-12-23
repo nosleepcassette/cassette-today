@@ -289,4 +289,4 @@ The tarot and the I Ching are seeing the same moment from two different elevatio
 
 What this means practically: stop trying to start. You are the good horse following others today. You practice. You maintain the vehicle. You do the unglamorous, repetitive work of staying ready. When the pressure forces a release, it will not look like a grand, fiery launch. It will look like you quietly dropping something you no longer need to carry. The sincere decrease is the action. The crossing of the great water comes later, and it will not require a spark. It will require the steady, accumulated weight of everything you have already done, finally allowed to move.
 
-*may 12, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 12, 2026 · archived at cassette.help*

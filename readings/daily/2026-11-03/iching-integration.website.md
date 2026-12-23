@@ -72,4 +72,4 @@ The goose doesn't need to make the branch into a home forever. It needs a place 
 Keep the boundary without turning it into a wall. The practiced care of Eight of Pentacles can support a meeting of equals, while the goose reminds you that even a promising connection needs a livable place to land. You can be warm and still choose the pace.
 ---
 
-*2026-11-03 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-03 -- archived at cassette.help*

@@ -74,4 +74,4 @@ a quiet sky and the fool. this is the part people miss: thresholds don't always 
 
 the fool wants you to trust the quiet. not all beginnings announce themselves. some of them just arrive in the pause between one thing and the next. you don't need to manufacture urgency. you don't need to wait for a sign. the sign is that you can still move. the sign is that you're still asking the question. that's enough. take the step. let the ground meet you.
 
-*june 16, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 16, 2026 · archived at cassette.help*

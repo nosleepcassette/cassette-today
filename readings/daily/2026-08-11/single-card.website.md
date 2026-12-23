@@ -73,4 +73,4 @@ it's a time to question everything, to challenge your assumptions, and to seek o
 ## what it means together
 when you combine the energy of the reversed hierophant with the transits in the sky, you get a sense of revolution, of turning things upside down, and creating a new order. the moon in aquarius is all about humanitarian pursuits, and creating a sense of community — but the hierophant, reversed, suggests that this community should be based on shared values, rather than rigid dogma. venus in leo adds a sense of creativity, and generosity, to your relationships — but the hierophant, reversed, reminds you that true creativity, and generosity, can only come from a place of authenticity, and nonconformity. mars in scorpio, meanwhile, is all about penetrating to the heart of the matter — and the hierophant, reversed, suggests that this penetration should be directed inward, toward your own beliefs, and assumptions. 
 
-*august 11, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 11, 2026 · archived at cassette.help*

@@ -200,4 +200,4 @@ the thread running through the spread is about finally dropping the white-knuckl
 the morning's ten of cups promised a baseline of harmony. the spread says you are walking right into it. take the invitation. eat the meal. the other shoe is not dropping.
 
 ---
-*may 14, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 14, 2026 · archived at cassette.help*

@@ -198,4 +198,4 @@ the emperor reversed is where the tension lands. mercury in taurus wants to hold
 
 the high priestess opened this day by asking you to trust what you can't yet prove. the spread closes by asking you to prove it anyway — not through force, not through strategy, but through the kind of soft courage that lets a door stay open when you don't know who's on the other side.
 
-*june 12, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 12, 2026 · archived at cassette.help*

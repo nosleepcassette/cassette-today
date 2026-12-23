@@ -199,4 +199,4 @@ venus in taurus is the anchor. what do you actually want? not what sounds good. 
 
 ---
 
-*may 13, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 13, 2026 · archived at cassette.help*

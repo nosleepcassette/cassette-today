@@ -287,4 +287,4 @@ Saturn in Aries in the 7th says the restrictions showing up in your partnerships
 
 The hexagram becomes Approaching. That's where you're headed. Not away from restriction, but through it, toward something you can finally get close to. The boundary you set today is not a wall. It's a doorframe.
 
-*may 31, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 31, 2026 · archived at cassette.help*

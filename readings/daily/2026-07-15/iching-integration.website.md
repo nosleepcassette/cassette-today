@@ -296,4 +296,4 @@ The hexagram's changing lines point to the remedy. Line 2 says remorse disappear
 
 So the posture for today: keep the wind blowing. Keep the thunder coming when it comes. Don't mistake stillness for stagnation. The Knight reversed is only a warning if you let him be the whole story. You're not stuck. You're waiting for the direction to clarify. It will. You've already got somewhere to go — you just need to remember what it is.
 
-*july 15, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 15, 2026 · archived at cassette.help*

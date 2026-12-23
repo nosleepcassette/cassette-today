@@ -206,4 +206,4 @@ you don't need to recover your most commanding self before taking that step. let
 
 ---
 
-*october 16, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 16, 2026 · archived at cassette.help*

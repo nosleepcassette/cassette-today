@@ -3,7 +3,7 @@
 {
 /* ---------- pay settings + reading menu come from ../menu.js (generated from
    natal-beats/about/menu.py, the same source as the about page) ---------- */
-const PAY = MENU.pay, TIERS = MENU.tiers, BUNDLES = MENU.bundles;
+const PAY = MENU.pay;
 
 const $ = id => document.getElementById(id), esc = BF.esc, W = WHEEL;
 let CH = null, F = null, LOOK = "dark";
@@ -56,19 +56,9 @@ function render(f) {
 }
 
 /* ---------- get it read: pay buttons + prefilled email ---------- */
-function venmoUrl(t) {
-  if (!PAY.venmo) return PAY.shop;
-  const note = `${t.name} (${(F && F.name) || "chart"})`;
-  return `https://venmo.com/${encodeURIComponent(PAY.venmo)}?txn=pay&amount=${t.price}&note=${encodeURIComponent(note)}`;
-}
 function payButtons() {
-  const row = t => `<div class="tier"><div><span class="nm">${esc(t.name)}</span> · <span class="pr">$${t.price}</span>${t.time ? ` <span class="tt">· ${esc(t.time)}</span>` : ""}</div>
-    <div class="row"><a class="btn sm" href="${esc(venmoUrl(t))}" target="_blank" rel="noopener">${PAY.venmo ? "Venmo" : "Etsy"} $${t.price}</a><a class="btn ghost sm" href="${esc(PAY.etsy[t.id] || PAY.shop)}" target="_blank" rel="noopener">Etsy</a></div>
-    <p>${esc(t.what)}</p></div>`;
-  $("paywith").textContent = PAY.venmo ? "Venmo" : "Etsy";
-  $("tiers").innerHTML = TIERS.map(row).join(""); $("bundles").innerHTML = BUNDLES.map(row).join("");
   const body = `Tier: \nPaid as (name on the payment): \nStyle (screen = black, house = dark amber, ink = black and white print): screen\nMy question: \n\nChart code:\n${$("code").value}\n`;
-  $("mail").href = `mailto:${PAY.email}?subject=${encodeURIComponent("reading: " + ((F && F.name) || "my chart"))}&body=${encodeURIComponent(body)}`;
+  $("mail").href = `mailto:${PAY.email}?subject=${encodeURIComponent("reading")}&body=${encodeURIComponent(body)}`;
 }
 $("copycode").addEventListener("click", async () => {
   try { await navigator.clipboard.writeText($("code").value); $("codenote").textContent = "copied"; }

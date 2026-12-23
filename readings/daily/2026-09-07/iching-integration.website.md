@@ -277,4 +277,4 @@ the future card, the sun, aligns beautifully with your destination hexagram, the
 stop forcing, stop overthinking. don’t dig for problems that aren't there. trust the subtle, inner voice that’s trying to guide you. let your influence be like the wind—persistent, gentle, pervasive, not a battering ram. seek out the fundamental truths, the deep well within yourself. the path to the sun, to clarity and joy, is paved with quiet, gentle, persistent effort, not frantic worry. you already carry the well within you; you just need to find the rope.
 
 ---
-*september 7, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 7, 2026 · archived at cassette.help*

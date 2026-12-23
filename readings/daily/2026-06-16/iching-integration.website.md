@@ -272,4 +272,4 @@ practically, this means that we need to find a balance between our individual as
 it means that we need to be persevering, persistent, and strong, like the earth and water, and that we need to be open to the possibilities and uncertainties of the future, like the fool. 
 it means that we need to let go of our fears and illusions, and find clarity and illumination in the darkness, like the moon reversed. 
 and it means that we need to stay grounded, nourished, and flowing, like the earth and water, and that we need to recognize the importance of beauty, joy, and love in our lives, like venus in taurus. 
-*june 16, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 16, 2026 · archived at cassette.help*

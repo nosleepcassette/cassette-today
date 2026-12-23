@@ -86,4 +86,4 @@ the card says: stop treating people like opposing counsel. the sky says: you're 
 
 put the sword down. not because you're wrong — because being right isn't the same as being whole.
 
-*may 29, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 29, 2026 · archived at cassette.help*

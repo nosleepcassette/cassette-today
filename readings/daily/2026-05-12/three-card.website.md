@@ -196,4 +196,4 @@ the empress asks you to enjoy the fruit that is actually ripe. the ten of swords
 
 ---
 
-*may 12, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 12, 2026 · archived at cassette.help*

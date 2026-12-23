@@ -200,4 +200,4 @@ The Chariot this morning was the reminder that you're driving. Not fate, not oth
 
 The Ten of Pentacles is what happens when you keep driving straight.
 
-*june 14, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 14, 2026 · archived at cassette.help*

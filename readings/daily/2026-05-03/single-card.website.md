@@ -36,4 +36,4 @@ pentacles after wands after swords after majors — the energy is grounding. the
 
 ---
 
-*may 3, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 3, 2026 · archived at cassette.help*

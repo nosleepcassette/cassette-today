@@ -196,5 +196,5 @@ you have to choose alignment over the comfort of hiding. stop calculating every 
 
 ---
 
-*december 2, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*december 2, 2026 · archived at cassette.help*
 

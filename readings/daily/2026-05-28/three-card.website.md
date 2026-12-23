@@ -198,4 +198,4 @@ the two of cups reversed this morning was the whisper before the reading: someth
 
 you don't need more information. you need to stop moving long enough to hear what you already know. the rest is just the lion learning to close its mouth.
 
-*may 28, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 28, 2026 · archived at cassette.help*

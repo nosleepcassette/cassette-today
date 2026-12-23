@@ -270,4 +270,4 @@ you're being asked to step back from the raw, unrefined energy of the reversed k
 this means looking at the "small matters" where grace has success. it’s about clearing up current affairs—the image of the hexagram—making sure your professional dealings, your communications, your personal presentation are all in order. you don't need to reinvent the wheel, but you need to polish it. make sure your work is visible, that its value is clear, that your efforts are communicated with a certain finesse. the king of wands doesn't just stomp into a room; he enters with purpose, with a presence that commands respect. you can cultivate that by first paying attention to the details, the adorning touches that elevate your substance. it’s about making sure your flame illuminates the mountain, rather than just flickering wildly.
 
 ---
-*october 2, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 2, 2026 · archived at cassette.help*

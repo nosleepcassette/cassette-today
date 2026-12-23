@@ -195,4 +195,4 @@ the beauty of the ten of swords, though — and yes, there is a kind of brutal b
 so the thread here is about reclaiming your agency after a significant, painful ending. the chariot demands clarity of purpose. after the overwhelm and the collapse, you get to decide where you’re going next, unburdened by past expectations or the need for external validation. it’s about taking the lessons from that six of wands — the leadership, the confidence — and applying them to a new path, but this time with the self-awareness to avoid the imbalance that led to the ten of swords. you’ve hit bottom; now you build something new, with your own two hands on the wheel, guiding yourself toward a victory that feels entirely your own.
 
 ---
-*august 6, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 6, 2026 · archived at cassette.help*

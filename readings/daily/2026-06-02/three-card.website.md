@@ -188,4 +188,4 @@ and then there's jupiter in aries, which is all about expansion, and exploration
 so what do you do? you take a deep breath, you get things accounted for, you make sure everything is just so — and then you take a risk, you explore, you expand. you let yourself feel pleasure, and beauty, and comfort — and you trust that the universe is going to support you, is going to help you flourish. 
 it's not always easy, but it's what you need to do — you need to trust, you need to let go, you need to allow yourself to feel good, to feel comfortable, to be surrounded by nice things. 
 you are enough. 
-*june 2, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 2, 2026 · archived at cassette.help*

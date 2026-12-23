@@ -279,4 +279,4 @@ the shift to hexagram 4, youthful folly, suggests that this period of keeping st
 this isn't a time for external heroics or grand gestures. it's a time for quiet, internal work. you’ve moved from the open joy of the sun to a more guarded, protective stance. the task now is to ensure that your protection doesn't become a prison. use this moment of stillness not to stop progress, but to process. let your intuition, guided by the page of cups, show you how to truly keep still — not with rigid fear, but with the quiet strength of a mountain. this pause, this learning, is what will allow you to integrate all your experiences and move towards the wholeness of the world. don't resist the quiet. embrace the lesson.
 
 ---
-*july 13, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 13, 2026 · archived at cassette.help*

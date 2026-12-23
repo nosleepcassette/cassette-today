@@ -282,4 +282,4 @@ the future card, the emperor, is the promise of hexagram 25, Without Falsehood. 
 
 
 ---
-*october 5, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 5, 2026 · archived at cassette.help*

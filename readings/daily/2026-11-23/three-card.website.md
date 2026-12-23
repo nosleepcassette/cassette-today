@@ -214,5 +214,5 @@ The Hierophant gives the next instruction: make the lesson repeatable. Choose th
 
 You do not need to force the harvest today. You need to notice what is growing, protect what is real, and keep tending it without turning patience into another form of disappearance.
 
-*november 23, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 23, 2026 · archived at cassette.help*
 

@@ -52,4 +52,4 @@ this week's arc: two of swords and advance on the 1st, two of wands and abundanc
 
 ---
 
-*may 7, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 7, 2026 · archived at cassette.help*

@@ -75,4 +75,4 @@ Judgement called you forward. The hexagram told you how to show up: quietly, wit
 Don't arrive too late.
 
 ---
-*april 29, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*april 29, 2026 · archived at cassette.help*

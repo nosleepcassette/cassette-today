@@ -304,4 +304,4 @@ The sky today has Jupiter in Sagittarius pushing for expansion, Venus in Cancer 
 
 You don't need to fix anything today. You need to see clearly, then eat something real.
 
-*june 8, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 8, 2026 · archived at cassette.help*

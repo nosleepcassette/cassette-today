@@ -31,4 +31,4 @@ This morning's **The Fool (reversed)** held the tension between rushing in and r
 
 ---
 
-*November 17, 2026 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*November 17, 2026 -- archived at cassette.help*

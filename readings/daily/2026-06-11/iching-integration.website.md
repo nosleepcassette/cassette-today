@@ -301,4 +301,4 @@ The hexagram sees all of this and doesn't flinch. It says: yes, you're done with
 
 What this means practically: eat something today. Literally, if that's what it takes. But also — eat the experience you're in right now. Let it nourish you instead of frustrating you. The uninvited guests are coming. Honor them. They're bringing something you'll need for the crossing.
 
-*june 11, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 11, 2026 · archived at cassette.help*

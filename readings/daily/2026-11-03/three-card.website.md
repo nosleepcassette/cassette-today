@@ -202,4 +202,4 @@ There is a difference between defending your work and insisting that no one can 
 
 ---
 
-*2026-11-03 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-03 -- archived at cassette.help*

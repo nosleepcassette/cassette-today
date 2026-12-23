@@ -294,4 +294,4 @@ the nine of pentacles reversed warns what happens if you don't make that choice.
 perseverance furthers. care of the cow brings good fortune. be the fire that clings to something worth burning for, not the meteor that flames up and dies.
 
 ---
-*may 21, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 21, 2026 · archived at cassette.help*

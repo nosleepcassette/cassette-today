@@ -74,4 +74,4 @@ so here's where it gets specific. the three of wands is a fire card — impulsiv
 
 the synthesis here is about timing that doesn't feel like timing. you're not waiting for a sign — you're waiting for your own readiness to catch up to the evidence. the ships are loaded. the wands are watching. the sky says *you have permission to move slow into something fast*. let the solstice light show you what you've already built, even if it doesn't look like a finished thing yet. expansion doesn't always arrive as a bang. sometimes it's just the horizon getting closer because you stopped second-guessing the distance.
 
-*june 21, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 21, 2026 · archived at cassette.help*

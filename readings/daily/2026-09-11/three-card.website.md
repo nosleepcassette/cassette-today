@@ -199,4 +199,4 @@ but that morning’s page of swords, reversed, it’s the background noise, isn�
 your future, however, is asking you to transcend that. strength isn't about defending yourself from the world; it’s about meeting it with an open heart and an iron will. it’s about finding that inner power that doesn’t need to prove anything, that doesn’t need to control, that doesn’t need to be right. it’s the integration of your wildness, your courage, and your compassion, allowing you to walk this new path with grace, not just grit. this isn't about taming the beast, you see. it's about befriending it.
 
 ---
-*september 11, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 11, 2026 · archived at cassette.help*

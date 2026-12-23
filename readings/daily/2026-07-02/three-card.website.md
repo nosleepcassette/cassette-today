@@ -198,4 +198,4 @@ You get to choose how you navigate this journey.
 Take a breath. 
 Let go. 
 Move forward. 
-*july 2, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 2, 2026 · archived at cassette.help*

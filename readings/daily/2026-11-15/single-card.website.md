@@ -72,4 +72,4 @@ if you're in a phase where nothing feels dramatic or exciting, this card is tell
 
 ---
 
-*november 15, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 15, 2026 · archived at cassette.help*

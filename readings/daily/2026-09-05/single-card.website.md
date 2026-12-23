@@ -79,4 +79,4 @@ your moon in virgo means your gut reaction to this upheaval might be to try and 
 this is where mars in leo comes in. while you're processing and balancing, there's a drive within you to respond with courage, to take a stand. it's not about being reckless, but about acting with conviction, even if it feels like you're performing for an audience. let your actions be bold and clear, even when the outcome isn't. the wheel doesn't care for hesitation, but it respects a good, confident pivot. you can't stop the spin, but you can choose how you ride it.
 
 ---
-*september 5, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 5, 2026 · archived at cassette.help*

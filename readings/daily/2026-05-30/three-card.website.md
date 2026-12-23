@@ -202,4 +202,4 @@ The Nine of Pentacles undertone is the quiet truth: you've already built enough 
 
 The thread is this: the grief that opened you, the home that wobbled, and the door you're walking through are all the same journey. You don't leave because you failed. You leave because you finally know what you're looking for.
 
-*may 30, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 30, 2026 · archived at cassette.help*

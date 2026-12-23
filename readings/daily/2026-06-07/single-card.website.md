@@ -82,4 +82,4 @@ this is a green light, but not for recklessness. it's a green light for *committ
 
 the only thing left is to go. not perfectly. not with every question answered. just with enough conviction to make the air move around you.
 
-*june 7, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 7, 2026 · archived at cassette.help*

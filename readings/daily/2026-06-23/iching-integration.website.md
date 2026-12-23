@@ -309,4 +309,4 @@ Hexagram 48 says: line the well. Not tomorrow. Not when it's convenient. Now. Th
 
 Great Exceeding says the weight is coming. But you have somewhere to go. And the well will still be there when you come back.
 
-*june 23, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 23, 2026 · archived at cassette.help*

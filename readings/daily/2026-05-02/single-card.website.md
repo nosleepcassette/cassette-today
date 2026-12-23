@@ -36,4 +36,4 @@ two twos in a row — two of swords into two of wands. the standoff breaks and b
 
 ---
 
-*may 2, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 2, 2026 · archived at cassette.help*

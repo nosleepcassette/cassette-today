@@ -196,4 +196,4 @@ the five of cups isn't a prediction of fresh disaster. it's the emotional conseq
 
 the venus in cancer transit in the 11th house is the quiet thread through all of this. the people who love you don't love you for what you carry. they love you for who you are when you put it down. that's not a consolation. it's the actual door out of the five of cups. you don't have to turn around yet. but it's there.
 
-*june 19, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 19, 2026 · archived at cassette.help*

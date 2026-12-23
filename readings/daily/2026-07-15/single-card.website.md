@@ -74,4 +74,4 @@ When the sky goes quiet and the Knight of Pentacles shows up reversed, the stagn
 
 The boredom is information. The stubbornness is armor you don’t need anymore. Ask yourself: what would happen if you put the half-finished project down and started something you actually wanted to do? Not abandoned — just set aside. The Knight of Pentacles upright knows when to hold. Reversed, he forgets when to release. You don’t have to burn it all down. But you do have to move your feet.
 
-*July 15, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*July 15, 2026 · archived at cassette.help*

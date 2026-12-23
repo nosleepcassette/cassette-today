@@ -210,5 +210,5 @@ The sky makes this personal. Scorpio is stripping the varnish from the self, whi
 
 The Page of Cups offers the smaller, stranger path. Notice the feeling before you organize it into evidence. Let intuition speak before suspicion cross-examines it. You do not need to make every truth into a verdict. You need to stop choosing what keeps you divided, stop defending what is draining you, and release what you were only gripping because losing it frightened you.
 
-*november 21, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 21, 2026 · archived at cassette.help*
 

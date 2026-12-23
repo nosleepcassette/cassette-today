@@ -200,4 +200,4 @@ The present moment is the hinge. You’re still in the reversed ten of cups, sti
 
 You fought for this. You tried to fix it. Now you get to choose what’s worth carrying forward — and what you’re finally ready to set down.
 
-*june 27, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 27, 2026 · archived at cassette.help*

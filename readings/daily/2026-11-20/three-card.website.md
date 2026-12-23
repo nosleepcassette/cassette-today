@@ -206,5 +206,5 @@ Take the invitation. Answer the message. But write down what you actually want t
 
 ---
 
-*november 20, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 20, 2026 · archived at cassette.help*
 

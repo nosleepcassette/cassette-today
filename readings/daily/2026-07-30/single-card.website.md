@@ -80,4 +80,4 @@ venus in gemini in the 4th is the counterweight, if you can reach it. it's askin
 
 the synthesis is this: you don't need to get your confidence back. you need to stop treating yourself like a problem to be solved. the lion isn't dangerous — it's tired of being handled. put the analysis down for an hour. let something be easy. let yourself be the person who doesn't have to have it figured out, just for tonight.
 
-*july 30, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 30, 2026 · archived at cassette.help*

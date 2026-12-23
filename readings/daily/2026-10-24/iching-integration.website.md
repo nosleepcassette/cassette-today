@@ -242,4 +242,4 @@ name what you want to follow, then give it a limit and a practice. if it's fairn
 
 ---
 
-*october 24, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 24, 2026 · archived at cassette.help*

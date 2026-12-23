@@ -201,4 +201,4 @@ now, as the king of cups, you embody that alignment. the emotional mastery you p
 this journey culminates in the high priestess, who quietly waits for you to fully embrace your internal oracle. your mercury in scorpio is already pushing you to speak deep truths in your public sphere, to cut through the noise and transform perceptions. the high priestess takes this internal knowing even further. she's asking you to trust the choices your intuition makes, even when they defy logical explanation. after the past's misdirection and the present's refined emotional leadership, the future is about making the ultimate choice: to fully trust yourself, to surrender to the unseen wisdom that guides you. it's the quietest, most profound choice of all, and it's where your truest power now resides.
 
 ---
-*october 3, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 3, 2026 · archived at cassette.help*

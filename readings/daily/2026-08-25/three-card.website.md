@@ -201,4 +201,4 @@ but you’ve learned. you've adapted. the seven of swords shows you’re not jus
 and that’s exactly what the page of wands promises. all that careful maneuvering, all that strategic independence, it’s leading you to a place where you can freely pursue what excites you. the three of wands, which has been gently nudging you toward growth all along, fully manifests here as new opportunities, new passions. you're moving from a place where clarity was distorted to a place where curiosity leads the way. trust the process of your current strategy — it’s the bridge to your next big adventure.
 
 ---
-*august 25, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 25, 2026 · archived at cassette.help*

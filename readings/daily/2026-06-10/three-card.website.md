@@ -196,4 +196,4 @@ you've got the spark of inspiration, the steady energy of patience and persisten
 now it's just a matter of putting it all together, and trusting that everything will work out in the end. 
 and that's it — that's the journey from spark to satisfaction. 
 it's not always easy, but it's worth it. 
-*june 10, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 10, 2026 · archived at cassette.help*

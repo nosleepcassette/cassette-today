@@ -72,4 +72,4 @@ Leaving one bind does not guarantee that the next arrangement will be healthy. Y
 Freedom is not only leaving the old arrangement. It is noticing what you build in its place. Let yourself reenter life without immediately installing a harsher boss inside your own head. Watch what your pursuit of stability costs you and adjust before it becomes another chain.
 ---
 
-*2026-11-02 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-02 -- archived at cassette.help*

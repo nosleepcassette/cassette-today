@@ -193,4 +193,4 @@ the four of pentacles is the future you default to when you can't tell the diffe
 
 you don't have to see clearly to reach out. you just have to be willing to grab something that might be a hand.
 
-*july 23, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 23, 2026 · archived at cassette.help*

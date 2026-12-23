@@ -292,4 +292,4 @@ What this means practically, today: stop trying to fix the feeling of being in d
 
 The Army is coming. But it comes from the water, not from the rescue. You're in the part where you have to be the water.
 
-*june 1, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 1, 2026 · archived at cassette.help*

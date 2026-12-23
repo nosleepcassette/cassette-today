@@ -67,4 +67,4 @@ find the joint in the bamboo. that's where the strength is.
 
 ---
 
-*november 15, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 15, 2026 · archived at cassette.help*

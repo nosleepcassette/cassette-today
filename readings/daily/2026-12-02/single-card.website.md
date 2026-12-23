@@ -84,5 +84,5 @@ You don't need more confidence. You need a plan small enough that the virgo moon
 
 ---
 
-*december 2, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*december 2, 2026 · archived at cassette.help*
 

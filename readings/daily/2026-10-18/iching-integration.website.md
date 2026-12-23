@@ -246,4 +246,4 @@ future — **Queen of Pentacles (reversed)**
 
 ---
 
-*october 18, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 18, 2026 · archived at cassette.help*

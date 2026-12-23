@@ -291,4 +291,4 @@ So here's the practical posture for today: don't leave the courtyard until you k
 
 The limitation you're in right now is not the end of the story. It's the shape the story needs to take so the next chapter can begin.
 
-*july 29, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 29, 2026 · archived at cassette.help*

@@ -292,4 +292,4 @@ The king approaches his temple. The temple is the place you go when you're ready
 
 Perseverance furthers. Perseverance here means: keep standing in the temple. Keep letting the wind move across the water. Keep trusting that what scatters is making room for what assembles.
 
-*june 28, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 28, 2026 · archived at cassette.help*

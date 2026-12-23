@@ -78,4 +78,4 @@ the lack of transits doesn’t mean nothing is happening. it means nothing is *d
 
 so take it. whatever the tangible offer is — a project, a relationship shift, a financial step — treat it as the seed it is. put it in the ground. don’t wait for a sign that it’s safe. the ace *is* the sign. the rest is just you, showing up, day after day, until what you’re holding becomes what you’re standing on.
 
-*July 7, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*July 7, 2026 · archived at cassette.help*

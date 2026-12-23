@@ -34,4 +34,4 @@ Choose one investment to review, and one small experiment to protect. The two ca
 
 ---
 
-*2026-11-06 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-06 -- archived at cassette.help*

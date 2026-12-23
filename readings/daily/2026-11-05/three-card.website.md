@@ -34,4 +34,4 @@ Make the practical inventory without making it a judgment of your worth. If you 
 
 ---
 
-*2026-11-05 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-05 -- archived at cassette.help*

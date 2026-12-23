@@ -84,4 +84,4 @@ You're not fragile. You're in motion. Keep moving.
 
 ---
 
-*october 13, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 13, 2026 · archived at cassette.help*

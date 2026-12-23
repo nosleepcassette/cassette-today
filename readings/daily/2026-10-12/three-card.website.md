@@ -201,4 +201,4 @@ you took that bold, innocent step (the fool), propelled by a gut feeling, and no
 this isn't just a waiting game. it's an active process of re-evaluating your entire foundation. what did you carry when you took that leap that now feels like dead weight? what perspective do you need to shed to truly embody the grounded, abundant king of pentacles? that future isn't just handed to you; it's built on the clarity and the letting go that happens now, while you're seeing the world upside down. you're not just waiting for things to change. you're changing how you see things, so when you finally right yourself, you’ll be ready to build something truly lasting.
 
 ---
-*october 12, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 12, 2026 · archived at cassette.help*

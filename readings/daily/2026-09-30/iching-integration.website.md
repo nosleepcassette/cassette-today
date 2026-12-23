@@ -283,4 +283,4 @@ the i ching provides the grounding you need here. you *are* on a path that requi
 the arc from fulfillment to following suggests that your current careful navigation, even through a period of low hope, is preparing you for a future alignment. you're not aimlessly adrift; you're *preparing* to follow a new, beneficial current. the knight of wands reversed isn't just a warning, but also a call to refine your energy, to find your true direction *before* you leap. the "supreme good fortune" of line 6 and the "supreme success" of following come from this deliberate, mindful process. keep treading. keep assessing. trust that your steady steps, even when they feel small, are creating the conditions for a clear, aligned path forward.
 
 ---
-*september 30, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 30, 2026 · archived at cassette.help*

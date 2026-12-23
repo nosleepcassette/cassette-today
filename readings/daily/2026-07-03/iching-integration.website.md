@@ -203,4 +203,4 @@ the future queen of wands is the powerful, self-assured figure who emerges from 
 
 
 ---
-*july 3, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 3, 2026 · archived at cassette.help*

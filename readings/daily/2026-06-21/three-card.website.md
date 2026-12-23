@@ -200,4 +200,4 @@ Mercury in Cancer in the 11th house is the wildcard. The conversations happening
 
 You're not being asked to change who you are. You're being asked to let yourself *ripen*. The Three of Wands this morning said you're already looking at the horizon. The Knight says you'll walk there one steady step at a time.
 
-*june 21, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 21, 2026 · archived at cassette.help*

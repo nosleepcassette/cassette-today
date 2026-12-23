@@ -260,4 +260,4 @@ The tarot and the I Ching see the same moment from different angles, with the ta
 
 Practically, this means adopting a posture of openness and receptivity, recognizing the value of different perspectives and strengths. It involves organizing your life, not just your schedule or tasks, but your thoughts, emotions, and relationships, to align with a central purpose or vision. The day calls for perseverance, dedication, and the willingness to undertake new endeavors, not as a solitary figure, but as part of a larger whole, moving towards a future where success is not just personal achievement, but a shared prosperity. 
 
-*july 6, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 6, 2026 · archived at cassette.help*

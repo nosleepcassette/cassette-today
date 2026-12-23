@@ -76,4 +76,4 @@ Here’s what I know: the Five of Pentacles doesn’t stay. It’s a visitor, no
 
 You don’t need a sign today. You need a coat. You need to ask for help, even if it tastes like ash in your mouth. You need to know that being outside doesn’t mean you don’t belong inside. The door opens. It always does. But first, you have to knock.
 
-*june 25, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 25, 2026 · archived at cassette.help*

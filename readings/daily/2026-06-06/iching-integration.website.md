@@ -301,4 +301,4 @@ believe it.
 
 ---
 
-*june 6, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 6, 2026 · archived at cassette.help*

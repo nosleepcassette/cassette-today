@@ -80,4 +80,4 @@ and with mars in gemini stirring things up in your partnerships, that exploratio
 so, what you’re feeling is a genuine, unpolished urge to explore, amplified by a sky that wants you to be vocal and collaborative about it. don’t hold back the initial burst of excitement, even if it feels a bit unrefined. speak your mind, try the new thing, and let that raw, fiery curiosity lead you into conversations and connections you might not have expected. it’s a moment for bold beginnings, spoken out loud.
 
 ---
-*july 1, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 1, 2026 · archived at cassette.help*

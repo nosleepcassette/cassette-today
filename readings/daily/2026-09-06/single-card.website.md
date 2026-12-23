@@ -75,4 +75,4 @@ sometimes, the universe hands you one clear message, unclouded by other influenc
 this isn't a passive waiting game, though. it’s an active assessment. you’re looking for signs of maturity, for evidence that your sustained effort is indeed paying off. if something feels off, if the growth isn't quite what you anticipated, this is your quiet invitation to recalibrate. not with panic, but with the steady wisdom of someone who knows good things take time. trust your gut on this one. it’s telling you to keep tending, keep watching, and most importantly, keep believing in the long arc of your efforts.
 
 ---
-*september 6, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 6, 2026 · archived at cassette.help*

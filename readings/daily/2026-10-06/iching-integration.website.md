@@ -46,4 +46,4 @@ pick one dependable action and one unnecessary risk to stop taking. make the act
 
 ---
 
-*october 6, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 6, 2026 · archived at cassette.help*

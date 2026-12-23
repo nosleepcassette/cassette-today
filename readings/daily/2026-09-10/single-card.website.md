@@ -77,4 +77,4 @@ the sun in virgo is all about precision, about getting down to the practical app
 and then there’s the moon in leo, craving attention, wanting to shine. when your magician is reversed, that spotlight can easily become a stage for illusion—a place to perform the *idea* of your capabilities, rather than demonstrating them. it’s easy to get caught up in the show, the promise, the big talk. but the moon wants genuine heart and expression, not just a dazzling smoke screen. mercury in libra, meanwhile, is trying to find equilibrium in communication, in all the back-and-forth. are the words you’re using to describe your potential—to yourself, to others—actually true, balanced, and ready for action, or are they just clever trickery? it's time to check your reflection.
 
 ---
-*september 10, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 10, 2026 · archived at cassette.help*

@@ -79,4 +79,4 @@ but then the moon in scorpio in the eighth house steps in, and that careful hold
 and yet, mercury in leo in your eleventh house is trying to roar. your ideas, your thoughts, your creative spirit want to be shared, seen, and celebrated within your community or larger groups. that tight grip on your comfort, your resources, your established way of doing things, might be directly at odds with this need for broader expression and connection. the security you're building, or clinging to, could be exactly what’s keeping you from a bolder, more generous exchange with the world. you’re being asked: what are you holding onto so tightly that it’s preventing you from stepping out, from sharing your light?
 
 ---
-*august 22, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 22, 2026 · archived at cassette.help*

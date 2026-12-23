@@ -276,4 +276,4 @@ when hexagram 46 completes its movement, it becomes the receptive (#2) 坤. the 
 so, what does this mean for you today? don't give up on the quiet work. the eight of pentacles reversed is a warning against abandoning the very process that will lead you to sublime success. your dedication, even when it feels unrecognized or painful, is the root system for something great. trust the slow, upward push. be sincere in your small offerings, those quiet acts of commitment that you might not even notice adding up. acknowledge the current heartache, that "empty city" feeling, but know that it’s a phase, not your destination. the ultimate success isn't about leading by force, but about a deep, receptive connection that will arrive when you've allowed yourself to grow. keep tending your roots. the connection is coming.
 
 ---
-*september 29, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 29, 2026 · archived at cassette.help*

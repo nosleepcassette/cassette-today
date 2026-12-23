@@ -277,4 +277,4 @@ the relating hexagram, great exceeding, is the crucial piece that ties it all to
 so, what does this mean for you today? focus on the fundamental. don't get distracted by the superficial changes in your "town" when your well, your core, is what truly matters. the work you're doing now, even if it feels quiet or unseen, to strengthen your internal resources and secure your access to what sustains you, is absolutely vital. be strategic, be clever, protect your process. don't rush the draw if your tools aren't ready, if the lining isn't set. prepare for a time when you will be asked to do great things, to hold great weight. the expansion you envision, the new beginnings you crave, they depend entirely on the integrity and resilience of your well.
 
 ---
-*august 25, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 25, 2026 · archived at cassette.help*

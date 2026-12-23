@@ -44,4 +44,4 @@ cups dominating the spread while pentacles anchor the single card — the emotio
 
 ---
 
-*may 5, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 5, 2026 · archived at cassette.help*

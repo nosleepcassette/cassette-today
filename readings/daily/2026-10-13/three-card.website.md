@@ -192,4 +192,4 @@ What this spread is asking for is patience with the in-between. Not forced hope.
 
 ---
 
-*october 13, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 13, 2026 · archived at cassette.help*

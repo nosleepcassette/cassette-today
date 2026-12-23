@@ -191,4 +191,4 @@ the world, the magician, and the page of wands are all connected by a thread of 
 
 you're being called to create something new, something that's truly yours — it's a time to take the skills and knowledge you've acquired, and to use them to bring your vision into reality. the world may be unfinished, but the magician is ready to help you complete it — and the page of wands is waiting in the wings, ready to bring you the news of a new adventure, a new passion, and a new sense of purpose. 
 
-*july 27, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 27, 2026 · archived at cassette.help*

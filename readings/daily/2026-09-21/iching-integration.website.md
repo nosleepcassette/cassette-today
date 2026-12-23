@@ -293,4 +293,4 @@ the synthesis here is clear: the gentle, humble approach is right, but there's a
 the path to growing upward is built on the strength of your quiet work. trust that. but also trust that the real growth, the "supreme success" of hexagram 46, requires a clear, forward-looking movement — not endless digging "under the bed." step back from the overthinking. honor your need for rest, keep juggling lightly, and when you feel the urge to push too hard into the details, remember the ax. it's yours to keep, if you don't lose it in the dark.
 
 ---
-*september 21, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 21, 2026 · archived at cassette.help*

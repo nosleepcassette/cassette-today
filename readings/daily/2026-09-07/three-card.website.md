@@ -208,4 +208,4 @@ your future with the sun isn't just a happy accident; it’s the direct reward f
 
 ---
 
-*september 7, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 7, 2026 · archived at cassette.help*

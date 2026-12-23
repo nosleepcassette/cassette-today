@@ -88,5 +88,5 @@ And somewhere around the third item on the list, the dread gets quieter. Not bec
 
 ---
 
-*november 23, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 23, 2026 · archived at cassette.help*
 

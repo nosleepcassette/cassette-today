@@ -81,4 +81,4 @@ mercury in libra means that while the foundations might be crumbling, your commu
 this combination says the sudden, shocking event of the tower is actually clearing the ground so you can build something genuinely solid, something that can pass virgo’s exacting standards. the conversations you have now will shape the new foundation, and you'll do it with a quick, adaptable spirit. it’s disruptive, yes, but it’s also an urgent invitation to a more authentic, precise construction. no more false fronts.
 
 ---
-*september 3, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 3, 2026 · archived at cassette.help*

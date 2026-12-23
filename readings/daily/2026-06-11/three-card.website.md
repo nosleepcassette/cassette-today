@@ -202,4 +202,4 @@ So here's the thread: you hung yourself up for someone else's idea of what you s
 
 The Fool this morning wasn't naive. It was just ready.
 
-*june 11, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 11, 2026 · archived at cassette.help*

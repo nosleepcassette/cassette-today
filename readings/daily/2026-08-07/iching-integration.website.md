@@ -277,4 +277,4 @@ The tarot and the I Ching see the same thing from different angles — both sugg
 
 Practically, this means approaching the day with a sense of humility and gentleness. It means taking small, careful steps, rather than bold leaps. It means being open to guidance from others, and being willing to learn from past mistakes. It means respecting boundaries, and avoiding aggressive or forceful action. As you move forward, remember to stay the course, to persevere with dedication and persistence. And when you finally reach your destination, you will find success, and remorse will vanish. 
 
-*august 7, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 7, 2026 · archived at cassette.help*

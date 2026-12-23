@@ -8,13 +8,15 @@
 <meta property="og:description" content="Daily oracle readings by maps: tarot, I Ching &amp; astrology. Book a personal reading.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#05070a">
-<title>NO SLEEP CASSETTE · about</title>
+<title>NO SLEEP CASSETTE · about</title><script>
+ window.nscStore = {getItem(k){try{return localStorage.getItem(k)}catch{return null}},setItem(k,v){try{localStorage.setItem(k,v)}catch{}}};
+ </script>
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='12' fill='%2305070a'/><rect x='10' y='20' width='80' height='60' rx='6' fill='none' stroke='%23ffb000' stroke-width='4'/><circle cx='35' cy='50' r='12' fill='none' stroke='%23ffb000' stroke-width='3'/><circle cx='65' cy='50' r='12' fill='none' stroke='%23ffb000' stroke-width='3'/><line x1='47' y1='50' x2='53' y2='50' stroke='%23ffb000' stroke-width='2'/></svg>">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+
+
+
 
 <style>
 :root {
@@ -273,14 +275,7 @@ body.chaos-glitch .card-name {
 .project-name a:hover { text-decoration: underline; }
 .project-desc { color: var(--dim); font-size: .88rem; line-height: 1.4; }
 
-.kofi-btn {
-  display: inline-block; color: var(--accent); text-decoration: none;
-  border: 1px solid var(--border); padding: .3rem 1.4ch; font-size: 1rem;
-  letter-spacing: .05em; margin: .3rem 0 .5rem;
-  transition: border-color .15s, box-shadow .15s;
-}
-.kofi-btn::before { content: '→ '; }
-.kofi-btn:hover, .kofi-btn:focus-visible { border-color: var(--accent); box-shadow: 0 0 16px var(--glow); outline: none; }
+
 .intake-note { color: var(--dim); font-size: .78rem; line-height: 1.5; }
 .gfm-section {
   margin: 1.1rem 0 .6rem;
@@ -394,30 +389,40 @@ details.ala{margin:.8rem 0;color:var(--dim)}details.ala summary{cursor:pointer;c
 ol.steps{color:var(--dim);margin:.4rem 0 .6rem 1.4em;max-width:66ch}ol.steps li{margin:.35rem 0;line-height:1.45}ol.steps a{color:var(--accent)}
 hr.amb{border:0;border-top:1px solid var(--border);margin:1.6rem 0}
 </style>
+<link rel="stylesheet" href="studio.css">
+<link rel="stylesheet" href="deck/phosphor.css">
+<script src="deck/config.js"></script>
+<script src="deck/deck.js" defer></script>
 </head>
 
-<body>
+<body data-page="about">
 
-<canvas id="noise-canvas" style="position:fixed;inset:0;z-index:198;pointer-events:none;opacity:0;transition:opacity .5s" aria-hidden="true"></canvas>
+
 <div class="crt-vignette" aria-hidden="true"></div>
 
-<div class="tui-bar tui-top" role="banner">
+<div class="mobile-head"><button type="button" aria-expanded="false" aria-controls="bays" id="rack-open">☰ rack</button><a href="index.html">NSC / ABOUT</a><a href="about.html#book">book ↗</a></div>
+ <button type="button" hidden id="dimmer" aria-label="Close rack"></button>
+ <div id="apparatus" aria-hidden="true"><pre id="engrave"></pre></div>
+ <script src="deck/machine.js"></script><script src="deck/draw.js"></script>
+ <div class="plaque" aria-hidden="true">NSC • MODEL 86</div><div class="lamp"></div>
+ <div class="screen-keys"><button id="zoom" aria-label="Toggle large screen">[ + ]</button>
+ <button data-switch="theme">mono</button><button data-switch="effects">vhs</button><button data-switch="type">vga</button></div>
+ <div class="signal" aria-hidden="true"></div>
+ <div class="monitor-label"><span>◉ &nbsp;NO SLEEP CASSETTE</span><span> / &nbsp;ABOUT</span><span class="progress"><i></i></span><span>PT</span> <time id="pacific-clock"></time></div>
+ <div class="tui-bar tui-top" role="banner">
   <span class="tui-mode">ABOUT</span>
   <span class="tui-title">NO SLEEP CASSETTE · about</span>
-  <nav class="tui-nav" aria-label="Site navigation">
+  <div class="rack-label">N S C &nbsp; / &nbsp; SELECT</div><nav id="bays" class="tui-nav" aria-label="Site navigation">
     <a href="index.html">today</a>
-    <span class="nav-sep">·</span>
     <a href="archive.html">archive</a>
-    <span class="nav-sep">·</span>
     <a href="samples.html">samples</a>
-    <span class="nav-sep">·</span>
-    <a href="chart/">chart</a>
-    <span class="nav-sep">·</span>
-    <a href="beat/">beat</a>
-    <span class="nav-sep">·</span>
+    <a href="chart/index.html">chart</a>
+    <a href="beat/index.html">beat</a>
     <a href="about.html" class="active" aria-current="page">about</a>
+    <a class="nav-book" href="about.html#book">venmo / etsy</a>
   </nav>
-  <span class="tui-leds" aria-label="Status indicators" aria-hidden="true">
+  <button aria-label="Open the archive" class="tape-door" data-tapes><span>C - 6 0 &nbsp; • &nbsp; A</span><b>✛</b><b>✛</b></button>
+ <div class="meters" aria-hidden="true"><span>▮▮▮▮▮</span><br><span>▮▮▮</span></div><span class="tui-leds" aria-label="Status indicators" aria-hidden="true">
     <span class="led led-rec" title="REC">●</span>
     <span class="led led-pwr" title="PWR">●</span>
     <span class="led led-live" title="LIVE">●</span>
@@ -425,41 +430,136 @@ hr.amb{border:0;border-top:1px solid var(--border);margin:1.6rem 0}
 </div>
 
 <main class="tui-main" id="main" tabindex="0" aria-label="About">
-<div class="inner">
-
-  <section class="ab" aria-label="about maps">
-    <h1 class="drip">about maps</h1>
-    <p>i read tarot &amp; I Ching out of san francisco. been doing it long enough that the decks are worn soft &amp; the Wilhelm/Baynes has a cracked spine.</p>
-    <p>before this i spent over a decade in youth development &amp; social work, which is where i learned to say the hard thing out loud &amp; sit with a mess instead of trying to fix it. that's most of how i read.</p>
-    <p>i also build things. <a href="https://github.com/nosleepcassette/augury" target="_blank" rel="noopener">augury</a>, the divination engine that draws this site's readings, is mine. i wrote it because the tools i needed didn't exist in a form i could stand to use.</p>
-    <p>i'm a trans woman with a soldering iron &amp; a 4-track, &amp; every reading goes toward rent, hormones &amp; tape.</p>
-  </section>
+<div class="inner reader">
+  <div class="studio"><section class="hero">
+<div><div class="tag">the reader &nbsp; / &nbsp; san francisco</div>
+<h1 class="drip">ABOUT MAPS</h1><div class="bio"><p>i’m maps, a trans woman with a soldering iron & a 4-track. i read tarot, the I Ching & your birth chart.</p>
+<p>i spent 15 years working with kids & families. one kid at the afterschool program i ran got really into locks. we spent a month picking them, making keys & building an escape room.</p>
+<p>so please don’t start your email with “sorry, this is kind of a stupid question.”</p></div>
+<div class="actions"><a class="btn hot" href="#book">venmo / etsy <span aria-hidden="true">↓</span></a><a class="btn" href="#sample">try a sample <span aria-hidden="true">↓</span></a></div></div>
+<div class="art"><pre class="circuit" role="img" aria-label="The Tree of Life drawn as a circuit. Nine volts at the top, a 555 timer in the middle, ground at the bottom.">                                            <i style="--v:100%">▄▄▄ ▄ ▄                                         </i>
+                                        <i style="--v:100%">▄█▄ █▄█ █ █                                         </i>
+                                         <i style="--v:100%">▀  ▄▄█ ▀▄▀                                         </i>
+                                                       <i style="--v:75%">▄                                    </i>
+                                            <i style="--v:100%">▄▄</i><i style="--v:94%">▄       </i><i style="--v:75%">▀█                                    </i>
+                                         <i style="--v:100%">▄██</i><i style="--v:94%">██</i><i style="--v:88%">█</i><i style="--v:82%">██</i><i style="--v:75%">▄    ▄█▄                                   </i>
+                                        <i style="--v:100%">██▀ </i><i style="--v:13%">.   </i><i style="--v:75%">▀</i><i style="--v:69%">▓</i><i style="--v:63%">▓                                         </i>
+                           <i style="--v:50%">▄▄▄▄▄▄▄▄▄▄▄ </i><i style="--v:100%">█</i><i style="--v:94%">██  </i><i style="--v:100%">███ </i><i style="--v:13%">.</i><i style="--v:56%">▓▓</i><i style="--v:50%">▓ ▄▄▄▄▄▄▄▄▄▄▄                            </i>
+                         <i style="--v:50%">▄▀            </i><i style="--v:94%">▀</i><i style="--v:88%">█</i><i style="--v:82%">█  </i><i style="--v:100%">▀▀▀ </i><i style="--v:13%">.</i><i style="--v:50%">▓</i><i style="--v:44%">▓▀            </i><i style="--v:50%">▀▄                          </i>
+   <i style="--v:75%">▄▄▄                 </i><i style="--v:50%">▄▀               </i><i style="--v:82%">▀▓</i><i style="--v:75%">▓</i><i style="--v:63%">▄▄</i><i style="--v:56%">▄</i><i style="--v:50%">▄▄▓▒</i><i style="--v:38%">▀               </i><i style="--v:50%">▀▄                 </i><i style="--v:75%">▄▄▄    </i>
+    <i style="--v:75%">▄█        </i><i style="--v:100%">▄▄</i><i style="--v:94%">▄    </i><i style="--v:50%">▄▀                 </i><i style="--v:25%">▄ </i><i style="--v:63%">▀▀</i><i style="--v:56%">▓</i><i style="--v:50%">▓</i><i style="--v:44%">▒▀</i><i style="--v:38%">▀                   </i><i style="--v:50%">▀▄    </i><i style="--v:100%">▄▄</i><i style="--v:94%">▄        </i><i style="--v:75%">▄▄█    </i>
+   <i style="--v:75%">▄▄█     </i><i style="--v:100%">▄██</i><i style="--v:94%">█</i><i style="--v:88%">██</i><i style="--v:82%">██</i><i style="--v:75%">▄                  </i><i style="--v:25%">▄▀    </i><i style="--v:69%">▄</i><i style="--v:100%">▄</i><i style="--v:50%">▄                        </i><i style="--v:100%">▄██</i><i style="--v:94%">██</i><i style="--v:88%">█</i><i style="--v:82%">██</i><i style="--v:75%">▄     █▄▄    </i>
+          <i style="--v:100%">██▀ </i><i style="--v:13%">.  .</i><i style="--v:75%">▀</i><i style="--v:69%">▓</i><i style="--v:63%">▓                </i><i style="--v:25%">▀      </i><i style="--v:75%">█</i><i style="--v:100%">█</i><i style="--v:50%">▓                       </i><i style="--v:100%">██▀     </i><i style="--v:75%">▀</i><i style="--v:69%">▓</i><i style="--v:63%">▓           </i>
+         <i style="--v:100%">██</i><i style="--v:94%">█</i><i style="--v:13%">. </i><i style="--v:100%">███  </i><i style="--v:63%">▓</i><i style="--v:56%">▓</i><i style="--v:50%">▓ ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄</i><i style="--v:75%">▓</i><i style="--v:100%">█</i><i style="--v:50%">▓▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄ </i><i style="--v:100%">█</i><i style="--v:94%">██  </i><i style="--v:100%">███  </i><i style="--v:63%">▓</i><i style="--v:56%">▓</i><i style="--v:50%">▒          </i>
+         <i style="--v:94%">▀</i><i style="--v:88%">██</i><i style="--v:13%">. </i><i style="--v:100%">▀▀▀ </i><i style="--v:13%">.</i><i style="--v:50%">▓</i><i style="--v:44%">▓▀           </i><i style="--v:25%">▄▀         </i><i style="--v:75%">█</i><i style="--v:100%">█</i><i style="--v:50%">▓                      </i><i style="--v:94%">▀</i><i style="--v:88%">█</i><i style="--v:82%">█</i><i style="--v:13%">..</i><i style="--v:100%">▀▀▀  </i><i style="--v:50%">▓</i><i style="--v:44%">▓▀          </i>
+          <i style="--v:82%">▀▓</i><i style="--v:75%">▓</i><i style="--v:63%">▄▄</i><i style="--v:56%">▄</i><i style="--v:50%">▄▄</i><i style="--v:44%">▓</i><i style="--v:56%">▒</i><i style="--v:38%">▀          </i><i style="--v:25%">▄▀           </i><i style="--v:75%">▓</i><i style="--v:100%">█</i><i style="--v:50%">▓                       </i><i style="--v:82%">▀█</i><i style="--v:75%">▓</i><i style="--v:63%">▄▄</i><i style="--v:56%">▄</i><i style="--v:50%">▄▄▓</i><i style="--v:56%">░</i><i style="--v:38%">▀           </i>
+            <i style="--v:63%">▀▀</i><i style="--v:56%">▓</i><i style="--v:50%">▓▒</i><i style="--v:44%">▀</i><i style="--v:38%">▀                         </i><i style="--v:75%">▓</i><i style="--v:100%">█</i><i style="--v:50%">▓                         </i><i style="--v:63%">▀▀</i><i style="--v:56%">▓</i><i style="--v:50%">▓▓</i><i style="--v:44%">▀</i><i style="--v:38%">▀  </i><i style="--v:25%">▄          </i>
+               <i style="--v:56%">▄</i><i style="--v:50%">▄           </i><i style="--v:25%">▄               </i><i style="--v:75%">▓</i><i style="--v:100%">█</i><i style="--v:50%">▓                           ▄</i><i style="--v:56%">▄      </i><i style="--v:25%">▀▄        </i>
+               <i style="--v:63%">▓ </i><i style="--v:50%">▀▄       </i><i style="--v:25%">▄▀                </i><i style="--v:75%">▓</i><i style="--v:100%">█</i><i style="--v:50%">▓                         ▄▀ </i><i style="--v:63%">▒        </i><i style="--v:25%">▄       </i>
+               <i style="--v:63%">▓   </i><i style="--v:50%">▀▄    </i><i style="--v:25%">▀ </i><i style="--v:94%">▄                </i><i style="--v:75%">▓</i><i style="--v:100%">█</i><i style="--v:50%">▓                       ▄▀   </i><i style="--v:63%">▓   </i><i style="--v:82%">█ </i><i style="--v:75%">█  </i><i style="--v:25%">▀▄      </i>
+               <i style="--v:63%">▓     </i><i style="--v:50%">▀▄  </i><i style="--v:94%">▄▀                 </i><i style="--v:75%">▓</i><i style="--v:100%">█</i><i style="--v:50%">▓                     ▄▀     </i><i style="--v:63%">▓   </i><i style="--v:75%">▀▀</i><i style="--v:82%">█   </i><i style="--v:25%">▀      </i>
+   <i style="--v:75%">█▀▀         </i><i style="--v:56%">▀     </i><i style="--v:25%">▄▀</i><i style="--v:82%">▓</i><i style="--v:94%">▀    </i><i style="--v:69%">▄▀             </i><i style="--v:75%">▓</i><i style="--v:100%">█</i><i style="--v:50%">▓                   ▄▀       </i><i style="--v:56%">▀     </i><i style="--v:75%">▀    </i><i style="--v:25%">▄     </i>
+   <i style="--v:75%">▀▀█      </i><i style="--v:100%">▄▄█</i><i style="--v:94%">██</i><i style="--v:88%">▄</i><i style="--v:82%">▄ </i><i style="--v:25%">▀</i><i style="--v:94%">▄▀    </i><i style="--v:69%">▄▀               </i><i style="--v:75%">▓</i><i style="--v:100%">█</i><i style="--v:50%">▒                 ▄▀      </i><i style="--v:100%">▄▄█</i><i style="--v:94%">██</i><i style="--v:88%">▄</i><i style="--v:82%">▄        </i><i style="--v:38%">░    </i>
+   <i style="--v:75%">▀▀▀    </i><i style="--v:100%">▄██▀</i><i style="--v:94%">▀</i><i style="--v:88%">▀▀</i><i style="--v:82%">▀▓</i><i style="--v:75%">▓</i><i style="--v:63%">▄    </i><i style="--v:69%">▄▀</i><i style="--v:50%">▀▄               </i><i style="--v:75%">█</i><i style="--v:100%">█</i><i style="--v:50%">▓               ▄</i><i style="--v:75%">▓   </i><i style="--v:69%">▄  </i><i style="--v:100%">▄██▀</i><i style="--v:94%">▀</i><i style="--v:88%">▀▀</i><i style="--v:82%">▀▓</i><i style="--v:75%">▓</i><i style="--v:63%">▄           </i>
+         <i style="--v:100%">▄█</i><i style="--v:94%">█  </i><i style="--v:100%">▄▄▄</i><i style="--v:13%">..</i><i style="--v:63%">▓▓</i><i style="--v:50%">▄  </i><i style="--v:69%">▀    </i><i style="--v:50%">▀▄             </i><i style="--v:75%">▓</i><i style="--v:100%">█</i><i style="--v:50%">▓             ▄▀ </i><i style="--v:94%">█   </i><i style="--v:75%">▓ </i><i style="--v:100%">▄█</i><i style="--v:94%">█  </i><i style="--v:100%">▄▄▄  </i><i style="--v:63%">▓▓</i><i style="--v:50%">▄     </i><i style="--v:38%">▒    </i>
+         <i style="--v:94%">██</i><i style="--v:88%">█ </i><i style="--v:13%">.</i><i style="--v:100%">███  </i><i style="--v:56%">▒</i><i style="--v:50%">▓</i><i style="--v:44%">▓ </i><i style="--v:50%">▀▀▀▀▀▀▀▀▀▓▀▀▀▀▀▀▀▀▀▀▀</i><i style="--v:75%">▓</i><i style="--v:100%">█</i><i style="--v:50%">▓▀▀▀▀▀▀▀▀▀▀▀▒▀▀▀▀</i><i style="--v:94%">█   </i><i style="--v:75%">▓ </i><i style="--v:94%">██</i><i style="--v:88%">█  </i><i style="--v:100%">███  </i><i style="--v:56%">▓</i><i style="--v:50%">▓</i><i style="--v:44%">▓     </i><i style="--v:38%">▒    </i>
+          <i style="--v:88%">█</i><i style="--v:82%">█</i><i style="--v:75%">▄    </i><i style="--v:13%">.</i><i style="--v:50%">▄</i><i style="--v:44%">▓</i><i style="--v:56%">▒            </i><i style="--v:50%">▀▄  </i><i style="--v:82%">▄▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀   </i><i style="--v:50%">▄▀     </i><i style="--v:94%">█   </i><i style="--v:75%">▓  </i><i style="--v:82%">█</i><i style="--v:75%">█▄</i><i style="--v:13%">.    </i><i style="--v:50%">▄</i><i style="--v:44%">▓</i><i style="--v:56%">▒           </i>
+           <i style="--v:75%">▀</i><i style="--v:69%">▓</i><i style="--v:63%">▓</i><i style="--v:56%">▓▓</i><i style="--v:50%">▓</i><i style="--v:44%">▓</i><i style="--v:56%">▒</i><i style="--v:38%">▀              </i><i style="--v:82%">▄</i><i style="--v:75%">▓</i><i style="--v:82%">▄█</i><i style="--v:56%">░░░░</i><i style="--v:50%">:::</i><i style="--v:44%">:░░░</i><i style="--v:38%">░.</i><i style="--v:31%">░░</i><i style="--v:19%">.</i><i style="--v:50%">▄▓▄  </i><i style="--v:75%">▄▄▄         ▀</i><i style="--v:69%">▒</i><i style="--v:63%">▓▒</i><i style="--v:56%">▓</i><i style="--v:50%">▓</i><i style="--v:44%">▓</i><i style="--v:50%">▒</i><i style="--v:38%">▀       ▒    </i>
+              <i style="--v:50%">▀▀</i><i style="--v:44%">▀                    </i><i style="--v:82%">█</i><i style="--v:56%">░░</i><i style="--v:50%">░░░░░</i><i style="--v:44%">░░░</i><i style="--v:38%">░</i><i style="--v:31%">;</i><i style="--v:38%">;</i><i style="--v:31%">.░</i><i style="--v:19%">.     </i><i style="--v:75%">█▄▄            </i><i style="--v:50%">▀▀</i><i style="--v:44%">▀          </i><i style="--v:38%">▒    </i>
+               <i style="--v:63%">▓                  </i><i style="--v:82%">▄▄▄█</i><i style="--v:56%">░</i><i style="--v:50%">░░░:░</i><i style="--v:44%">░:░</i><i style="--v:38%">░</i><i style="--v:31%">;.:░.</i><i style="--v:19%">;</i><i style="--v:50%">▄▄▄  </i><i style="--v:75%">█▄█             </i><i style="--v:63%">▓          </i><i style="--v:25%">▄     </i>
+               <i style="--v:63%">▓                     </i><i style="--v:82%">█</i><i style="--v:56%">░:</i><i style="--v:100%">█▀▀</i><i style="--v:44%">░</i><i style="--v:100%">█▀▀</i><i style="--v:38%">░</i><i style="--v:100%">█▀▀</i><i style="--v:25%">░:</i><i style="--v:19%">:                     </i><i style="--v:63%">▓         </i><i style="--v:25%">▄▀     </i>
+               <i style="--v:63%">▓          </i><i style="--v:50%">▄▀▀▀▀▀▀▀▀▀▀</i><i style="--v:82%">█</i><i style="--v:50%">░:</i><i style="--v:100%">▀▀█</i><i style="--v:44%">:</i><i style="--v:100%">▀▀█</i><i style="--v:31%">░</i><i style="--v:100%">▀▀█</i><i style="--v:31%">░</i><i style="--v:25%">.</i><i style="--v:19%">░</i><i style="--v:50%">▀▀▀▀▀▀▀▀▀▀▄          </i><i style="--v:63%">▓         </i><i style="--v:25%">▀      </i>
+               <i style="--v:63%">▓        </i><i style="--v:50%">▄▀        </i><i style="--v:82%">▀▀▀█</i><i style="--v:50%">:░</i><i style="--v:100%">▀▀▀</i><i style="--v:38%">░</i><i style="--v:100%">▀▀▀</i><i style="--v:31%">;</i><i style="--v:100%">▀▀▀</i><i style="--v:25%">░;</i><i style="--v:19%">;</i><i style="--v:50%">▀▀▀        ▀▄        </i><i style="--v:63%">▓       </i><i style="--v:25%">▄        </i>
+   <i style="--v:82%">█</i><i style="--v:75%">▀█         </i><i style="--v:56%">▀      </i><i style="--v:50%">▄▀             </i><i style="--v:82%">█</i><i style="--v:50%">░░</i><i style="--v:44%">░░░:</i><i style="--v:38%">.</i><i style="--v:31%">░░░░</i><i style="--v:25%">░░;.</i><i style="--v:19%">.             </i><i style="--v:50%">▀▄      </i><i style="--v:56%">▀      </i><i style="--v:25%">▄▀        </i>
+   <i style="--v:75%">█▀█      </i><i style="--v:100%">▄▄█</i><i style="--v:94%">██</i><i style="--v:88%">▄</i><i style="--v:82%">▄  </i><i style="--v:50%">▀            </i><i style="--v:82%">▀▀▀█</i><i style="--v:50%">░</i><i style="--v:44%">░░░:</i><i style="--v:38%">;</i><i style="--v:31%">;;;;;</i><i style="--v:25%">.::</i><i style="--v:19%">;;</i><i style="--v:50%">▀▀▀            ▀  </i><i style="--v:100%">▄▄█</i><i style="--v:94%">██</i><i style="--v:88%">▄</i><i style="--v:82%">▄      </i><i style="--v:75%">▄▄▄    </i>
+   <i style="--v:75%">▀▀▀    </i><i style="--v:100%">▄██▀</i><i style="--v:94%">▀</i><i style="--v:88%">▀▀</i><i style="--v:82%">▀▓</i><i style="--v:75%">▓</i><i style="--v:63%">▄                </i><i style="--v:82%">▀</i><i style="--v:31%">.:.:</i><i style="--v:25%">::░:.:;</i><i style="--v:19%">░</i><i style="--v:25%">:</i><i style="--v:19%">░;                 </i><i style="--v:100%">▄██▀</i><i style="--v:94%">▀</i><i style="--v:88%">▀▀</i><i style="--v:82%">▀█</i><i style="--v:75%">▓</i><i style="--v:63%">▄      </i><i style="--v:75%">█    </i>
+         <i style="--v:100%">▄█</i><i style="--v:94%">█  </i><i style="--v:100%">▄▄▄  </i><i style="--v:63%">▓▓</i><i style="--v:50%">▄                       </i><i style="--v:63%">▓                       </i><i style="--v:100%">▄█</i><i style="--v:94%">█</i><i style="--v:13%">..</i><i style="--v:100%">▄▄▄  </i><i style="--v:63%">▓▓</i><i style="--v:50%">▄    </i><i style="--v:75%">█     </i>
+         <i style="--v:94%">██</i><i style="--v:88%">█  </i><i style="--v:100%">███  </i><i style="--v:56%">▓</i><i style="--v:50%">▓</i><i style="--v:44%">▓ </i><i style="--v:50%">▀▀▀▀▀▀▀▀▀▀▀▓▀▀▀▀▀▀▀▀▀▀</i><i style="--v:63%">▓</i><i style="--v:50%">▀▀▀▀▀▀▀▀▀▀▒▀▀▀▀▀▀▀▀▀▀▀ </i><i style="--v:94%">██</i><i style="--v:88%">█ </i><i style="--v:13%">.</i><i style="--v:100%">███</i><i style="--v:13%">..</i><i style="--v:56%">▓</i><i style="--v:50%">▓</i><i style="--v:44%">▓          </i>
+          <i style="--v:82%">██</i><i style="--v:75%">▄ </i><i style="--v:13%">. . </i><i style="--v:50%">▄</i><i style="--v:44%">▓</i><i style="--v:56%">░              </i><i style="--v:50%">▀▄        </i><i style="--v:63%">▒        </i><i style="--v:50%">▄▀              </i><i style="--v:82%">█</i><i style="--v:75%">█▄ </i><i style="--v:13%">.   </i><i style="--v:50%">▄</i><i style="--v:44%">▓</i><i style="--v:56%">▒           </i>
+           <i style="--v:75%">▀</i><i style="--v:69%">▓</i><i style="--v:63%">▓▓</i><i style="--v:56%">▓</i><i style="--v:50%">▓</i><i style="--v:44%">▒</i><i style="--v:56%">▒</i><i style="--v:38%">▀                 </i><i style="--v:50%">▀▄      </i><i style="--v:56%">▀      </i><i style="--v:50%">▄▀                 </i><i style="--v:75%">▀</i><i style="--v:69%">▓</i><i style="--v:63%">▓▓</i><i style="--v:56%">▓</i><i style="--v:50%">▓</i><i style="--v:44%">▓</i><i style="--v:56%">▒</i><i style="--v:38%">▀            </i>
+              <i style="--v:50%">▀▀</i><i style="--v:44%">▀                      </i><i style="--v:50%">▀  </i><i style="--v:100%">▄▄█</i><i style="--v:94%">██</i><i style="--v:88%">▄</i><i style="--v:82%">▄  </i><i style="--v:50%">▀  </i><i style="--v:75%">█▀█                 </i><i style="--v:50%">▀▀</i><i style="--v:44%">▀               </i>
+               <i style="--v:56%">▀▄                       </i><i style="--v:100%">▄██▀</i><i style="--v:94%">▀</i><i style="--v:88%">▀▀</i><i style="--v:82%">▀▓</i><i style="--v:75%">▓</i><i style="--v:63%">▄   </i><i style="--v:75%">▀▀</i><i style="--v:82%">█                 </i><i style="--v:56%">▄▀                </i>
+                 <i style="--v:56%">▀▄                    </i><i style="--v:100%">▄█</i><i style="--v:94%">█  </i><i style="--v:100%">▄▄▄ </i><i style="--v:13%">.</i><i style="--v:63%">▓▓</i><i style="--v:50%">▄  </i><i style="--v:75%">▀▀▀               </i><i style="--v:56%">▄▀                  </i>
+                   <i style="--v:56%">▀▄                  </i><i style="--v:94%">█</i><i style="--v:88%">██</i><i style="--v:13%">. </i><i style="--v:100%">███  </i><i style="--v:56%">▓</i><i style="--v:50%">▓▓                  </i><i style="--v:56%">▄▀                    </i>
+                     <i style="--v:56%">▀▄                 </i><i style="--v:82%">█</i><i style="--v:75%">█▄     </i><i style="--v:50%">▄</i><i style="--v:44%">▓</i><i style="--v:56%">▒                 ▄▀                      </i>
+                       <i style="--v:56%">▀▄                </i><i style="--v:75%">▀</i><i style="--v:69%">▓</i><i style="--v:63%">▓▓</i><i style="--v:56%">▒</i><i style="--v:50%">▓▓</i><i style="--v:56%">▒</i><i style="--v:38%">▀                </i><i style="--v:56%">▄▀                        </i>
+                         <i style="--v:56%">▀▄                 </i><i style="--v:50%">▀▀</i><i style="--v:44%">▀                 </i><i style="--v:56%">▄▀                          </i>
+                           <i style="--v:56%">▀▄           </i><i style="--v:94%">▄▄▄▄▄</i><i style="--v:82%">█</i><i style="--v:94%">▄▄▄▄▄           </i><i style="--v:56%">▄▀                            </i>
+                             <i style="--v:56%">▀▄                             ▄▀                              </i>
+                               <i style="--v:56%">▀▄       </i><i style="--v:69%">▄▄▄▄▄▄▄▄▄▄▄       </i><i style="--v:56%">▄▀                                </i>
+                                 <i style="--v:56%">▀▄          </i><i style="--v:63%">▓          </i><i style="--v:56%">▄▀                                  </i>
+                                   <i style="--v:56%">▀▄       </i><i style="--v:100%">▄▄</i><i style="--v:94%">▄       </i><i style="--v:56%">▄▀                                    </i>
+                                     <i style="--v:56%">▀▄  </i><i style="--v:100%">▄██</i><i style="--v:94%">██</i><i style="--v:88%">█</i><i style="--v:82%">██</i><i style="--v:75%">▄  </i><i style="--v:56%">▄▀                                      </i>
+                                        <i style="--v:100%">██▀  </i><i style="--v:13%">.  </i><i style="--v:75%">▀</i><i style="--v:69%">▒</i><i style="--v:63%">▓        </i><i style="--v:75%">▄  ▄▄▄                           </i>
+                                       <i style="--v:100%">█</i><i style="--v:94%">█</i><i style="--v:88%">█  </i><i style="--v:100%">███  </i><i style="--v:63%">▓</i><i style="--v:56%">▓</i><i style="--v:50%">▓      </i><i style="--v:75%">▀█  █ █                           </i>
+                                       <i style="--v:94%">▀</i><i style="--v:88%">█</i><i style="--v:82%">█ </i><i style="--v:13%">.</i><i style="--v:100%">▀▀▀</i><i style="--v:13%">. </i><i style="--v:50%">▓</i><i style="--v:44%">▓▀      </i><i style="--v:75%">▄█▄ █▄█                           </i>
+                                        <i style="--v:82%">▀▓</i><i style="--v:75%">█</i><i style="--v:63%">▄▄</i><i style="--v:56%">▄</i><i style="--v:50%">▄▄</i><i style="--v:44%">▓</i><i style="--v:50%">▒</i><i style="--v:38%">▀                                         </i>
+                                          <i style="--v:63%">▀▀</i><i style="--v:56%">▓</i><i style="--v:63%">▓</i><i style="--v:44%">▒▀</i><i style="--v:38%">▀                                           </i>
+                                             <i style="--v:82%">█                                              </i>
+                                       <i style="--v:88%">▀▀▀▀▀▀▀▀▀▀▀▀▀                                        </i>
+                                          <i style="--v:88%">▀▀▀▀▀▀▀                                           </i>
+                                            <i style="--v:88%">▀▀▀                                             </i></pre></div></section>
+<section id="sample" class="read"><div><div class="tag">fictional sample / six of cups</div><div class="meta"><b>01</b> &nbsp; tarot · a question about an ex</div></div>
+<div><blockquote>you can absolutely ask me if you should text her. <em>i’m gonna want to know what you’re hoping she says back.</em></blockquote>
+<details><summary>read the card</summary><p>six of cups. you miss her. we probably could’ve saved you five bucks on that part.</p>
+<p>here’s what i’d do. pick an ordinary tuesday from when you were together. what did the two of you do after dinner? how did you feel on the way home?</p>
+<p>if you miss that tuesday, you’ve got something pretty specific to tell her. if you had to go back to the first three weeks to find one you liked, there’s your other answer.</p><p class="meta">illustrative draft · fictional question</p></details>
+<a href="samples.html">see the published samples ↗</a></div></section>
 
   <section class="ab" aria-label="free">
-    <h2 class="drip">free</h2>
-    <p>three readings go up every day: a single card at 7am, a three-card spread at 9 &amp; an I Ching hexagram at noon (pacific). each one's drawn that morning &amp; written fresh.</p>
-    <p>you can also draw your own natal chart at <a href="chart/">/chart</a> or turn it into a drum beat at <a href="beat/">/beat</a>. both run on your phone &amp; your birth data never leaves it.</p>
+    <div class="tag">side a / the oracle</div>
+    <p>my decks are worn soft &amp; my Wilhelm/Baynes has a cracked spine. i wrote <a href="https://github.com/nosleepcassette/augury">augury</a>, the software that draws the cards &amp; casts the hexagrams here.</p>
+    <div class="tag">side b / your moon is a drum</div>
+    <p>the zodiac gets one bar of 4/4. every planet gets a drum. <a href="beat/index.html">make a beat</a> or <a href="chart/index.html">draw your chart</a> for free.</p>
   </section>
-
-  <section class="ab" aria-label="readings">
-    <h2 class="drip">readings</h2>
-    <div class="rds"><div class="rd"><div class="rd-h"><span class="rd-n">tier 1 · the quick hit</span> <span class="rd-p">$5</span> <span class=rd-t>· 15 minutes</span></div><div class="rd-b"><a class="vbtn" href="https://venmo.com/keaghoul?txn=pay&amp;amount=5&amp;note=tier%201%20%C2%B7%20the%20quick%20hit" target="_blank" rel="noopener">venmo $5</a><a class="ebtn" href="https://nosleepcassette.etsy.com" target="_blank" rel="noopener">etsy</a></div><p class="rd-w">what&#x27;s in your sky right now (your top 3 transits) plus one tarot card or one hexagram, in a single paragraph. a gut check before you do the thing.</p></div><div class="rd"><div class="rd-h"><span class="rd-n">tier 2 · the deep dive</span> <span class="rd-p">$12</span> <span class=rd-t>· 1 hour</span></div><div class="rd-b"><a class="vbtn" href="https://venmo.com/keaghoul?txn=pay&amp;amount=12&amp;note=tier%202%20%C2%B7%20the%20deep%20dive" target="_blank" rel="noopener">venmo $12</a><a class="ebtn" href="https://nosleepcassette.etsy.com" target="_blank" rel="noopener">etsy</a></div><p class="rd-w">sun, moon, rising, venus &amp; mars read together instead of as five horoscopes stapled to each other, your top 5 transits, &amp; a 3-card spread or a full I Ching cast pointed at the thing you actually asked. one page.</p><p class="rd-add">+$5 full natal table · +$5 I Ching &amp; tarot combo · +$3 PDF</p></div><div class="rd"><div class="rd-h"><span class="rd-n">tier 3 · the oracle report</span> <span class="rd-p">$25</span> <span class=rd-t>· 24 hours, PDF</span></div><div class="rd-b"><a class="vbtn" href="https://venmo.com/keaghoul?txn=pay&amp;amount=25&amp;note=tier%203%20%C2%B7%20the%20oracle%20report" target="_blank" rel="noopener">venmo $25</a><a class="ebtn" href="https://nosleepcassette.etsy.com" target="_blank" rel="noopener">etsy</a></div><p class="rd-w">the whole chart (every planet, house, degree &amp; retrograde), your top 10 transits, a celtic cross, an I Ching cast with where it&#x27;s headed, &amp; the month ahead. 3 to 5 pages you&#x27;ll reread.</p><p class="rd-add">+$10 weekly transit breakdown · +$15 yearly overview</p></div></div>
-    <h3 class="sub">bundles</h3>
-    <div class="rds"><div class="rd"><div class="rd-h"><span class="rd-n">new client special</span> <span class="rd-p">$10</span> <span class=rd-t>· reg. $17</span></div><div class="rd-b"><a class="vbtn" href="https://venmo.com/keaghoul?txn=pay&amp;amount=10&amp;note=new%20client%20special" target="_blank" rel="noopener">venmo $10</a><a class="ebtn" href="https://nosleepcassette.etsy.com" target="_blank" rel="noopener">etsy</a></div><p class="rd-w">first time? the deep dive with the full natal table thrown in.</p></div><div class="rd"><div class="rd-h"><span class="rd-n">crisis support</span> <span class="rd-p">$30</span> <span class=rd-t>· reg. $36</span></div><div class="rd-b"><a class="vbtn" href="https://venmo.com/keaghoul?txn=pay&amp;amount=30&amp;note=crisis%20support" target="_blank" rel="noopener">venmo $30</a><a class="ebtn" href="https://nosleepcassette.etsy.com" target="_blank" rel="noopener">etsy</a></div><p class="rd-w">three deep dives in one week for three different questions, 4-hour turnaround on each. for when it&#x27;s actually a lot (a reading isn&#x27;t a crisis line tho: in the US call or text 988).</p></div><div class="rd"><div class="rd-h"><span class="rd-n">polycule / relationship special</span> <span class="rd-p">$25</span> <span class=rd-t>· reg. $35</span></div><div class="rd-b"><a class="vbtn" href="https://venmo.com/keaghoul?txn=pay&amp;amount=25&amp;note=polycule%20/%20relationship%20special" target="_blank" rel="noopener">venmo $25</a><a class="ebtn" href="https://nosleepcassette.etsy.com" target="_blank" rel="noopener">etsy</a></div><p class="rd-w">two charts read together plus a joint reading for the connection. metamours, nesting partners, comets, whatever you are to each other. +$10 per extra chart.</p></div><div class="rd"><div class="rd-h"><span class="rd-n">saturn return special</span> <span class="rd-p">$30</span></div><div class="rd-b"><a class="vbtn" href="https://venmo.com/keaghoul?txn=pay&amp;amount=30&amp;note=saturn%20return%20special" target="_blank" rel="noopener">venmo $30</a><a class="ebtn" href="https://nosleepcassette.etsy.com" target="_blank" rel="noopener">etsy</a></div><p class="rd-w">your saturn return window around 29 (or 58): natal saturn, the exact dates, &amp; what&#x27;s getting torn down vs built.</p></div></div>
-    <details class="ala"><summary>à la carte: single cards, casts &amp; forecasts</summary><div class="ala-w"><div class="ala-g"><div class="ala-h">astrology</div><div class="ala-r"><span>$5</span>current sky snapshot</div><div class="ala-r"><span>$12</span>natal chart essentials</div><div class="ala-r"><span>$25</span>full natal chart table</div><div class="ala-r"><span>$5</span>weekly pulse</div><div class="ala-r"><span>$10</span>monthly horizon</div><div class="ala-r"><span>$20</span>yearly overview</div></div><div class="ala-g"><div class="ala-h">tarot</div><div class="ala-r"><span>$5</span>single card</div><div class="ala-r"><span>$8</span>three card, elemental cross or yes/no</div><div class="ala-r"><span>$11</span>relationship, career or celtic cross</div></div><div class="ala-g"><div class="ala-h">I Ching</div><div class="ala-r"><span>$5</span>single hexagram</div><div class="ala-r"><span>$8</span>full cast (primary, relating &amp; changing lines)</div><div class="ala-r"><span>$10</span>dual question cast</div><div class="ala-r"><span>$13</span>monthly I Ching (3 hexagrams)</div></div></div></details>
-    <p class="dimp">prices negotiable. we're all struggling. open to trades.</p>
-  </section>
-
-  <section class="ab" aria-label="how to book">
-    <h2 class="drip">booking</h2>
-    <ol class="steps">
-      <li>draw your chart at <a href="chart/">cassette.help/chart</a> &amp; copy your chart code. it's your birth data, so i read the exact chart you're looking at. (no birth time? that's fine, tick the box &amp; i'll work around it)</li>
-      <li>pay with venmo <a href="https://venmo.com/keaghoul" target="_blank" rel="noopener">@keaghoul</a> using the buttons up there, so the tier's already in the note</li>
-      <li>email the code &amp; your question to <a href="mailto:bitch@cassette.help">bitch@cassette.help</a> &amp; your reading comes back to that address</li>
+  <section id="book" tabindex="-1" aria-label="private readings">
+    <h2 class="drip">venmo / etsy</h2>
+    <p>private readings by email. <a href="samples.html">see the samples</a>. email <a href="mailto:bitch@cassette.help">bitch@cassette.help</a> to check timing, availability or how your information will be used before paying.</p>
+    <ol>
+      <li>pay @keaghoul on venmo, then email your question &amp; the reading you chose. keep questions, names &amp; birth data out of the payment note.</li>
+      <li>prefer etsy? check the listing price in the shop &amp; use the personalization box for your question.</li>
     </ol>
-    <p>rather pay with a card or apple pay? the same readings are on <a href="https://nosleepcassette.etsy.com" target="_blank" rel="noopener">etsy</a> for a little more (etsy takes a cut). paste your chart code, or just your birth date, time &amp; place, into the personalization box at checkout.</p>
-  </section>
-
+    <p>if you want astrology, include your <a href="chart/index.html">chart code</a> with your question. it contains your birth data. unknown birth time is fine. tarot alone doesn’t need a chart.</p>
+    <div class="tag">pick a reading / venmo prices</div>
+    <!-- offers -->
+<article class="offer" id="offer-t1">
+      <h3>the quick hit</h3><p>what&#x27;s in your sky right now (your top 3 transits) plus one tarot card or one hexagram, in a single paragraph. a gut check before you do the thing.</p>
+      <div class="actions"><a class="hot" href="https://venmo.com/keaghoul?txn=pay&amp;amount=5&amp;note=cassette" target="_blank" rel="noopener noreferrer">venmo $5 ↗</a>
+      <a href="https://nosleepcassette.etsy.com" target="_blank" rel="noopener noreferrer">etsy shop ↗</a></div>
+    </article>
+<article class="offer" id="offer-t2">
+      <h3>the deep dive</h3><p>sun, moon, rising, venus &amp; mars read together instead of as five horoscopes stapled to each other, your top 5 transits, &amp; a 3-card spread or a full I Ching cast pointed at the thing you actually asked. one page.</p><small>+$5 full natal table · +$5 I Ching &amp; tarot combo · +$3 PDF</small>
+      <div class="actions"><a class="hot" href="https://venmo.com/keaghoul?txn=pay&amp;amount=12&amp;note=cassette" target="_blank" rel="noopener noreferrer">venmo $12 ↗</a>
+      <a href="https://nosleepcassette.etsy.com" target="_blank" rel="noopener noreferrer">etsy shop ↗</a></div>
+    </article>
+<article class="offer" id="offer-newclient">
+      <h3>new client special</h3><p>first time? the deep dive with the full natal table thrown in.</p>
+      <div class="actions"><a class="hot" href="https://venmo.com/keaghoul?txn=pay&amp;amount=10&amp;note=cassette" target="_blank" rel="noopener noreferrer">venmo $10 ↗</a>
+      <a href="https://nosleepcassette.etsy.com" target="_blank" rel="noopener noreferrer">etsy shop ↗</a></div>
+    </article>
+<article class="offer" id="offer-t3">
+      <h3>the oracle report</h3><p>the whole chart (every planet, house, degree &amp; retrograde), your top 10 transits, a celtic cross, an I Ching cast with where it&#x27;s headed, &amp; the month ahead. 3 to 5 pages you&#x27;ll reread.</p><small>+$10 weekly transit breakdown · +$15 yearly overview</small>
+      <div class="actions"><a class="hot" href="https://venmo.com/keaghoul?txn=pay&amp;amount=25&amp;note=cassette" target="_blank" rel="noopener noreferrer">venmo $25 ↗</a>
+      <a href="https://nosleepcassette.etsy.com" target="_blank" rel="noopener noreferrer">etsy shop ↗</a></div>
+    </article><details><summary>more bundles</summary><article class="offer" id="offer-crisis">
+      <h3>three questions this week</h3><p>three deep dives in one week for three different questions.</p>
+      <div class="actions"><a class="hot" href="https://venmo.com/keaghoul?txn=pay&amp;amount=30&amp;note=cassette" target="_blank" rel="noopener noreferrer">venmo $30 ↗</a>
+      <a href="https://nosleepcassette.etsy.com" target="_blank" rel="noopener noreferrer">etsy shop ↗</a></div>
+    </article>
+<article class="offer" id="offer-poly">
+      <h3>polycule / relationship special</h3><p>two charts read together plus a joint reading for the connection. metamours, nesting partners, comets, whatever you are to each other. +$10 per extra chart.</p>
+      <div class="actions"><a class="hot" href="https://venmo.com/keaghoul?txn=pay&amp;amount=25&amp;note=cassette" target="_blank" rel="noopener noreferrer">venmo $25 ↗</a>
+      <a href="https://nosleepcassette.etsy.com" target="_blank" rel="noopener noreferrer">etsy shop ↗</a></div>
+    </article>
+<article class="offer" id="offer-saturn">
+      <h3>saturn return special</h3><p>your saturn return window around 29 (or 58): natal saturn, the exact dates, &amp; what&#x27;s getting torn down vs built.</p>
+      <div class="actions"><a class="hot" href="https://venmo.com/keaghoul?txn=pay&amp;amount=30&amp;note=cassette" target="_blank" rel="noopener noreferrer">venmo $30 ↗</a>
+      <a href="https://nosleepcassette.etsy.com" target="_blank" rel="noopener noreferrer">etsy shop ↗</a></div>
+    </article></details>
+<!-- /offers -->
+    <details class="ala"><summary>à la carte: single cards, casts &amp; forecasts</summary><div class="ala-w"><div class="ala-g"><div class="ala-h">astrology</div><div class="ala-r"><span>$5</span>current sky snapshot</div><div class="ala-r"><span>$12</span>natal chart essentials</div><div class="ala-r"><span>$25</span>full natal chart table</div><div class="ala-r"><span>$5</span>weekly pulse</div><div class="ala-r"><span>$10</span>monthly horizon</div><div class="ala-r"><span>$20</span>yearly overview</div></div><div class="ala-g"><div class="ala-h">tarot</div><div class="ala-r"><span>$5</span>single card</div><div class="ala-r"><span>$8</span>three card, elemental cross or yes/no</div><div class="ala-r"><span>$11</span>relationship, career or celtic cross</div></div><div class="ala-g"><div class="ala-h">I Ching</div><div class="ala-r"><span>$5</span>single hexagram</div><div class="ala-r"><span>$8</span>full cast (primary, relating &amp; changing lines)</div><div class="ala-r"><span>$10</span>dual question cast</div><div class="ala-r"><span>$13</span>monthly I Ching (3 hexagrams)</div></div></div></details>
+    <p>prices negotiable. open to trades. every reading goes toward rent, hormones &amp; tape.</p>
+  </section></div>
   <section class="ab" aria-label="contact">
     <h2 class="drip">contact</h2>
     <div class="contact-grid">
@@ -474,8 +574,8 @@ hr.amb{border:0;border-top:1px solid var(--border);margin:1.6rem 0}
   <section class="ab" aria-label="projects">
     <h2 class="drip">projects</h2>
     <div class="project-grid">
-      <div class="project-row"><span class="project-name"><a href="beat/">natal beat</a></span><span class="project-desc">type in a birth date, time &amp; place &amp; get a drum beat out of the chart. the zodiac is one bar of 4/4 &amp; every planet is a drum sitting where it sits in the sky. download the WAV or the MIDI.</span></div>
-      <div class="project-row"><span class="project-name"><a href="chart/">natal chart</a></span><span class="project-desc">the chart wheel i print for readings, drawn in your browser. placements, houses, aspects, a print version &amp; a PNG.</span></div>
+      <div class="project-row"><span class="project-name"><a href="beat/index.html">natal beat</a></span><span class="project-desc">type in a birth date, time &amp; place &amp; get a drum beat out of the chart. the zodiac is one bar of 4/4 &amp; every planet is a drum sitting where it sits in the sky. download the WAV or the MIDI.</span></div>
+      <div class="project-row"><span class="project-name"><a href="chart/index.html">natal chart</a></span><span class="project-desc">the chart wheel i print for readings, drawn in your browser. placements, houses, aspects, a print version &amp; a PNG.</span></div>
       <div class="project-row"><span class="project-name"><a href="https://github.com/nosleepcassette/augury" target="_blank" rel="noopener">augury</a></span><span class="project-desc">terminal divination suite: a keyboard-driven TUI &amp; a scriptable CLI with full tarot &amp; I Ching systems &amp; the complete Wilhelm/Baynes text. it draws this site's daily readings. pip-installable.</span></div>
       <div class="project-row"><span class="project-name"><a href="https://github.com/nosleepcassette/wireweaver" target="_blank" rel="noopener">wireweaver</a></span><span class="project-desc">breadboard &amp; schematic diagrams from declarative JSON, with A* wire routing that dodges collisions. one config gives you the fritzing-style view &amp; the IEEE one. built for a deranged art project.</span></div>
       <div class="project-row"><span class="project-name"><a href="https://github.com/nosleepcassette/cartographer" target="_blank" rel="noopener">cartographer</a></span><span class="project-desc">a knowledge graph for plain markdown notes. wire anything to anything (supports, depends on, contradicts) &amp; query it by structure or by feeling. git-native, fully local, nothing trapped in an app.</span></div>
@@ -483,13 +583,7 @@ hr.amb{border:0;border-top:1px solid var(--border);margin:1.6rem 0}
   </section>
 
   <hr class="amb">
-<section class="gfm-section" aria-label="Support maps">
-    <h2 class="drip">support</h2>
-    <div class="gfm-wrap">
-      <div class="gfm-embed" data-url="https://www.gofundme.com/f/support-needed-for-unexpected-expenses-brn6h/widget/large?sharesheet=undefined&attribution_id=sl:dc6b46c5-de6d-4f76-bb1e-5a7cd25daabb"></div>
-    </div>
-  </section>
-  <script defer src="https://www.gofundme.com/static/js/embed.js"></script>
+<p class="strip"><a href="https://www.gofundme.com/f/support-needed-for-unexpected-expenses-brn6h">support the tape ↗</a></p>
 
   <footer class="tui-footer" role="contentinfo">
     <a href="index.html">today</a>
@@ -498,18 +592,25 @@ hr.amb{border:0;border-top:1px solid var(--border);margin:1.6rem 0}
     <span class="sep">·</span>
     <a href="samples.html">samples</a>
     <span class="sep">·</span>
-    <a href="chart/">chart</a>
+    <a href="chart/index.html">chart</a>
     <span class="sep">·</span>
-    <a href="beat/">beat</a>
+    <a href="beat/index.html">beat</a>
     <span class="sep">·</span>
     <a href="about.html">about</a>
     <span class="sep">·</span>
     <a href="feed.xml">rss</a>
     <span class="sep">·</span>
-    <a href="https://venmo.com/keaghoul" target="_blank" rel="noopener">venmo</a>
+    <a href="#book">venmo / etsy</a>
   </footer>
 
 </div>
+<div class="growth" aria-hidden="true"><pre>           .::::.                  .-~~-.                       .:::.
+    _     /: .  :\    .--.       .' .: . ':         .::.       /:.  .\     _
+ .-(:)-. /.:  :. :\  /: . \     /:. .  :. .\    _  / . :\     /:  .  :\ .-(:)-.
+(_______)\________/ (______)   (____________)  (:) \____/    (________)(_______)
+   ) (      |  |      ) (         \|   |/       |   ) (         |  |      ) (
+.,.| |....,.)  (..::..| |...::...,.|   |.,..::..|.,.| |..::..,..)  (...::.| |.,.</pre></div>
+ <footer class="credit"><a href="deck/CREDITS.txt">type credits</a> &nbsp; / &nbsp; NO SLEEP CASSETTE</footer>
 </main>
 
 <div class="tui-bar tui-bottom" role="status" aria-label="Status bar">
@@ -545,7 +646,7 @@ hr.amb{border:0;border-top:1px solid var(--border);margin:1.6rem 0}
   <div class="help-row"><span class="key">:fx crt</span><span class="help-desc">CRT (default)</span></div>
   <div class="help-row"><span class="key">:fx vhs</span><span class="help-desc">VHS + noise</span></div>
   <div class="help-row"><span class="key">:fx chaos</span><span class="help-desc">maximum damage</span></div>
-  <div class="help-row"><span class="key">:venmo</span><span class="help-desc">pay for a reading</span></div>
+  <div class="help-row"><span class="key">:book</span><span class="help-desc">venmo / etsy</span></div>
   <div class="help-close" id="help-close" tabindex="0" role="button" aria-label="Close help">[ close ]</div>
 </div>
 
@@ -597,106 +698,26 @@ hr.amb{border:0;border-top:1px solid var(--border);margin:1.6rem 0}
   }
 
   // ── THEME ────────────────────────────────────────────────────────────────
-  var savedTheme = localStorage.getItem('nsc-theme') || 'amber';
+  var savedTheme = window.nscStore.getItem('nsc-theme') || 'amber';
   document.documentElement.setAttribute('data-theme', savedTheme);
   refreshBannerForTheme(savedTheme);
 
   function setTheme(t) {
-    var valid = ['amber','green','trans','lesbian'];
+    var valid = ['mono','amber','green','trans','lesbian'];
     if (valid.indexOf(t) === -1) return;
-    localStorage.setItem('nsc-theme', t);
+    window.nscStore.setItem('nsc-theme', t);
     document.documentElement.setAttribute('data-theme', t);
     refreshBannerForTheme(t);
   }
 
   // ── NOISE CANVAS ─────────────────────────────────────────────────────────────
-  var noiseCanvas = $('noise-canvas');
-  var noiseCtx = noiseCanvas ? noiseCanvas.getContext('2d') : null;
-  var noiseAnimId = null;
+  function applyFx(n) { window.deckControls?.fx(n); }
 
-  function resizeNoise() {
-    if (!noiseCanvas) return;
-    noiseCanvas.width = window.innerWidth;
-    noiseCanvas.height = window.innerHeight;
-  }
-
-  function drawNoise(intensity) {
-    var w;
-    var h;
-    var imgData;
-    var buf;
-    var i;
-    var v;
-    if (!noiseCtx || !noiseCanvas) return;
-    w = noiseCanvas.width;
-    h = noiseCanvas.height;
-    imgData = noiseCtx.createImageData(w, h);
-    buf = imgData.data;
-    for (i = 0; i < buf.length; i += 4) {
-      v = Math.random() < intensity ? (Math.random() * 255 | 0) : 0;
-      buf[i] = buf[i+1] = buf[i+2] = v;
-      buf[i+3] = v > 0 ? 180 : 0;
-    }
-    noiseCtx.putImageData(imgData, 0, 0);
-  }
-
-  var noiseLoop = null;
-  function startNoise(intensity) {
-    if (!noiseCanvas) return;
-    resizeNoise();
-    if (noiseLoop) clearInterval(noiseLoop);
-    noiseCanvas.style.opacity = '1';
-    noiseLoop = setInterval(function() { drawNoise(intensity); }, 80);
-  }
-  function stopNoise() {
-    if (noiseLoop) { clearInterval(noiseLoop); noiseLoop = null; }
-    if (noiseCanvas) noiseCanvas.style.opacity = '0';
-  }
-
-  window.addEventListener('resize', function() {
-    if (noiseLoop) resizeNoise();
-  });
-
-  // ── CHAOS GLITCH ─────────────────────────────────────────────────────────────
-  var chaosInterval = null;
-
-  function startChaosGlitches() {
-    if (chaosInterval) return;
-    chaosInterval = setInterval(function() {
-      if (parseInt(localStorage.getItem('nsc-fx'), 10) !== 4) { stopChaosGlitches(); return; }
-      document.body.classList.add('chaos-glitch');
-      setTimeout(function() { document.body.classList.remove('chaos-glitch'); }, 150 + Math.random() * 200);
-    }, 5000 + Math.random() * 10000);
-  }
-
-  function stopChaosGlitches() {
-    if (chaosInterval) { clearInterval(chaosInterval); chaosInterval = null; }
-    document.body.classList.remove('chaos-glitch');
-  }
-
-  // ── FX APPLY ─────────────────────────────────────────────────────────────────
-  var FX_NAMES = ['off','subtle','crt','vhs','chaos'];
-  var FX_NOISE = [0, 0, 0, 0.012, 0.028];
-
-  function applyFx(level) {
-    level = Math.max(0, Math.min(4, parseInt(level, 10) || 0));
-    localStorage.setItem('nsc-fx', level);
-    document.documentElement.setAttribute('data-fx', level);
-    if (level >= 3) {
-      startNoise(FX_NOISE[level]);
-    } else {
-      stopNoise();
-    }
-    if (level === 4) startChaosGlitches(); else stopChaosGlitches();
-  }
-
-  var savedFx = parseInt(localStorage.getItem('nsc-fx'), 10);
-  if (isNaN(savedFx)) savedFx = 2;
-  applyFx(savedFx);
 
   var STATUS_FRAMES = ['\u28F7\u28FF','\u28F6\u28FF','\u28E7\u28FF','\u28F7\u28FF'];
   var frame = 0;
   setInterval(function () {
+    if (!window.deckControls?.motion()) return;
     frame = (frame + 1) % 4;
     var sr = $('status-reel'); if (sr) sr.textContent = STATUS_FRAMES[frame];
   }, 175);
@@ -723,7 +744,7 @@ hr.amb{border:0;border-top:1px solid var(--border);margin:1.6rem 0}
     if (cmd === 'archive') { window.location.href = 'archive.html'; return; }
     if (cmd === 'samples') { window.location.href = 'samples.html'; return; }
     if (cmd === 'about') { window.location.href = 'about.html'; return; }
-    if (cmd === 'venmo') { window.open('https://venmo.com/keaghoul', '_blank'); return; }
+    if (['venmo','etsy','book'].includes(cmd)) { window.location.hash = 'book'; return; }
     if (cmd === 'help') { if (helpPanel) helpPanel.hidden = false; }
     else if (cmd.indexOf('theme ') === 0) { setTheme(cmd.slice(6).trim()); }
     else if (cmd.indexOf('fx ') === 0) {
@@ -753,14 +774,14 @@ hr.amb{border:0;border-top:1px solid var(--border);margin:1.6rem 0}
       case 'G': e.preventDefault(); if (main) main.scrollTo({ top: main.scrollHeight, behavior: 'smooth' }); break;
       case 't':
         e.preventDefault();
-        var THEMES = ['amber','green','trans','lesbian'];
-        var cur = localStorage.getItem('nsc-theme') || 'amber';
+        var THEMES = ['mono','amber','green','trans','lesbian'];
+        var cur = window.nscStore.getItem('nsc-theme') || 'amber';
         var idx = THEMES.indexOf(cur);
         setTheme(THEMES[(idx + 1) % THEMES.length]);
         break;
       case 'e':
         e.preventDefault();
-        var curFx = parseInt(localStorage.getItem('nsc-fx'), 10);
+        var curFx = parseInt(window.nscStore.getItem('nsc-fx'), 10);
         if (isNaN(curFx)) curFx = 2;
         applyFx((curFx + 1) % 5);
         break;
@@ -778,5 +799,11 @@ hr.amb{border:0;border-top:1px solid var(--border);margin:1.6rem 0}
   if (main) main.focus();
 }());
 </script>
-</body>
+<div class="transport" aria-label="Display controls">
+ <button type="button" title="Previous" aria-label="Previous" id="back">◀◀</button>
+ <button type="button" title="Stop effects" aria-label="Stop effects" id="stop">■</button>
+ <button type="button" title="Play effects" aria-label="Play effects" id="play">▶</button>
+ <button type="button" title="Next" aria-label="Next" id="forward">▶▶</button>
+ <button type="button" title="Archive" aria-label="Archive" data-tapes>▲</button></div>
+ </body>
 </html>

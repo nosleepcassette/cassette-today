@@ -201,4 +201,4 @@ the king of wands isn't just a spontaneous burst; he’s a leader who has learne
 and the magician? he’s the natural outcome of this integrated power. he's not pulling rabbits out of hats — he’s taking the visionary fire of the king of wands and the balanced, intentional energy fostered by temperance, and he's *using them*. you have everything you need. the past taught you what not to do, the present gives you the direction, and the future promises the skill to manifest it all, deliberately and with unshakeable focus. it’s about confidence, not arrogance. you’re moving from emotional reaction to intentional creation. it feels good, doesn't it? to finally just *do*.
 
 ---
-*september 27, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 27, 2026 · archived at cassette.help*

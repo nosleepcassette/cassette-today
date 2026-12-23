@@ -201,4 +201,4 @@ the Knight of Cups emerges from that past, carrying an emotional invitation. it�
 the Eight of Swords in your future isn't inevitable, but it's a strong warning. the very idealism and emotional pursuit of the Knight of Cups, if left unchecked, can lead to a sense of restriction. it's as if your mind, having experienced the pain of the Three of Swords, tries to protect you by building walls — but these walls are made of fear, of overthinking, of a perceived powerlessness that isn't actually there. the constraints feel real, yes, but the card often suggests that your perception is making the walls tighter, not any external force. remember the Three of Pentacles from this morning — it’s about skill, about building, about collaboration. the way out of the Eight of Swords isn't brute force, it's careful work, a shared effort, a clear-eyed assessment of what *can* be built and what *is* just a mental barrier. your path forward needs grounded action to temper that soaring idealism.
 
 ---
-*october 7, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 7, 2026 · archived at cassette.help*

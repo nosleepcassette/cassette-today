@@ -75,4 +75,4 @@ when the hermit shows up, and the cosmos isn't yelling for your attention, well,
 this moment is about finding *your* truth, not just adopting someone else's. the wisdom you seek is already inside you, a steady flame that just needs the wind to die down a bit so it can burn bright. give yourself permission to unplug. to think. to simply be with your thoughts and let them lead you to clarity. that's where your next step, your real guidance, will emerge. it always does.
 
 ---
-*august 28, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 28, 2026 · archived at cassette.help*

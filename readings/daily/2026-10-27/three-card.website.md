@@ -197,4 +197,4 @@ your present moment with the empress is the pivotal point here. it’s where the
 this beautiful, fertile present is directly paving the way for the future’s celebrations. the joy of the three of cups isn’t accidental; it’s the natural harvest of the care and creative energy you’re investing now. the connections you deepen, the projects you nourish, the self-care you prioritize— all of it feeds into a future rich with shared happiness and community. you are cultivating a garden now, and soon you'll be gathering with loved ones to enjoy its fruits. trust the intuitive pull you’ve felt; it’s leading you to this connection and joy.
 
 ---
-*october 27, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 27, 2026 · archived at cassette.help*

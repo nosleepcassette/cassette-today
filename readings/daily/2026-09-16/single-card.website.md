@@ -75,4 +75,4 @@ this king isn't just about accumulating wealth; he’s about the feeling of safe
 the king of pentacles gives you the blueprint, the strategy, the quiet confidence to manage your affairs. the moon in taurus gives you the *why*—the emotional drive to create a truly comfortable, stable nest. it’s a gentle push to apply your discipline and leadership not just to grand ambitions, but to the everyday details that make life feel safe and abundant. check your budgeting, tend your garden, make that investment. it’s all in service of a deep, abiding sense of material well-being. you deserve that.
 
 ---
-*september 16, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 16, 2026 · archived at cassette.help*

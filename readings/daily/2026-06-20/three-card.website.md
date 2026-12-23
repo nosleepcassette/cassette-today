@@ -196,4 +196,4 @@ Saturn retrograde in the 10th says this tension has a career shape to it — or 
 
 The thread here: you can't skip the heartbreak. You can't outrun the truth the Three of Swords brought. But you also can't stay in it. The Ace of Swords this morning was the permission slip: clarity is yours. Now the work is taking that clarity and using it *with* others, not despite them. The Six of Pentacles asks you to measure your resources — your fire, your hurt, your vision — and start redistributing. Generosity isn't soft here. It's the discipline of knowing when to lead and when to pass the cup.
 
-*june 20, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 20, 2026 · archived at cassette.help*

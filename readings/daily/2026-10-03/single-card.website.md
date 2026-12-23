@@ -81,4 +81,4 @@ and while you’re doing all that careful weighing, mercury in scorpio ensures y
 so, this isn't just a moment of profound choice; it's a profound choice backed by intense introspection and practical application. you're not just picking a door, you're designing the room behind it, too. the harmony that follows will be hard-won, deeply rooted, and entirely yours. it’s the kind of peace that comes from truly knowing yourself, and then acting on that knowledge—even when it's a bit inconvenient.
 
 ---
-*october 3, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 3, 2026 · archived at cassette.help*

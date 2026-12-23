@@ -301,4 +301,4 @@ The movement toward Humbleness makes the scale of the response part of the readi
 
 ---
 
-*2026-11-09 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-09 -- archived at cassette.help*

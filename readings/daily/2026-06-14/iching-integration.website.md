@@ -303,4 +303,4 @@ And if you lost something this week — a person, a plan, a version of the futur
 
 You don't need to resolve the opposition today. You need to stop pretending it isn't there. That's the posture. That's the work.
 
-*june 14, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 14, 2026 · archived at cassette.help*

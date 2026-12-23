@@ -200,4 +200,4 @@ And Jupiter in Gemini in the 8th house, that's the Four of Cups reversed in tran
 
 The Knight wants you to move. The Queen wants you to stay put and tend. The Four of Cups reversed wants you to see that those aren't opposites — they're the same rhythm. Move toward what needs tending. Tend what you've moved toward. The Tower reversed this morning just means you get to do it without the roof caving in. That's not nothing.
 
-*august 2, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 2, 2026 · archived at cassette.help*

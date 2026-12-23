@@ -82,4 +82,4 @@ so here's the ask: don't overthink the gathering. don't wait until everything is
 
 the joy is already here. you just have to turn toward it.
 
-*june 18, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 18, 2026 · archived at cassette.help*

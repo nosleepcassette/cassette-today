@@ -81,4 +81,4 @@ then there’s the moon in aries, lending its fiery impatience to your internal 
 and with mars squaring saturn, the tension between what you want to do and what feels impossible has reached a breaking point. the stalemate isn't just cracking; it's being actively dismantled. the universe is saying: enough. the clarity that emerges from this won’t be gentle, but it will be real. and you can finally move forward, unburdened by the weight of what you refused to see. a heavy exhale.
 
 ---
-*august 17, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 17, 2026 · archived at cassette.help*

@@ -78,4 +78,4 @@ So show up. Say the thing. Drink from the cup. The sky isn’t going to change y
 
 ---
 
-*july 23, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 23, 2026 · archived at cassette.help*

@@ -3,19 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Daily oracle reading by maps. The oracle and the algorithm — divination for the terminally online.">
+<meta name="description" content="Oracle readings by maps. Divination for the terminally online.">
 <meta property="og:title" content="NO SLEEP CASSETTE · today's reading" id="og-title">
-<meta property="og:description" content="The oracle and the algorithm. Daily tarot + astrology by maps." id="og-desc">
+<meta property="og:description" content="Tarot + astrology by maps." id="og-desc">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#05070a">
-<title>NO SLEEP CASSETTE · today</title>
+<title>NO SLEEP CASSETTE · today</title><script>
+ window.nscStore = {getItem(k){try{return localStorage.getItem(k)}catch{return null}},setItem(k,v){try{localStorage.setItem(k,v)}catch{}}};
+ </script>
 <link rel="alternate" type="application/atom+xml" title="NO SLEEP CASSETTE — daily oracle" href="./feed.xml">
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='12' fill='%2305070a'/><rect x='10' y='20' width='80' height='60' rx='6' fill='none' stroke='%23ffb000' stroke-width='4'/><circle cx='35' cy='50' r='12' fill='none' stroke='%23ffb000' stroke-width='3'/><circle cx='65' cy='50' r='12' fill='none' stroke='%23ffb000' stroke-width='3'/><line x1='47' y1='50' x2='53' y2='50' stroke='%23ffb000' stroke-width='2'/></svg>">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+
+
+
 
 <style>
 :root {
@@ -322,14 +324,7 @@ body.chaos-glitch .card-name {
 .price { color: var(--accent); min-width: 4ch; flex-shrink: 0; }
 .tier-sep { color: var(--border); flex-shrink: 0; }
 .tier-desc { color: var(--dim); }
-.kofi-btn {
-  display: inline-block; color: var(--accent); text-decoration: none;
-  border: 1px solid var(--border); padding: .3rem 1.4ch; font-size: 1rem;
-  letter-spacing: .05em; margin: .3rem 0 .5rem;
-  transition: border-color .15s, box-shadow .15s;
-}
-.kofi-btn::before { content: '→ '; }
-.kofi-btn:hover, .kofi-btn:focus-visible { border-color: var(--accent); box-shadow: 0 0 16px var(--glow); outline: none; }
+
 .intake-note { color: var(--dim); font-size: .78rem; line-height: 1.5; margin-bottom: .9rem; }
 .tape-display { display: flex; align-items: center; gap: .4ch; color: var(--muted); font-size: 13px; margin: .8rem 0 .5rem; user-select: none; overflow: hidden; }
 .tape-track { flex: 1; color: rgba(255,176,0,.22); overflow: hidden; letter-spacing: -.02em; white-space: nowrap; }
@@ -423,26 +418,40 @@ body.chaos-glitch .card-name {
   .tui-title { display: none; }
 }
 </style>
+<link rel="stylesheet" href="studio.css">
+<link rel="stylesheet" href="deck/phosphor.css">
+<script src="deck/config.js"></script>
+<script src="deck/deck.js" defer></script>
 </head>
 
-<body>
+<body data-page="today">
 
-<canvas id="noise-canvas" style="position:fixed;inset:0;z-index:198;pointer-events:none;opacity:0;transition:opacity .5s" aria-hidden="true"></canvas>
+
 <div class="crt-vignette" aria-hidden="true"></div>
 
-<div class="tui-bar tui-top" role="banner">
+<div class="mobile-head"><button type="button" aria-expanded="false" aria-controls="bays" id="rack-open">☰ rack</button><a href="index.html">NSC / TODAY</a><a href="about.html#book">book ↗</a></div>
+ <button type="button" hidden id="dimmer" aria-label="Close rack"></button>
+ <div id="apparatus" aria-hidden="true"><pre id="engrave"></pre></div>
+ <script src="deck/machine.js"></script><script src="deck/draw.js"></script>
+ <div class="plaque" aria-hidden="true">NSC • MODEL 86</div><div class="lamp"></div>
+ <div class="screen-keys"><button id="zoom" aria-label="Toggle large screen">[ + ]</button>
+ <button data-switch="theme">mono</button><button data-switch="effects">vhs</button><button data-switch="type">vga</button></div>
+ <div class="signal" aria-hidden="true"></div>
+ <div class="monitor-label"><span>◉ &nbsp;AUGURY</span><span> / &nbsp;TODAY</span><span class="progress"><i></i></span><span>PT</span> <time id="pacific-clock"></time></div>
+ <div class="tui-bar tui-top" role="banner">
   <span class="tui-mode" id="tui-mode">AUGURY</span>
   <span class="tui-title" id="tui-title">NO SLEEP CASSETTE · cassette.help</span>
-  <nav class="tui-nav" aria-label="Site navigation">
+  <div class="rack-label">N S C &nbsp; / &nbsp; SELECT</div><nav id="bays" class="tui-nav" aria-label="Site navigation">
     <a href="index.html" class="active" aria-current="page">today</a>
-    <span class="nav-sep">·</span>
     <a href="archive.html">archive</a>
-    <span class="nav-sep">·</span>
     <a href="samples.html">samples</a>
-    <span class="nav-sep">·</span>
+    <a href="chart/index.html">chart</a>
+    <a href="beat/index.html">beat</a>
     <a href="about.html">about</a>
+    <a class="nav-book" href="about.html#book">venmo / etsy</a>
   </nav>
-  <span class="tui-leds" aria-label="Status indicators" aria-hidden="true">
+  <button aria-label="Open the archive" class="tape-door" data-tapes><span>C - 6 0 &nbsp; • &nbsp; A</span><b>✛</b><b>✛</b></button>
+ <div class="meters" aria-hidden="true"><span>▮▮▮▮▮</span><br><span>▮▮▮</span></div><span class="tui-leds" aria-label="Status indicators" aria-hidden="true">
     <span class="led led-rec" title="REC">●</span>
     <span class="led led-pwr" title="PWR">●</span>
     <span class="led led-live" title="LIVE">●</span>
@@ -452,8 +461,8 @@ body.chaos-glitch .card-name {
 <main class="tui-main" id="main" tabindex="0" aria-label="Oracle console">
 <div class="inner">
 
-  <div class="banner-wrap" aria-hidden="true" id="banner-wrap">
-    <pre class="banner-art">███▄    █  ▒█████      ██████  ██▓    ▓█████ ▓█████  ██▓███
+<header class="face">
+    <h1 aria-label="NO SLEEP CASSETTE"><pre aria-hidden="true">███▄    █  ▒█████      ██████  ██▓    ▓█████ ▓█████  ██▓███
  ██ ▀█   █ ▒██▒  ██▒  ▒██    ▒ ▓██▒    ▓█   ▀ ▓█   ▀ ▓██░  ██▒
 ▓██  ▀█ ██▒▒██░  ██▒  ░ ▓██▄   ▒██░    ▒███   ▒███   ▓██░ ██▓▒
 ▓██▒  ▐▌██▒▒██   ██░    ▒   ██▒▒██░    ▒▓█  ▄ ▒▓█  ▄ ▒██▄█▓▒ ▒
@@ -472,18 +481,11 @@ body.chaos-glitch .card-name {
   ░  ▒     ▒   ▒▒ ░░ ░▒  ░ ░░ ░▒  ░ ░ ░ ░  ░   ░        ░     ░ ░  ░
 ░          ░   ▒   ░  ░  ░  ░  ░  ░     ░    ░        ░         ░
 ░ ░            ░  ░      ░        ░     ░  ░                    ░  ░
-░</pre>
-  </div>
-
-  <div class="banner-mobile" aria-label="No Sleep Cassette">
-    <div class="banner-mobile-inner" data-text="NO SLEEP CASSETTE">NO SLEEP CASSETTE</div>
-  </div>
-
-  <div class="tagline" id="tagline">
-    the oracle and the algorithm &nbsp;·&nbsp; <span class="blink" aria-hidden="true">▋</span>
-  </div>
-
-  <!-- archive-mode banner (hidden unless ?date= param) -->
+░</pre></h1>
+    <div class="legend"><span class="cursor">_</span></div>
+  </header>
+  <div class="tracks"><a href="#slot-single-card">01 <b>one card</b></a><a href="#slot-three-card">02 <b>spread</b></a><a href="#slot-iching">03 <b>i ching</b></a></div>
+    <!-- archive-mode banner (hidden unless ?date= param) -->
   <div class="archive-banner" id="archive-banner" hidden>
     viewing <strong id="archive-date-label"></strong> &nbsp;·&nbsp;
     <a href="index.html">← back to today</a> &nbsp;·&nbsp;
@@ -492,21 +494,23 @@ body.chaos-glitch .card-name {
 
   <div class="tui-rule" aria-hidden="true">════════════════════════════════════════════════════════════════════════</div>
 
-  <div class="section-label">
-    <span id="mode-label">TODAY</span> &nbsp;·&nbsp; <span id="reading-date">loading</span> &nbsp;·&nbsp; DAILY READINGS
+  <div class="section-label dayline">
+    <span id="mode-label">TODAY</span> &nbsp;·&nbsp; <span id="reading-date">loading</span> &nbsp;·&nbsp; READINGS
   </div>
 
+  <div class="notice" id="availability" role="status">loading readings…</div>
+  <noscript><a href="archive.html">archive</a> · <a href="about.html#book">book by venmo / etsy</a> · readings need JavaScript</noscript>
   <!-- SLOT 1: Single Card (7am) -->
   <section class="reading-slot" id="slot-single-card" aria-label="Single card reading">
     <div class="slot-header">
       <span class="slot-time" id="time-single-card">7AM</span>
       <span class="slot-title">THE SINGLE CARD</span>
       <span class="slot-countdown" id="countdown-single-card"></span>
-      <button class="slot-share" id="share-single-card" aria-label="Copy link to single card reading" title="copy link">⎘ share</button>
+      <button class="slot-share" hidden id="share-single-card" aria-label="Copy link to single card reading" title="copy link">⎘ share</button>
     </div>
-    <div class="card-name" id="card-single-card" data-text="PENDING" aria-label="Single card: pending">PENDING</div>
+    <div class="card-name" id="card-single-card" data-text="…" aria-label="Single card: pending">…</div>
     <div class="reading-body" id="body-single-card" aria-live="polite">
-      <p class="slot-pending">the first card lands at 7am. check back then.</p>
+
     </div>
   </section>
 
@@ -518,11 +522,11 @@ body.chaos-glitch .card-name {
       <span class="slot-time" id="time-three-card">9AM</span>
       <span class="slot-title">THE THREE CARD SPREAD</span>
       <span class="slot-countdown" id="countdown-three-card"></span>
-      <button class="slot-share" id="share-three-card" aria-label="Copy link to three card reading" title="copy link">⎘ share</button>
+      <button class="slot-share" hidden id="share-three-card" aria-label="Copy link to three card reading" title="copy link">⎘ share</button>
     </div>
-    <div class="card-name" id="card-three-card" data-text="PENDING" aria-label="Three card: pending">PENDING</div>
+    <div class="card-name" id="card-three-card" data-text="…" aria-label="Three card: pending">…</div>
     <div class="reading-body" id="body-three-card" aria-live="polite">
-      <p class="slot-pending">past · present · future — the spread opens at 9am.</p>
+
     </div>
   </section>
 
@@ -534,37 +538,25 @@ body.chaos-glitch .card-name {
       <span class="slot-time" id="time-iching">12PM</span>
       <span class="slot-title">THE SYNTHESIS</span>
       <span class="slot-countdown" id="countdown-iching"></span>
-      <button class="slot-share" id="share-iching" aria-label="Copy link to I Ching synthesis" title="copy link">⎘ share</button>
+      <button class="slot-share" hidden id="share-iching" aria-label="Copy link to I Ching synthesis" title="copy link">⎘ share</button>
     </div>
-    <div class="card-name" id="card-iching" data-text="PENDING" aria-label="I Ching: pending">PENDING</div>
+    <div class="card-name" id="card-iching" data-text="…" aria-label="I Ching: pending">…</div>
     <div class="reading-body" id="body-iching" aria-live="polite">
-      <p class="slot-pending">the I Ching weighs in at noon. the deeper pattern.</p>
+
     </div>
   </section>
 
   <div class="tui-rule" aria-hidden="true">════════════════════════════════════════════════════════════════════════</div>
 
   <section aria-label="Reading tiers" data-section="tiers">
-    <div class="section-label">READINGS OPEN</div>
-    <div class="tier-grid">
-      <div class="tier-row"><span class="price">$5</span><span class="tier-sep">·</span><span class="tier-desc">one card + interpretation — 15 min</span></div>
-      <div class="tier-row"><span class="price">$12</span><span class="tier-sep">·</span><span class="tier-desc">deep dive — natal essentials, transits, 3-card or I Ching full cast</span></div>
-      <div class="tier-row"><span class="price">$25</span><span class="tier-sep">·</span><span class="tier-desc">oracle report — full natal, celtic cross + I Ching, 3–5 page synthesis</span></div>
-    </div>
-    <a class="kofi-btn" href="https://ko-fi.com/nosleepcassette" target="_blank" rel="noopener">ko-fi.com/nosleepcassette</a>
-    <div class="intake-note">include birth date · time · place + question at checkout. see <a href="about.html" style="color:var(--muted)">about</a> for full pricing.</div>
+    <a class="book-link" href="about.html#book">private readings · venmo / etsy →</a>
+    <p class="strip"><a href="beat/index.html">make a beat from your birth chart</a> · <a href="samples.html">samples</a></p>
     <div class="tape-display" aria-hidden="true">
       <span id="reel-l">⣷⣿⣿⣷</span><span class="tape-track" id="tape-track">⠿⣿⣿⠿⣿⣿⠿⣿⣿⠿⣿⣿⠿⣿⣿⠿⣿⣿⠿⣿⣿⠿⣿⣿⠿⣿⣿⠿</span><span id="reel-r">⣷⣿⣿⣷</span>
     </div>
   </section>
 
-  <section class="gfm-section" aria-label="Support maps">
-    <div class="section-label">SUPPORT THE TAPE</div>
-    <div class="gfm-wrap">
-      <div class="gfm-embed" data-url="https://www.gofundme.com/f/support-needed-for-unexpected-expenses-brn6h/widget/large?sharesheet=undefined&attribution_id=sl:dc6b46c5-de6d-4f76-bb1e-5a7cd25daabb"></div>
-    </div>
-  </section>
-  <script defer src="https://www.gofundme.com/static/js/embed.js"></script>
+  <p class="strip"><a href="https://www.gofundme.com/f/support-needed-for-unexpected-expenses-brn6h">support the tape ↗</a></p>
 
   <footer class="tui-footer" role="contentinfo">
     <a href="index.html">today</a>
@@ -577,10 +569,17 @@ body.chaos-glitch .card-name {
     <span class="sep">·</span>
     <a href="feed.xml">rss</a>
     <span class="sep">·</span>
-    <a href="https://ko-fi.com/nosleepcassette" target="_blank" rel="noopener">ko-fi</a>
+    <a href="about.html#book" target="_blank" rel="noopener">venmo / etsy</a>
   </footer>
 
 </div>
+<div class="growth" aria-hidden="true"><pre>           .::::.                  .-~~-.                       .:::.
+    _     /: .  :\    .--.       .' .: . ':         .::.       /:.  .\     _
+ .-(:)-. /.:  :. :\  /: . \     /:. .  :. .\    _  / . :\     /:  .  :\ .-(:)-.
+(_______)\________/ (______)   (____________)  (:) \____/    (________)(_______)
+   ) (      |  |      ) (         \|   |/       |   ) (         |  |      ) (
+.,.| |....,.)  (..::..| |...::...,.|   |.,..::..|.,.| |..::..,..)  (...::.| |.,.</pre></div>
+ <footer class="credit"><a href="deck/CREDITS.txt">type credits</a> &nbsp; / &nbsp; NO SLEEP CASSETTE</footer>
 </main>
 
 <div class="tui-bar tui-bottom" role="status" aria-label="Status bar">
@@ -618,7 +617,7 @@ body.chaos-glitch .card-name {
   <div class="help-row"><span class="key">:fx chaos</span><span class="help-desc">maximum damage</span></div>
   <div class="help-section-label">LINKS</div>
   <div class="help-row"><span class="key">:samples</span><span class="help-desc">sample readings</span></div>
-  <div class="help-row"><span class="key">:kofi</span><span class="help-desc">support the work</span></div>
+  <div class="help-row"><span class="key">:book</span><span class="help-desc">venmo / etsy</span></div>
   <div class="help-row"><span class="key">:github</span><span class="help-desc">source &amp; projects</span></div>
   <div class="help-close" id="help-close" tabindex="0" role="button" aria-label="Close help">[ close ]</div>
 </div>
@@ -671,102 +670,21 @@ body.chaos-glitch .card-name {
   }
 
   // ── THEME ────────────────────────────────────────────────────────────────
-  var savedTheme = localStorage.getItem('nsc-theme') || 'amber';
+  var savedTheme = window.nscStore.getItem('nsc-theme') || 'amber';
   document.documentElement.setAttribute('data-theme', savedTheme);
   refreshBannerForTheme(savedTheme);
 
   function setTheme(t) {
-    var valid = ['amber','green','trans','lesbian'];
+    var valid = ['mono','amber','green','trans','lesbian'];
     if (valid.indexOf(t) === -1) return;
-    localStorage.setItem('nsc-theme', t);
+    window.nscStore.setItem('nsc-theme', t);
     document.documentElement.setAttribute('data-theme', t);
     refreshBannerForTheme(t);
   }
 
   // ── NOISE CANVAS ─────────────────────────────────────────────────────────────
-  var noiseCanvas = $('noise-canvas');
-  var noiseCtx = noiseCanvas ? noiseCanvas.getContext('2d') : null;
-  var noiseAnimId = null;
+  function applyFx(n) { window.deckControls?.fx(n); }
 
-  function resizeNoise() {
-    if (!noiseCanvas) return;
-    noiseCanvas.width = window.innerWidth;
-    noiseCanvas.height = window.innerHeight;
-  }
-
-  function drawNoise(intensity) {
-    var w;
-    var h;
-    var imgData;
-    var buf;
-    var i;
-    var v;
-    if (!noiseCtx || !noiseCanvas) return;
-    w = noiseCanvas.width;
-    h = noiseCanvas.height;
-    imgData = noiseCtx.createImageData(w, h);
-    buf = imgData.data;
-    for (i = 0; i < buf.length; i += 4) {
-      v = Math.random() < intensity ? (Math.random() * 255 | 0) : 0;
-      buf[i] = buf[i+1] = buf[i+2] = v;
-      buf[i+3] = v > 0 ? 180 : 0;
-    }
-    noiseCtx.putImageData(imgData, 0, 0);
-  }
-
-  var noiseLoop = null;
-  function startNoise(intensity) {
-    if (!noiseCanvas) return;
-    resizeNoise();
-    if (noiseLoop) clearInterval(noiseLoop);
-    noiseCanvas.style.opacity = '1';
-    noiseLoop = setInterval(function() { drawNoise(intensity); }, 80);
-  }
-  function stopNoise() {
-    if (noiseLoop) { clearInterval(noiseLoop); noiseLoop = null; }
-    if (noiseCanvas) noiseCanvas.style.opacity = '0';
-  }
-
-  window.addEventListener('resize', function() {
-    if (noiseLoop) resizeNoise();
-  });
-
-  // ── CHAOS GLITCH ─────────────────────────────────────────────────────────────
-  var chaosInterval = null;
-
-  function startChaosGlitches() {
-    if (chaosInterval) return;
-    chaosInterval = setInterval(function() {
-      if (parseInt(localStorage.getItem('nsc-fx'), 10) !== 4) { stopChaosGlitches(); return; }
-      document.body.classList.add('chaos-glitch');
-      setTimeout(function() { document.body.classList.remove('chaos-glitch'); }, 150 + Math.random() * 200);
-    }, 5000 + Math.random() * 10000);
-  }
-
-  function stopChaosGlitches() {
-    if (chaosInterval) { clearInterval(chaosInterval); chaosInterval = null; }
-    document.body.classList.remove('chaos-glitch');
-  }
-
-  // ── FX APPLY ─────────────────────────────────────────────────────────────────
-  var FX_NAMES = ['off','subtle','crt','vhs','chaos'];
-  var FX_NOISE = [0, 0, 0, 0.012, 0.028];
-
-  function applyFx(level) {
-    level = Math.max(0, Math.min(4, parseInt(level, 10) || 0));
-    localStorage.setItem('nsc-fx', level);
-    document.documentElement.setAttribute('data-fx', level);
-    if (level >= 3) {
-      startNoise(FX_NOISE[level]);
-    } else {
-      stopNoise();
-    }
-    if (level === 4) startChaosGlitches(); else stopChaosGlitches();
-  }
-
-  var savedFx = parseInt(localStorage.getItem('nsc-fx'), 10);
-  if (isNaN(savedFx)) savedFx = 2;
-  applyFx(savedFx);
 
   // ── ANIMATIONS ───────────────────────────────────────────────────────────
   var REEL_L = ['\u28F7\u28FF\u28FF\u28F7','\u28F6\u28FF\u28FF\u28F6','\u28E7\u28FF\u28FF\u28E7','\u28F7\u28FF\u28FF\u28F7'];
@@ -781,6 +699,7 @@ body.chaos-glitch .card-name {
   var frame = 0;
 
   setInterval(function () {
+    if (!window.deckControls?.motion()) return;
     frame = (frame + 1) % 4;
     var rl = $('reel-l'); if (rl) rl.textContent = REEL_L[frame];
     var rr = $('reel-r'); if (rr) rr.textContent = REEL_R[frame];
@@ -814,60 +733,16 @@ body.chaos-glitch .card-name {
   // ── DATE / URL PARAM ─────────────────────────────────────────────────────
   var urlParams = new URLSearchParams(window.location.search);
   var paramDate = urlParams.get('date');
-  var now = new Date();
-  var todayStr = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
-  var viewDate = (paramDate && /^\d{4}-\d{2}-\d{2}$/.test(paramDate)) ? paramDate : todayStr;
-  var isArchiveView = viewDate !== todayStr;
-
+  var viewDate, todayStr, isArchiveView, days = [];
+  function pacific() {
+    const parts = new Intl.DateTimeFormat('en-US', { timeZone:'America/Los_Angeles',year:'numeric', month:'2-digit',day:'2-digit',hour:'2-digit',hourCycle:'h23' }).formatToParts(new Date());
+    const p = Object.fromEntries(parts.map(x => [x.type,x.value]));
+    return { date:p.year+'-'+p.month+'-'+p.day, hour:Number(p.hour) };
+  }
   function fmtDate(str) {
     var p = str.split('-');
     var d = new Date(parseInt(p[0]), parseInt(p[1]) - 1, parseInt(p[2]));
     return d.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }).toLowerCase();
-  }
-
-  var dateEl = $('reading-date');
-  if (dateEl) dateEl.textContent = fmtDate(viewDate);
-
-  if (isArchiveView) {
-    var archiveBanner = $('archive-banner');
-    if (archiveBanner) archiveBanner.hidden = false;
-    var archiveDateLabel = $('archive-date-label');
-    if (archiveDateLabel) archiveDateLabel.textContent = fmtDate(viewDate);
-    var modeLabel = $('mode-label');
-    if (modeLabel) modeLabel.textContent = 'ARCHIVE';
-    var tuiMode = $('tui-mode');
-    if (tuiMode) tuiMode.textContent = 'ARCHIVE';
-    var statusMode = $('status-mode');
-    if (statusMode) statusMode.textContent = '[ARCHIVE]';
-    var bannerWrap = $('banner-wrap');
-    if (bannerWrap) bannerWrap.style.display = 'none';
-    var tagline = $('tagline');
-    if (tagline) tagline.style.display = 'none';
-  }
-
-  // ── TIMEZONE-AWARE COUNTDOWNS ────────────────────────────────────────────
-  // Slot times are America/Los_Angeles. Use Intl to handle DST correctly.
-  function countdownStr(slotHour) {
-    var parts = new Intl.DateTimeFormat('en-US', {
-      timeZone: 'America/Los_Angeles',
-      hour: 'numeric', minute: 'numeric', second: 'numeric', hour12: false
-    }).formatToParts(now);
-    var h = 0, m = 0, s = 0;
-    parts.forEach(function(p) {
-      if (p.type === 'hour') h = parseInt(p.value, 10);
-      else if (p.type === 'minute') m = parseInt(p.value, 10);
-      else if (p.type === 'second') s = parseInt(p.value, 10);
-    });
-    var nowSf = h + m / 60 + s / 3600;
-    var diff = slotHour - nowSf;
-    if (diff < 0) diff += 24;
-    if (diff > 23) return '';
-    if (diff < 0.17) return ''; // within 10 min — just show it
-    var hrs = Math.floor(diff);
-    var mins = Math.round((diff - hrs) * 60);
-    if (hrs === 0) return 'in ' + mins + 'm';
-    if (mins === 0) return 'in ' + hrs + 'h';
-    return 'in ' + hrs + 'h ' + mins + 'm';
   }
 
   // ── READING SLOTS ────────────────────────────────────────────────────────
@@ -879,8 +754,6 @@ body.chaos-glitch .card-name {
     { key: 'iching-integration',  cardEl: 'card-iching',      bodyEl: 'body-iching',
       file: 'iching-integration.website.md',  pendingMsg: 'the I Ching weighs in at noon.',       hour: 12 },
   ];
-
-  var READINGS_BASE = './readings/daily/' + viewDate + '/';
 
   function inlineFormat(text) {
     text = text.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
@@ -937,79 +810,116 @@ body.chaos-glitch .card-name {
     return html.join('\n');
   }
 
-  function extractCardName(md, key) {
-    if (key === 'iching-integration') {
-      var hx = md.match(/##\s+hexagram\s+\d+:\s+(.+)/i);
-      if (hx) return hx[1].toUpperCase();
-    }
-    if (key === 'three-card') {
-      var all = [], re = /\*\*([^*]+)\*\*/g, m;
-      while ((m = re.exec(md)) !== null) { all.push(m[1]); if (all.length >= 3) break; }
-      if (all.length >= 3) return all.map(function(n) { return n.toUpperCase(); }).join(' · ');
-    }
-    var bm = md.match(/\*\*([^*]+)\*\*/);
-    return bm ? bm[1].toUpperCase() : 'READING';
+  // Keep an entire edition together, including partial days. Never mix dates.
+  let generation = 0;
+  async function get(path, json) {
+    try {
+      const response = await fetch(path,{cache:'no-cache',signal:typeof AbortSignal.timeout === 'function' ? AbortSignal.timeout(12000) : undefined});
+      if (response.status === 404) return null;
+      if (!response.ok) return false;
+      if (json) return await response.json();
+      const body = await response.text();
+      return body.trim().length > 10 && !/^\s*<(?:!doctype|html)/i.test(body) ? body : false;
+    } catch (_) { return false; }
   }
-
-  function glitchIn(el, finalText, duration) {
-    var chars = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ\u00B7\u2014 ';
-    var frames = Math.floor(duration / 22);
-    var count = 0;
-    var iv = setInterval(function() {
-      var progress;
-      var resolved;
-      var scrambled;
-      var i;
-      count++;
-      if (count >= frames) {
-        clearInterval(iv);
-        el.textContent = finalText;
-        el.setAttribute('data-text', finalText);
-        return;
+  function day(date) {
+    return Promise.all(SLOTS.map(s => get('./readings/daily/'+date+'/'+s.file)));
+  }
+  function fallbackTitle(md, key) {
+    const intro = md.split(/^##\s+the sky/im)[0].replace(/```[^]*?```/g,'');
+    const bold = Array.from(intro.matchAll(/\*\*([^*\n]+)\*\*/g),m=>m[1]);
+    return (key==='three-card' ? bold.join(' · ').split(' · ').slice(0,3).join(' · ') : bold[0]) || 'reading';
+  }
+  async function refresh() {
+    const run = ++generation, clock = pacific();
+    todayStr = clock.date;
+    const requested = /^\d{4}-\d{2}-\d{2}$/.test(paramDate) ? paramDate : todayStr;
+    const notice = $('availability');
+    notice.textContent = 'checking readings…';
+    document.querySelectorAll('.slot-share').forEach(el=>el.hidden=true);
+    const [manifest, requestedFiles] = await Promise.all([get('./readings/index.json',true),day(requested)]);
+    if (run !== generation) return;
+    const dates = manifest && manifest.dates || {};
+    let files = requestedFiles, date = requested;
+    if (!paramDate && !files.some(Boolean)) {
+      const recent = Object.keys(dates).filter(d=>/^\d{4}-\d{2}-\d{2}$/.test(d) && d<todayStr).sort().reverse();
+      for (const d of recent.slice(0,3)) {
+        const candidate = await day(d);
+        if (run !== generation) return;
+        if (candidate.some(Boolean)) { date=d; files=candidate; break; }
+        if (candidate.every(x=>x===false)) break;
       }
-      progress = count / frames;
-      resolved = Math.floor(progress * finalText.length);
-      scrambled = finalText.slice(0, resolved);
-      for (i = resolved; i < finalText.length; i++) {
-        scrambled += finalText[i] === ' ' ? ' ' : chars[Math.floor(Math.random() * chars.length)];
-      }
-      el.textContent = scrambled;
-      el.setAttribute('data-text', scrambled);
-    }, 22);
-  }
-
-  function fillSlot(slot, md) {
-    var cardEl = $(slot.cardEl), bodyEl = $(slot.bodyEl);
-    var cn = extractCardName(md, slot.key);
-    if (cardEl) glitchIn(cardEl, cn, 420);
-    if (bodyEl) bodyEl.innerHTML = mdToHtml(md);
-  }
-
-  function showPending(slot) {
-    var cardEl = $(slot.cardEl), bodyEl = $(slot.bodyEl);
-    if (cardEl) { cardEl.textContent = 'PENDING'; cardEl.setAttribute('data-text', 'PENDING'); }
-    if (bodyEl) bodyEl.innerHTML = '<p class="slot-pending">' + slot.pendingMsg + '</p>';
-    // show countdown if today and not yet published
-    if (!isArchiveView) {
-      var cd = $('countdown-' + slot.key.replace('iching-integration','iching'));
-      if (cd) { var cs = countdownStr(slot.hour); if (cs) cd.textContent = cs; }
     }
+    viewDate = date;
+    days = Object.keys(dates).filter(d=>/^\d{4}-\d{2}-\d{2}$/.test(d) && d<=todayStr).sort();
+    document.documentElement.dataset.day = date;
+    isArchiveView = date !== todayStr;
+    const latest = date !== requested, info = dates[date] || {};
+    const mode = latest ? 'LATEST AVAILABLE' : isArchiveView ? 'ARCHIVE' : 'TODAY';
+    $('mode-label').textContent = mode;
+    $('reading-date').textContent = fmtDate(date);
+    $('archive-banner').hidden = !isArchiveView || latest;
+    $('archive-date-label').textContent = fmtDate(date);
+    $('tui-mode').textContent = latest ? 'LATEST' : isArchiveView ? 'ARCHIVE' : 'AUGURY';
+    $('status-mode').textContent = '['+$('tui-mode').textContent+']';
+    document.querySelector('.face').hidden = isArchiveView && !latest;
+    const lines = [];
+    if (latest) {
+      const reason = requestedFiles.includes(false) ? 'couldn’t load today’s readings.' :
+        clock.hour < 7 ? 'first regular slot at 7am PT.' : 'no edition posted today.';
+      lines.push(reason);
+    }
+    if (info.edition) lines.push(info.edition + '.');
+    notice.textContent = lines.join('  ')+' ';
+    const archive = document.createElement('a');
+    archive.href='archive.html'; archive.textContent='archive'; notice.append(archive);
+    if (!requestedFiles.every(Boolean)) {
+      const retry = document.createElement('button');
+      retry.className='retry'; retry.textContent='retry'; retry.onclick=refresh;
+      notice.append('  /  ',retry);
+    }
+    SLOTS.forEach((slot,i)=>{
+      const id=slot.key.replace('iching-integration','iching'), md=files[i];
+      const future = !isArchiveView && clock.hour < slot.hour && md===null;
+      const label = md ? (info[slot.key] || fallbackTitle(md,slot.key)).toUpperCase() :
+        md===false ? 'LOAD FAILED' : future ? 'UPCOMING' : 'UNAVAILABLE';
+      const el=$(slot.cardEl), body=$(slot.bodyEl);
+      el.textContent = el.dataset.text = label;
+      el.setAttribute('aria-label',label);
+      $('share-'+id).hidden = !md;
+      $('time-'+id).textContent = info.edition ? 'EVE' : ['7AM PT','9AM PT','12PM PT'][i];
+      if (md) {
+        body.innerHTML = mdToHtml(md);
+        const sub = body.querySelector('h3:first-child'), line=sub?.nextElementSibling;
+        if (sub?.textContent.trim().toLowerCase()==='the card' && line?.textContent.trim().toUpperCase()===label) { sub.remove();line.remove(); }
+      }
+      else body.textContent = md===false ? 'couldn’t load this reading. retry above.' :
+        future ? 'regular slot later today.' : 'no reading posted for this slot.';
+    });
+    const target = $('slot-'+location.hash.slice(1).replace(/^slot-/,''));
+    if (target) target.scrollIntoView();
   }
 
-  SLOTS.forEach(function (slot) {
-    fetch(READINGS_BASE + slot.file)
-      .then(function (r) { if (r.ok) return r.text(); throw new Error(''); })
-      .then(function (md) { if (md && md.trim().length > 10) fillSlot(slot, md); else showPending(slot); })
-      .catch(function () { showPending(slot); });
+  // Tape keys. The newest day is the plain Today page.
+  window.nscDay = function(by) {
+    const to = by<0 ? days.filter(d=>d<viewDate).pop() : days.find(d=>d>viewDate);
+    if (!to) return;
+    paramDate = to===days[days.length-1] ? null : to;
+    history.pushState(null,'',location.pathname+(paramDate ? '?date='+to : ''));
+    refresh(); $('main').scrollTo({top:0});
+  };
+  window.addEventListener('popstate',()=>{
+    const d = new URLSearchParams(location.search).get('date');
+    if (d!==paramDate) { paramDate=d; refresh(); }
   });
-
+  refresh();
   // ── SHARE BUTTONS ────────────────────────────────────────────────────────
   var SHARE_ANCHORS = { 'single-card': 'single-card', 'three-card': 'three-card', 'iching-integration': 'iching' };
   SLOTS.forEach(function(slot) {
     var btn = $('share-' + SHARE_ANCHORS[slot.key]);
     if (!btn) return;
     btn.addEventListener('click', function() {
-      var url = window.location.origin + window.location.pathname + '?date=' + viewDate + '#' + SHARE_ANCHORS[slot.key];
+      var url = (location.protocol==='file:'?'https://cassette.help/':window.location.origin + window.location.pathname) + '?date=' + viewDate + '#' + SHARE_ANCHORS[slot.key];
       navigator.clipboard.writeText(url).then(function() {
         btn.textContent = '✓ copied';
         btn.classList.add('copied');
@@ -1063,7 +973,7 @@ body.chaos-glitch .card-name {
 
   function execCmd(raw) {
     var cmd = raw.trim().toLowerCase();
-    if (cmd === 'kofi') window.open('https://ko-fi.com/nosleepcassette', '_blank', 'noopener');
+    if (cmd === 'book') window.location.href = 'about.html#book';
     else if (cmd === 'github') window.open('https://github.com/nosleepcassette', '_blank', 'noopener');
     else if (cmd === 'archive') window.location.href = 'archive.html';
     else if (cmd === 'about') window.location.href = 'about.html';
@@ -1104,29 +1014,18 @@ body.chaos-glitch .card-name {
       case 'G': e.preventDefault(); if (main) main.scrollTo({ top: main.scrollHeight, behavior: 'smooth' }); break;
       case 't':
         e.preventDefault();
-        var THEMES = ['amber','green','trans','lesbian'];
-        var cur = localStorage.getItem('nsc-theme') || 'amber';
+        var THEMES = ['mono','amber','green','trans','lesbian'];
+        var cur = window.nscStore.getItem('nsc-theme') || 'amber';
         var idx = THEMES.indexOf(cur);
         setTheme(THEMES[(idx + 1) % THEMES.length]);
         break;
       case 'e':
         e.preventDefault();
-        var curFx = parseInt(localStorage.getItem('nsc-fx'), 10);
+        var curFx = parseInt(window.nscStore.getItem('nsc-fx'), 10);
         if (isNaN(curFx)) curFx = 2;
         applyFx((curFx + 1) % 5);
         break;
-      case 'r':
-        e.preventDefault();
-        SLOTS.forEach(function(slot) {
-          var cardEl = $(slot.cardEl), bodyEl = $(slot.bodyEl);
-          if (cardEl) { cardEl.textContent = 'PENDING'; cardEl.setAttribute('data-text','PENDING'); }
-          if (bodyEl) bodyEl.innerHTML = '<p class="slot-pending">refreshing\u2026</p>';
-          fetch(READINGS_BASE + slot.file)
-            .then(function(r) { if (r.ok) return r.text(); throw new Error(''); })
-            .then(function(md) { if (md && md.trim().length > 10) fillSlot(slot, md); else showPending(slot); })
-            .catch(function() { showPending(slot); });
-        });
-        break;
+      case 'r': e.preventDefault(); refresh(); break;
       case '?': e.preventDefault(); if (helpPanel) helpPanel.hidden = !helpPanel.hidden; if (cmdOverlay) cmdOverlay.hidden = true; break;
       case ':': e.preventDefault(); openCmd(); break;
       case 'Escape': if (helpPanel) helpPanel.hidden = true; closeCmd(); break;
@@ -1149,5 +1048,11 @@ body.chaos-glitch .card-name {
   if (main) main.focus();
 }());
 </script>
-</body>
+<div class="transport" aria-label="Display controls">
+ <button type="button" title="Previous" aria-label="Previous" id="back">◀◀</button>
+ <button type="button" title="Stop effects" aria-label="Stop effects" id="stop">■</button>
+ <button type="button" title="Play effects" aria-label="Play effects" id="play">▶</button>
+ <button type="button" title="Next" aria-label="Next" id="forward">▶▶</button>
+ <button type="button" title="Archive" aria-label="Archive" data-tapes>▲</button></div>
+ </body>
 </html>

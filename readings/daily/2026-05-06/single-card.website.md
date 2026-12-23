@@ -37,4 +37,4 @@ pentacles throughout the week: king → seven of cups (interruption) → ace →
 
 ---
 
-*may 6, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 6, 2026 · archived at cassette.help*

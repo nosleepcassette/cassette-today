@@ -202,5 +202,5 @@ There is help at the door. Open it.
 
 ---
 
-*november 25, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 25, 2026 · archived at cassette.help*
 

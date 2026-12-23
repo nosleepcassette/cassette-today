@@ -66,4 +66,4 @@ Today's ask: let the stillness be real. Don't get up yet. The departure comes af
 
 ---
 
-*may 3, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 3, 2026 · archived at cassette.help*

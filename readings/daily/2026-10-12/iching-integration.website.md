@@ -62,4 +62,4 @@ So the arc runs like this. The Fool leaps. The Hanged Man stops and sees differe
 
 ---
 
-*october 12, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 12, 2026 · archived at cassette.help*

@@ -64,4 +64,4 @@ The combined read: the blockage in the cups is temporary. The structure undernea
 
 ---
 
-*may 2, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 2, 2026 · archived at cassette.help*

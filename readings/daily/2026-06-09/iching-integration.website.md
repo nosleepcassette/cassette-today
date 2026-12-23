@@ -287,4 +287,4 @@ The relating hexagram is Turning Back. The return is coming. Not a return to the
 
 What you carry into today: the Queen of Pentacles' hands, the I Ching's patience, and the permission to not be okay with it yet. Hold the spoon. Set the house in order. Trust the return.
 
-*june 9, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 9, 2026 · archived at cassette.help*

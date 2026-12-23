@@ -1,0 +1,5 @@
+Phoenix VGA 8x16 (Web437), unmodified webfont from The Ultimate Oldschool PC Font Pack 2.2, VileR.
+https://int10h.org/oldschool-pc-fonts/download/   CC BY-SA 4.0, see PHOENIX-LICENSE.txt
+IBM Plex Mono, Regular and Medium. IBM Corp. SIL OFL 1.1, see PLEX-OFL.txt
+VT323 by Peter Hull, SIL OFL 1.1. See ../beat/LICENSES.txt
+No Sleep Drip, original No Sleep Cassette house lettering.

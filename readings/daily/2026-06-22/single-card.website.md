@@ -78,4 +78,4 @@ Here's the wry truth: you probably already know where the excess is. The thing y
 
 The angel will wait. The cups aren't going anywhere. You get to choose what stays and what drains.
 
-*june 22, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 22, 2026 · archived at cassette.help*

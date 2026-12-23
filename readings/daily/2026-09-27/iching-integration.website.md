@@ -289,4 +289,4 @@ the future magician, ready to manifest, is beautifully framed by hexagram 63, Al
 so, what does this mean for you today? you're being called to step into your power, to lead with passion and intention, but to do so with the patient, integrative spirit of temperance. be open in your dealings, clear in your communication, and willing to organize your connections consciously. don't push where you know you can't attack — recognize your boundaries and choose your battles wisely. but also, embrace the simple, unforced fellowship that brings genuine ease. your journey is one of profound self-mastery, but it’s ultimately in service of a larger, harmonious whole. build it, tend it, and remember that true fulfillment is a continuous, delicate dance.
 
 ---
-*september 27, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 27, 2026 · archived at cassette.help*

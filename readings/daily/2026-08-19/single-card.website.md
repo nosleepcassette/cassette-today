@@ -79,4 +79,4 @@ then there’s jupiter in taurus, reminding you that this victory isn't some air
 and venus in virgo is there, a quiet affirmation that the details matter — that your meticulousness, your careful attention, your commitment to getting it right, is precisely what’s being appreciated. it’s not just the big picture, but the small, often unseen efforts that others are now recognizing. you’re being seen for the *craft* of your work, not just the outcome. let that sink in.
 
 ---
-*august 19, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 19, 2026 · archived at cassette.help*

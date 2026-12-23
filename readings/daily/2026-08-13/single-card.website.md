@@ -79,4 +79,4 @@ it's not about ignoring your instincts, but about using your rational mind to he
 and that's a delicate dance. 
 you take a step. 
 you pause. 
-*august 13, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 13, 2026 · archived at cassette.help*

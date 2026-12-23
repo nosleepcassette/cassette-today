@@ -76,4 +76,4 @@ The work isn't suppression. It's redirection. Find the thing worth burning for, 
 
 ---
 
-*october 14, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 14, 2026 · archived at cassette.help*

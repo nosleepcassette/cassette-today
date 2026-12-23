@@ -199,4 +199,4 @@ But mercury retrograde in leo is also in play, pushing you to re-evaluate how yo
 The Page of Swords that set the tone for your day is asking you to be a keen observer, not just of your external circumstances, but of your internal landscape. What are you truly willing to compromise on? What are you not? The comfort of the Nine of Pentacles gives you a buffer, but it also means you have a clearer understanding of what you value. Use that past wisdom to inform this present choice. The future isn't fixed, but your response to it is shaped by what you commit to now. This is a moment to choose with eyes wide open, even if what you see isn't entirely what you hoped for.
 
 ---
-*july 29, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 29, 2026 · archived at cassette.help*

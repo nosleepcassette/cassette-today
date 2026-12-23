@@ -303,4 +303,4 @@ Practically: today is not a day for grand gestures or final decisions. It's a da
 
 You have the power. That's not the question. The question is whether you can trust that not using it is also a form of strength.
 
-*june 22, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 22, 2026 · archived at cassette.help*

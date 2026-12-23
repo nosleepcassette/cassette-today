@@ -281,4 +281,4 @@ the future, the emperor, shows the resolution if you heed the call of hexagram 1
 the thread here is clear: you are in a period of profound abundance, a great harvest. the challenge isn't acquiring more, but effectively managing, directing, and stewarding what you already have. the chariot reversed is your call to action — to take the reins, to organize your resources, to apply conscious direction to your creative and material wealth. the empress gives you the raw material, great harvest confirms its sheer volume, and the emperor waits as the potential outcome of your disciplined management. be like fire in heaven: bright, clear, and purposeful. bring order to your bounty.
 
 ---
-*september 9, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 9, 2026 · archived at cassette.help*

@@ -194,4 +194,4 @@ your past success and insight were real, but they came at a cost, or perhaps the
 
 ---
 
-*september 3, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 3, 2026 · archived at cassette.help*

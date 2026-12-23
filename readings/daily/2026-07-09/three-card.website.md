@@ -199,4 +199,4 @@ what you learned in the quiet of the hermit’s cave — that hard-won wisdom �
 this present moment, with all its keen observation and direct communication, is setting the stage for the death card. you’re not just passively receiving information; you’re actively participating in the transformation that’s coming. the moon in scorpio wants those hidden truths out in the open, and your mercury in gemini is giving you the agility to articulate them. it means that the ending isn’t a random event; it’s a direct consequence of your vigilance and your commitment to seeing things clearly. what’s being stripped away are the illusions saturn in pisces is helping you recognize. it’s the old story, the old structure, the old way of relating that simply cannot hold up to the light you’re now shining. it’s a profound shift, one you’re initiating with every pointed question.
 
 ---
-*july 9, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 9, 2026 · archived at cassette.help*

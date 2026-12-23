@@ -78,4 +78,4 @@ and with mars in gemini stirring things up, you won't just be *receiving* praise
 
 ---
 
-*august 4, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 4, 2026 · archived at cassette.help*

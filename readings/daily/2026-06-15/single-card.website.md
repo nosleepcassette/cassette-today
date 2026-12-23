@@ -72,4 +72,4 @@ so what does it mean, when the queen of swords shows up in a reading, and the sk
 it means you need to think clearly, and communicate kindly — to use your words to uplift, and to inspire, rather than to hurt, or to manipulate. 
 and it means you need to trust your own perceptions, your own values — to know what you want, and what you deserve, and to go after it, with confidence, and with heart. 
 you can do this. 
-*june 15, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 15, 2026 · archived at cassette.help*

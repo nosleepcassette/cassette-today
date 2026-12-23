@@ -77,4 +77,4 @@ without the usual planetary nudges or grand cosmic orchestrations, the magician 
 this quiet allows you to truly focus on the core issue: your agency. you are the architect of your reality, and when the magician is reversed, it's a signal that the blueprints might be getting ignored, or worse, used to build something shaky. the power to create is always within you, a constant. the question is whether you're using it to manifest your truest desires or to perpetuate a cycle of half-starts and unfulfilled promises. today, the universe isn't offering an excuse—just an invitation to get real about your magic. it’s all on you.
 
 ---
-*august 27, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 27, 2026 · archived at cassette.help*

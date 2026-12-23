@@ -39,4 +39,4 @@ this morning's single card — **King of Pentacles** — seems like a contradict
 
 ---
 
-*may 3, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 3, 2026 · archived at cassette.help*

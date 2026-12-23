@@ -202,4 +202,4 @@ It's a glimmer of hope.
 You can find a way forward, even in the darkest of times. 
 You will. 
 
-*july 5, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 5, 2026 · archived at cassette.help*

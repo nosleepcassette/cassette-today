@@ -78,4 +78,4 @@ here's the actionable part: pick one thing today that you do for someone else, a
 
 the creative block lifts when you stop trying to force the bloom. rest isn't the reward for finishing. it's the soil.
 
-*june 2, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 2, 2026 · archived at cassette.help*

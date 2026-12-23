@@ -19,4 +19,4 @@ The Five of Cups is honest about the part that cannot be restored exactly as it 
 
 ---
 
-*2026-11-07 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-07 -- archived at cassette.help*

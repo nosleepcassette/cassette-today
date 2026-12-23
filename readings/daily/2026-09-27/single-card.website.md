@@ -77,4 +77,4 @@ the sun in libra sets the stage for Temperance with its insistence on balance, p
 and mercury in libra? that’s the internal dialogue, the careful consideration of how you express this newfound harmony. you’re not just achieving balance, you’re learning how to articulate it, how to communicate the nuances of your integrated self or your integrated project. it’s about finding the right words to describe the perfect blend you’ve created—or are creating. this isn't just a passive state you're aiming for; it's an active, patient craft. you’re the alchemist, the brewer, the artist. the universe just wants you to keep pouring. slowly.
 
 ---
-*september 27, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 27, 2026 · archived at cassette.help*

@@ -207,4 +207,4 @@ this isn't about ignoring the uncertainty of the moon, but about recognizing it 
 so, as mercury in libra encourages you to communicate with fairness and seek equilibrium, you’re learning to trust that intuitive pull — even if it doesn't make logical sense yet. the future six of pentacles isn't just about receiving help; it’s about understanding the true value of generosity, of reciprocal support. you’ve been through the absolute worst, you’re navigating the unknown, and soon you’ll be in a position to give and receive with an open, balanced heart. you’re moving from total collapse, through a haze of intuition, towards a future built on genuine exchange. you’re finding your footing, one measured step at a time.
 
 ---
-*september 16, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 16, 2026 · archived at cassette.help*

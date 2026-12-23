@@ -197,4 +197,4 @@ the temperance reversed this morning wasn’t a warning. it was a description. y
 
 the two of cups reversed and the hanged man reversed are the same story told twice: you stayed too long in a room that was already emptying. the nine of pentacles is what happens when you finally walk out and realize the garden was yours the whole time.
 
-*june 22, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 22, 2026 · archived at cassette.help*

@@ -240,4 +240,4 @@ this morning's **Eight of Wands** emphasized swift movement and communication. t
 
 ---
 
-*october 20, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 20, 2026 · archived at cassette.help*

@@ -32,4 +32,4 @@ the three of wands reversed under this sky is a "not yet" that wants you to sit 
 
 ---
 
-*may 7, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 7, 2026 · archived at cassette.help*

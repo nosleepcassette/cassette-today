@@ -303,4 +303,4 @@ The shock is not the disaster. The shock is the wake-up call you didn't know you
 
 Your only job: don't drop what you're holding.
 
-*may 29, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 29, 2026 · archived at cassette.help*

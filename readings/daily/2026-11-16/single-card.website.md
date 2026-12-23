@@ -19,4 +19,4 @@ The Two of Swords doesn't ask you to become unguarded all at once. It asks you t
 
 ---
 
-*2026-11-16 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-16 -- archived at cassette.help*

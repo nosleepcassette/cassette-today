@@ -70,4 +70,4 @@ it's a process, and it's not always linear. you'll stumble, you'll falter — bu
 ## what it means together
 so, what does it all mean? well, for starters, you're in a period of transition — the moon reversed suggests that you're moving out of a foggy, uncertain time, and into a more clarified state. but, as the moon in virgo would have it, you need to make sure you're getting all your ducks in a row. pay attention to the details, and make sure everything is in order. it's not the most exciting thing to do, but trust me, it's necessary. and with venus in leo shining bright, you've got a creative spark that's just dying to be fanned into a flame. find ways to express yourself, and don't be afraid to take a few risks. just, you know, don't expect things to move too quickly — mars in taurus is all about taking its time, and being practical. so, take a deep breath, and let's get to work.
 
-*july 26, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 26, 2026 · archived at cassette.help*

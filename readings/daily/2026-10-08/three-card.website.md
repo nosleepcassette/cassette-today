@@ -197,4 +197,4 @@ but the story doesn't end with the party. the hermit arrives, not to diminish th
 it’s a call to integrate your experiences, to let the lessons of diligence and the feelings of contentment mature into genuine wisdom. you’ve reached a peak, now you get to understand *why* you climbed it, and where your own inner compass points next. the celebration was for everyone else; this next chapter is just for you.
 
 ---
-*october 8, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 8, 2026 · archived at cassette.help*

@@ -78,4 +78,4 @@ this isn't about external forces holding you captive, but about the internal arc
 
 ---
 
-*august 21, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 21, 2026 · archived at cassette.help*

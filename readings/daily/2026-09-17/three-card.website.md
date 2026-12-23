@@ -197,4 +197,4 @@ but here’s the thing: that undercurrent of exclusion, that sense of needing to
 it’s this sharp, analytical curiosity, this refusal to remain ignorant or overwhelmed, that ultimately clears the path to the sun. the joy and clarity aren't just handed to you after a struggle; they’re *earned* by your vigilance, by your willingness to challenge what you thought you knew. you’re moving from a place of feeling shut out and scattered to one of vibrant, visible success, all because you decided to look closely, to ask the difficult questions, and to trust your own keen mind to light the way. you trade the juggling act for a clear, singular purpose. you find the truth.
 
 ---
-*september 17, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 17, 2026 · archived at cassette.help*

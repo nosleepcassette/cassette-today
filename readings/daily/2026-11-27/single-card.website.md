@@ -84,5 +84,5 @@ the ace reversed isn't a no. it's a "not while you're white-knuckling the safety
 
 ---
 
-*november 27, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 27, 2026 · archived at cassette.help*
 

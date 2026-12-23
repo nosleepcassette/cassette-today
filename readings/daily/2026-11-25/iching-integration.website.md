@@ -317,5 +317,5 @@ Start one thing that has been waiting for your permission. Work it while you hav
 
 ---
 
-*november 25, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 25, 2026 · archived at cassette.help*
 

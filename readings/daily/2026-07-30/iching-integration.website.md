@@ -281,4 +281,4 @@ the future, the ace of cups, combined with the relating hexagram 51 (shock/takin
 what this means for you, practically, is to actively choose what you are following. right now, your strength is compromised because you’ve either been following the wrong thing or struggling to find your own path. the pain of the past is real, but the present moment offers a chance to opt out of further conflict. lean into that disengagement. trust that by refusing to participate in what drains you, you create a vacuum for something genuinely good to enter. discern what that "good" is for you — it's not abstract. it’s about aligning with your values, your authentic desires, your truest self. be prepared for the jolt, for the sudden shift. it won’t be a gentle whisper; it might be a thunderclap that opens up a whole new emotional landscape. embrace it.
 
 ---
-*july 30, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 30, 2026 · archived at cassette.help*

@@ -199,4 +199,4 @@ for today, name the missing fact and set a sensible review point. then complete 
 
 ---
 
-*october 20, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 20, 2026 · archived at cassette.help*

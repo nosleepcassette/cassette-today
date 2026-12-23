@@ -191,4 +191,4 @@ the sky is amplifying all of this. the moon in virgo is making you anxious, maki
 
 so, what's the thread that runs through all of this? it's about finding a way out of the mental prison, the Eight of Swords, and into a place of resilience, of persistence. it's about setting boundaries, protecting what's yours, and finding that last reserve of determination. and it's about remembering to take care of yourself, to nurture yourself, and others, along the way. 
 
-*august 22, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 22, 2026 · archived at cassette.help*

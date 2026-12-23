@@ -197,4 +197,4 @@ now, with the six of wands, you’re not just breaking free; you're being celebr
 this is where the ten of pentacles comes into play. your present recognition isn't an end in itself; it’s the foundation for something lasting. you're being asked to take this victory, this newfound confidence, and channel it into structures that will stand the test of time. how do you take this moment of earned recognition and use it to create not just personal wealth, but enduring security, a legacy that benefits more than just yourself? the thread here is about translating personal triumph into collective, lasting stability. you’re not just winning; you’re building.
 
 ---
-*july 24, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 24, 2026 · archived at cassette.help*

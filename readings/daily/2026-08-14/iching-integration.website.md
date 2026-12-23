@@ -291,4 +291,4 @@ your future, the six of swords, is the direct outcome of this successful retreat
 
 
 ---
-*august 14, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 14, 2026 · archived at cassette.help*

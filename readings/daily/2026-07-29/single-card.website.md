@@ -74,4 +74,4 @@ So the whole day is this: a clean, uncluttered moment to speak your piece. The P
 
 You don't have to be ready. You just have to be honest. That's the Page's whole deal — candor over polish, curiosity over certainty. The air is thin and clear today. Your thoughts can travel further than usual. Say the thing. See what happens. You can always refine it later — but you can't unsay what you never said.
 
-*july 29, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 29, 2026 · archived at cassette.help*

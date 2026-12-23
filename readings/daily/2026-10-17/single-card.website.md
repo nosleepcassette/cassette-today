@@ -75,4 +75,4 @@ and if you need quiet, take it without making quiet into a punishment. lower the
 
 ---
 
-*october 17, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 17, 2026 · archived at cassette.help*

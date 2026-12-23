@@ -242,4 +242,4 @@ then notice what remains afterward. a little more room in your chest, a clearer 
 
 ---
 
-*october 16, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 16, 2026 · archived at cassette.help*

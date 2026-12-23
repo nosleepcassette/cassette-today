@@ -212,5 +212,5 @@ So say the real thing. Choose the arrangement that does not require you to disap
 
 ---
 
-*november 24, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 24, 2026 · archived at cassette.help*
 

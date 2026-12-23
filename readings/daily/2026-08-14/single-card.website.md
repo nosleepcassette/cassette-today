@@ -81,4 +81,4 @@ this isn't a time for grand declarations or bold new starts. it’s a time for q
 so, instead of forcing the next step, lean into the pause. use this moment to shine a light into those obscured areas. what old story are you still telling yourself? what detail did you gloss over? the true completion, the real integration, comes from honoring that one last thing, letting it finally be seen. then, and only then, will the world truly turn for you.
 
 ---
-*august 14, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 14, 2026 · archived at cassette.help*

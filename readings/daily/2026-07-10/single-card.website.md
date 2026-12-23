@@ -79,4 +79,4 @@ once that internal landscape is clear, mercury in leo steps in, ready to give yo
 and when it's time to act? mars in gemini gives you the quick hands, the adaptable mind to pick up any tool—or even invent one on the fly. this is about resourcefulness in motion, the ability to pivot, to juggle multiple tasks, and to keep your options open even as you move forward. don't be surprised if your attention scatters a bit, though; that's just the brain sampling its options, ensuring you're using *all* your resources. the magician here is about intentional creation, but it’s softened by cancer, amplified by leo, and made agile by gemini. it’s not just a grand gesture; it’s a deeply felt, loudly proclaimed, and cleverly executed plan.
 
 ---
-*july 10, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 10, 2026 · archived at cassette.help*

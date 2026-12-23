@@ -290,4 +290,4 @@ what this means together is that you are navigating a period of significant, per
 the thread weaving through all of this is resilience. it’s not about escaping the darkness, but about how you conduct yourself within it. you are being asked to flow uninterruptedly like water, finding your way by persistence and integrity. the relating hexagram, falling away, is a quiet but potent reminder that some things will be stripped away, that the path through the abyss might involve a necessary dissolution. your task isn’t to fight this. it’s to embrace the queen of wands’ inner fire, not to conquer the abyss, but to sustain your light through it. observe, conserve, and focus on the small, true things. let your sincerity guide you, knowing that success isn't always about outward victory, but about the unwavering truth in your heart.
 
 ---
-*july 11, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 11, 2026 · archived at cassette.help*

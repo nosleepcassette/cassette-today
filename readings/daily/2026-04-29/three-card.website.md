@@ -38,4 +38,4 @@ this morning's single card — **Judgement** — is the call underneath the spre
 
 ---
 
-*april 29, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*april 29, 2026 · archived at cassette.help*

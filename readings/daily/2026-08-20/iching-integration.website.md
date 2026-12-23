@@ -294,4 +294,4 @@ looking to the future, the knight of cups offers a new emotional landscape. this
 your task is clear: be present with the struggle of your inner strength. honor the need to pull back from conflict. understand that the true value of this encounter, the "melon," is hidden and needs time. don’t commit to the powerful force that has arrived without deep consideration. cultivate discernment. the path forward isn't about brute force or winning a fight, but about patient observation, quiet strength, and an open, yet wise, heart.
 
 ---
-*august 20, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 20, 2026 · archived at cassette.help*

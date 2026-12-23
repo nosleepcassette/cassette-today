@@ -285,4 +285,4 @@ practically, this means embracing your own inner source of power and enthusiasm,
 it means being open to new ideas, being willing to take risks, and being receptive to the beauty and wonder of human connection. 
 it means trusting in the power of delight, and letting it guide you forward, into a future that's full of possibility and promise. 
 you are capable of more than you think — trust in yourself, trust in the process, and trust that you'll emerge stronger and more resilient on the other side. 
-*june 7, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 7, 2026 · archived at cassette.help*

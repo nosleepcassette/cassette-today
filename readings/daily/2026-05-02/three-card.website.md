@@ -39,4 +39,4 @@ this morning's single card — **Two of Wands** — is the counterpoint. The two
 
 ---
 
-*may 2, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 2, 2026 · archived at cassette.help*

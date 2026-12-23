@@ -74,4 +74,4 @@ this isn't about facts or figures. it's about the whisper in your gut, the recur
 
 ---
 
-*october 27, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 27, 2026 · archived at cassette.help*

@@ -42,4 +42,4 @@ But if you let the stillness be real -- if you actually stop, actually feel what
 The cards showed the surface pattern. The hexagram shows what's underneath. The I Ching doesn't contradict the tarot. It contextualizes it. You can't become the Queen of Wands -- sustained, magnetic, confident -- until you've actually stopped running long enough to find out what you were running from. Keeping Still isn't the opposite of the Queen's fire. It's the ground she stands on.
 
 ---
-*2026-04-27 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-04-27 -- archived at cassette.help*

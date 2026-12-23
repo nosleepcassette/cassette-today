@@ -202,4 +202,4 @@ There is another distinction worth keeping: enthusiasm is not the same thing as 
 
 ---
 
-*2026-10-29 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-10-29 -- archived at cassette.help*

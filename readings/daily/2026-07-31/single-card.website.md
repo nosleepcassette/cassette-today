@@ -76,4 +76,4 @@ the quiet sky and the emperor's arrival say the same thing: nobody's coming to o
 
 you've been waiting for a sign. this is it. not a dramatic one, not a neon arrow — just a card that looks like a throne and a sky that looks like an empty desk. sit down. start the thing. the structure you build today is what you'll lean on when the transits wake up and start throwing weather at you again. build it right.
 
-*july 31, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 31, 2026 · archived at cassette.help*

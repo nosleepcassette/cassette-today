@@ -31,4 +31,4 @@ Choose one next step that respects both sides. Spend twenty minutes on the idea,
 
 ---
 
-*2026-11-08 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-08 -- archived at cassette.help*

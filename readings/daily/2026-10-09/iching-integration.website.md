@@ -44,4 +44,4 @@ at the end of the effort, notice what is left. if the action achieved its purpos
 
 ---
 
-*october 9, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 9, 2026 · archived at cassette.help*

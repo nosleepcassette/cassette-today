@@ -78,4 +78,4 @@ the fool doesn't ask for certainty. it asks for one step. the sky isn't going to
 
 so. what's the step?
 
-*June 11, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*June 11, 2026 · archived at cassette.help*

@@ -189,4 +189,4 @@ The thread that runs through these cards is one of imbalance, and the need to fi
 The moon in Virgo is pushing you to get organized, to find a system that works for you, and to prioritize your values. Mercury in Leo is charming, but also a bit self-centered, and you need to find a way to balance your need for attention with the need to listen to others. Venus in Cancer is rooting your values in a desire for comfort, security, and nurturing, and you're being called to prioritize these things in your life. 
 
 You're at a crossroads, and you need to make a choice. You can continue down the path of overwhelm, and struggle to keep up, or you can take a step back, simplify, and find a way to prioritize what really matters. The choice is yours, but know that the universe is supporting you, and guiding you towards a path of greater clarity, and greater focus. 
-*july 26, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 26, 2026 · archived at cassette.help*

@@ -196,4 +196,4 @@ but as you navigate this transition, the future's reversed emperor offers a cruc
 
 ---
 
-*october 26, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 26, 2026 · archived at cassette.help*

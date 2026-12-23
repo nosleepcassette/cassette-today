@@ -206,4 +206,4 @@ The Empress grew your garden. The Ace showed you where the path is. The Five of 
 
 You already know which way to go. The question is whether you can let the argument go unanswered.
 
-*june 17, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 17, 2026 · archived at cassette.help*

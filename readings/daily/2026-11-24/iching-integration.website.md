@@ -309,5 +309,5 @@ The changing lines complicate The Lovers by bringing the body and the mouth into
 
 Let the invitation be an invitation. Let the answer arrive as an answer. Today, your work is not to force closeness or retreat into indifference. It is to stay present, say what is true in a size the moment can hold, and leave enough room for the other person to move toward you under their own power.
 
-*[november 24, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*]
+*[november 24, 2026 · archived at cassette.help*]
 

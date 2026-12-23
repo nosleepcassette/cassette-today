@@ -76,4 +76,4 @@ Pull on the thread. Not to unravel — to see how far it's already frayed. If th
 
 ---
 
-*may 28, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 28, 2026 · archived at cassette.help*

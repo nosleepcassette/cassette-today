@@ -214,4 +214,4 @@ The third line of the hexagram, which says "_If one is not extremely careful,_" 
 
 The relating hexagram, Delight (#16), is where the day is going. This hexagram represents enthusiasm and the installation of helpers, and it suggests that the careful, humble approach advised by Little Exceeding will ultimately lead to success and recognition. The movement from Little Exceeding to Delight is a movement from caution and humility to enthusiasm and celebration, and it suggests that the day will unfold in a positive and uplifting way, as long as we approach it with the right posture and attitude.
 
-*august 13, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 13, 2026 · archived at cassette.help*

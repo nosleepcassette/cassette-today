@@ -70,4 +70,4 @@ the unknown is not something to be feared, but something to be approached with c
 the fool is all about taking that first step, and the sky is telling you that this step needs to be taken with attention to detail, creativity, and a willingness to take risks. you can't just leap into the unknown without some sense of direction, but at the same time, you can't let your need for control hold you back. it's a delicate balance, and one that requires trust — trust in yourself, trust in the universe, and trust that you'll be able to navigate whatever comes next. 
 you feel the fear, and you take the step anyway. 
 the universe responds, and you start to see the path unfold before you. 
-*august 12, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 12, 2026 · archived at cassette.help*

@@ -84,4 +84,4 @@ mercury in gemini says: talk about it. not the fear — the good stuff. tell som
 
 so here’s the synthesis: you’ve earned the garden. now walk through it. touch the leaves. pick the fruit. let someone else taste what you’ve grown. the falcon on your wrist isn’t a warning — it’s the part of you that’s ready to fly when you are.
 
-*june 17, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 17, 2026 · archived at cassette.help*

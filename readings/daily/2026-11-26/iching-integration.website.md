@@ -308,5 +308,5 @@ The Sagittarius Sun in the twelfth house makes the whole day quieter than the de
 
 So today, do less, but mean it more. Send the message you actually intend to stand behind. Re-enter the work without announcing a transformation. Let a small act carry the weight that a dramatic promise cannot. And when the rain comes, when something finally softens, do not keep shaking the clouds to make sure they understood you.
 
-*november 26, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 26, 2026 · archived at cassette.help*
 

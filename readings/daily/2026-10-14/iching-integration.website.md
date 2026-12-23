@@ -240,4 +240,4 @@ there may still be difficult work after that conversation. the reading doesn't d
 
 ---
 
-*october 14, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 14, 2026 · archived at cassette.help*

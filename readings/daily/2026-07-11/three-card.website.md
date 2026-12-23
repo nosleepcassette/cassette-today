@@ -200,4 +200,4 @@ the hanged man in the background says: don't solve this with more speed. let the
 
 end when the energy runs out — and it runs out right here. you know what to do.
 
-*july 11, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 11, 2026 · archived at cassette.help*

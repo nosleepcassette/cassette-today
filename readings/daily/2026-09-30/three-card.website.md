@@ -195,4 +195,4 @@ your present moment, represented by the star reversed, isn't about losing hope e
 and if that internal conflict isn't resolved, if that attachment isn't truly severed, the knight of wands reversed in your future suggests a kind of reactive impulsiveness. you might lash out, or charge ahead without a clear plan, mistaking frantic activity for actual progress. it’s a warning against burning bridges just to feel like you’re doing something, or letting frustration derail a journey that truly began with good intentions. the path to sustained progress, to that future peace, requires you to put down the baggage from the past, completely. you can't carry everything. decide what stays and what goes, for good.
 
 ---
-*september 30, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 30, 2026 · archived at cassette.help*

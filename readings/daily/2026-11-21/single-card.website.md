@@ -86,5 +86,5 @@ And in your relationships, lead with the aries moon's honesty, but temper it wit
 
 ---
 
-*november 21, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 21, 2026 · archived at cassette.help*
 

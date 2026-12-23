@@ -201,4 +201,4 @@ that leads us directly to the present’s seven of swords reversed. the isolatio
 the future, with the two of pentacles reversed, shows the practical fallout of this truth-telling. once the weight of secrecy is lifted, you’ll find yourself with a new kind of burden: the work of rebalancing. the things you were quietly managing, the fronts you were putting up — they’ll now need to be openly addressed. this overwhelm isn't a punishment, it’s the natural, sometimes messy, process of realigning your life with your newfound honesty. you’ll need to simplify, to shed some of those commitments that are no longer serving you. it's about getting back to basics, about choosing what truly matters, and letting the rest fall away. you’ve faced the truth; now you build from there.
 
 ---
-*july 8, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 8, 2026 · archived at cassette.help*

@@ -82,4 +82,4 @@ you’re not just carrying wisdom; you’re being asked to wield it. use that he
 
 ---
 
-*august 1, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 1, 2026 · archived at cassette.help*

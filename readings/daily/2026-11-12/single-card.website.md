@@ -79,4 +79,4 @@ the practical ask is small: one piece of work today where you raise the standard
 then let that be enough. the three of pentacles is not asking you to become a perfectionist. it's asking you to build something worth keeping.
 
 ---
-*2026-11-12 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-12 -- archived at cassette.help*

@@ -187,4 +187,4 @@ this spread is about outgrowing a version of your life. not dramatically, not in
 
 ---
 
-*may 10, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 10, 2026 · archived at cassette.help*

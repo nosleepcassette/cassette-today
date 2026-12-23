@@ -20,4 +20,4 @@ If a feeling begins to arrive, let it be partial. A few sentences in a notebook,
 
 ---
 
-*2026-11-05 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-05 -- archived at cassette.help*

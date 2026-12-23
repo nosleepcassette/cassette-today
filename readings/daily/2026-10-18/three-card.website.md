@@ -199,4 +199,4 @@ today, let one task belong fully to someone else, including the remembering. or 
 
 ---
 
-*october 18, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 18, 2026 · archived at cassette.help*

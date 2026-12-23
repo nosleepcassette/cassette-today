@@ -79,4 +79,4 @@ But the Saturn retrograde in Pisces is the quiet counterweight. It's the moment 
 
 Together, they make a strange kind of sense. The speed is real, but it's not reckless. You're not running blind — you're running with your eyes open, catching the small corrections as they come. The message you're sending, the project you're launching, the thing you've been waiting to say — it's ready. Trust the momentum, but don't skip the last proofread.
 
-*june 5, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 5, 2026 · archived at cassette.help*

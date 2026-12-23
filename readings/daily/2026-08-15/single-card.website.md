@@ -81,4 +81,4 @@ then there’s jupiter in gemini, widening your intellectual horizons, making ev
 and with the sun in leo, shining brightly in your house of community and aspirations, you're not just keeping these discoveries to yourself. you want to share this newfound passion, this exciting message. the page’s enthusiasm becomes infectious when you express it authentically, when you let your real self shine through among your chosen people. this isn't just a private journey—it’s something to be celebrated, to be seen, to be the start of something shared. so, speak up. tell them what you’re excited about. the moment is ripe for that brave, first, fiery step.
 
 ---
-*august 15, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 15, 2026 · archived at cassette.help*

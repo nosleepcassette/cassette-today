@@ -81,4 +81,4 @@ but then mercury in taurus steps in, a quiet, insistent voice in the background,
 and right there, making everything a little more hazy, is neptune in pisces. it's dissolving the clear edges between your hopes and what's actually in front of you. the illusions are strong, the temptations are potent, and it’s harder than usual to tell the difference between a golden opportunity and a shimmering trick of the light. this whole situation hinges on your ability to look past the initial dazzle, to apply a bit of grounded, mercury-in-taurus logic to your venus-in-gemini desires, before you reach for anything. don't just pick the prettiest one.
 
 ---
-*may 19, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 19, 2026 · archived at cassette.help*

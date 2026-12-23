@@ -202,4 +202,4 @@ So the thread here is simple — not easy, but simple. Take the clarity you pull
 
 The Knight of Cups brought you a gift. But you don’t have to bleed to keep it.
 
-*july 21, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 21, 2026 · archived at cassette.help*

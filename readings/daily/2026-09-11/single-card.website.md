@@ -75,4 +75,4 @@ this reversed page is asking you to pause before you speak, and definitely befor
 instead, channel that keen mind. use its precision to analyze what's actually happening, not just what's being said. are you feeling attacked, or are you just anticipating an attack? is that piece of gossip worth repeating, or is it just noise? this is a call for discernment, for choosing your words and your battles with intention. put that sword back in its sheath for a moment. breathe. then decide if it's truly necessary to draw it. clarity starts with quiet.
 
 ---
-*september 11, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 11, 2026 · archived at cassette.help*

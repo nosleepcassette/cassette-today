@@ -81,4 +81,4 @@ then you get venus in pisces, softening everything, dissolving boundaries around
 and underneath it all, jupiter in scorpio in your eighth house is doing the deep work. it’s expanding your understanding of intimacy, of shared resources, of transformation. this isn't superficial renewal; it's a profound, spiritual kind of growth that’s being blessed. the new emotional current the ace of cups brings isn't just surface level — it's meant to transform the very foundations of your connections, to bring a deeper, more resonant truth to your relationships and your sense of self. it’s all connected. the outpouring is also an excavation.
 
 ---
-*august 8, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 8, 2026 · archived at cassette.help*

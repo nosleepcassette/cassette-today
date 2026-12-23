@@ -77,4 +77,4 @@ without specific celestial currents pushing or pulling, this moment with the fiv
 it means that the choice to turn around, to acknowledge the two upright cups, is entirely yours. it’s not being prompted by a moon phase or a planetary alignment; it’s an internal shift, a conscious decision to lift your gaze from the spilled and look at what remains. the grief is valid, absolutely. allow yourself that space. but recognize that the path forward, the acknowledgement of residual support and new possibilities, is a self-directed journey. it’s about finding that resilience from within, even when the external world isn’t offering a clear signpost. you hold the agency here. you always have.
 
 ---
-*july 5, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 5, 2026 · archived at cassette.help*

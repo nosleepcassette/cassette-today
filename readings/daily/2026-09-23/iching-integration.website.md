@@ -264,4 +264,4 @@ the future card, the Seven of Pentacles, then shows you where this turning back 
 this is a moment to cease striving outwardly. the thread weaving through all these cards and the hexagram is a call to retreat, to reassess, to re-center. your collaborations aren't working, your efforts aren't being valued, and your self-sufficiency feels empty. it's not about forcing a change, but allowing a natural turning. your job now is to quietly withdraw your energy from projects or dynamics that aren't serving your deepest growth. observe, wait, and tend to your inner landscape. the time for re-engagement will come, but first, you must return.
 
 ---
-*september 23, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 23, 2026 · archived at cassette.help*

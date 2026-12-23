@@ -206,4 +206,4 @@ when you choose the next task, give it one direction rather than six competing d
 
 ---
 
-*october 15, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 15, 2026 · archived at cassette.help*

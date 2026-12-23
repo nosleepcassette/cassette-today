@@ -77,4 +77,4 @@ the sky right now mirrors this feeling of quiet assessment, a kind of internal a
 this isn't about losing everything, but about what's revealed when the tide goes out. saturn retrograde in pisces is pulling back the curtain on where you’ve blurred the lines between genuine comfort and mere escapism, or where you’ve built walls that have become prisons. the setbacks this card speaks of aren't just external events; they're internal shifts that expose a hidden dependency, a quiet overinvestment in an image of independence that’s no longer serving you. it’s time to find out what truly sustains you, beyond the polish and the pretense.
 
 ---
-*august 26, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 26, 2026 · archived at cassette.help*

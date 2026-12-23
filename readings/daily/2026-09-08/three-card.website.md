@@ -200,4 +200,4 @@ the page of pentacles, then, isn’t just a new beginning; it’s the practical 
 you’re being asked to take the warmth and support of your community and ground it in something tangible. how do you sustain this joy? how do you ensure future relationships and projects are built on the kind of clarity justice demanded? the answer lies in patient study, in practical steps, in a commitment to understanding the fine print. don’t just ride the wave. learn how to surf, and how to build the board yourself. it’s a quiet power.
 
 ---
-*september 8, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 8, 2026 · archived at cassette.help*

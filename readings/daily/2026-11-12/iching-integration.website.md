@@ -62,4 +62,4 @@ the relating hexagram, Little Exceeding, reinforces this: small things may be do
 so here's the practical move: you're recovering from the ten of wands by learning to work at a sustainable pace. the nine of swords shows up if you let that recovery turn into obsessive second-guessing. the hexagram is saying: find the rhythm that can last. not the sprint, not the collapse -- the durable movement that renews itself. thunder and wind are extreme mobility, but the laws governing their appearance endure. be like that. change with the time, but keep your inner directive steady. small things today. not because you're incapable of great things, but because great things are not what this moment requires.
 
 ---
-*2026-11-12 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-12 -- archived at cassette.help*

@@ -299,4 +299,4 @@ The relating hexagram is Humbleness. Not because you're small. Because the well 
 
 So use it. Lower the bucket. Don't break the jug. Drink.
 
-*july 31, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 31, 2026 · archived at cassette.help*

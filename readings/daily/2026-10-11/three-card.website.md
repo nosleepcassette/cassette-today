@@ -201,4 +201,4 @@ The hinge is the present card. The Seven of Cups doesn't have to go anywhere bad
 Pick that one. Let the rest stay pretty on the shelf. The Lovers reversed is a forecast, not a sentence, and the way you change the forecast is by making a choice your values actually agree with.
 
 ---
-*october 11, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 11, 2026 · archived at cassette.help*

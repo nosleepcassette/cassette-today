@@ -289,5 +289,5 @@ Practically, today is for tending, not forcing. Notice what keeps returning. Not
 
 Take the next proper step. Not the biggest one. Not the most emotionally satisfying one. The next one that leaves the roots intact.
 
-*november 29, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 29, 2026 · archived at cassette.help*
 

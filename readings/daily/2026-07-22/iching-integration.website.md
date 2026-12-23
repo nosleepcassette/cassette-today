@@ -284,4 +284,4 @@ The relating hexagram, Little Exceeding, is the landing zone. Don’t try to do 
 
 What you carry into today: the permission to not fight. The understanding that retreat is not surrender — it’s repositioning. And the quiet knowledge that the thing holding you only has power because you’re standing in its shadow. Step back, and the shadow gets shorter.
 
-*july 22, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 22, 2026 · archived at cassette.help*

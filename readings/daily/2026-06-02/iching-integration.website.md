@@ -238,4 +238,4 @@ Here's what this means practically: today is not a day for announcements. It's n
 
 Your job is to stay low, stay consistent, and let the modesty speak for itself.
 
-*june 2, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 2, 2026 · archived at cassette.help*

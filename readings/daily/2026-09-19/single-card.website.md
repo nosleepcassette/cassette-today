@@ -81,4 +81,4 @@ and mercury hidden in scorpio in your twelfth house? that's where the internal r
 then mars squaring uranus throws in the wild card, the unexpected jolts that embody the "bad timing" this wheel reverse brings. just as you think you’ve found your footing, something unpredictable shifts beneath you. this isn’t about stopping the inevitable, but about finding your balance on a moving surface. acknowledge the resistance, look for the hidden currents, and instead of trying to force the wheel, practice moving with its current, even if it means a temporary detour. sometimes the most effective way to gain control is to release the illusion of it first.
 
 ---
-*september 19, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 19, 2026 · archived at cassette.help*

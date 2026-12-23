@@ -74,4 +74,4 @@ with venus in leo, you're craving validation and attention, but you need to be c
 and with mars in gemini, you're feeling restless and easily distracted — but you also have the potential to use this energy to explore new ideas and connections, and to find new sources of inspiration and motivation. 
 it's a complex, messy time — but it's also an opportunity to break free from the patterns and dependencies that have been holding you back.
 
-*august 3, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 3, 2026 · archived at cassette.help*

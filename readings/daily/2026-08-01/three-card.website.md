@@ -190,4 +190,4 @@ The key is to balance the desire for expansion with the need for reflection and 
 You're building towards something significant, and the foundation you lay now will be crucial. Keep your long-range vision in mind, but also tend to the details and the emotional underpinnings of your actions. This is a time for strategy and foresight, but also for honesty with yourself and others. 
 The expansion you're experiencing is real, and with careful navigation, it can lead to profound progress.
 
-*august 1, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 1, 2026 · archived at cassette.help*

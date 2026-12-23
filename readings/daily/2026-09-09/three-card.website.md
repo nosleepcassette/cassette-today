@@ -195,4 +195,4 @@ the emperor isn't just a figure of authority; he’s the one who builds the wall
 
 ---
 
-*september 9, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 9, 2026 · archived at cassette.help*

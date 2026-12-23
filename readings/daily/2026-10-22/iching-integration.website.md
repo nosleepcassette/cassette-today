@@ -238,4 +238,4 @@ leave a little silence around whatever follows. the reversed high priestess need
 
 ---
 
-*october 22, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 22, 2026 · archived at cassette.help*

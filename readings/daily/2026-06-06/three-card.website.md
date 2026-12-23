@@ -192,4 +192,4 @@ you're being called to be brave, to be honest, and to be true to yourself — it
 you're ready. 
 you're not ready. 
 it doesn't matter. 
-*june 6, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 6, 2026 · archived at cassette.help*

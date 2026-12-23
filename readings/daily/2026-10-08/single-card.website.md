@@ -79,4 +79,4 @@ with venus in libra in the mix, your wish fulfillment isn't just personal; it li
 and then there’s the sun in scorpio, digging in, making sure this isn't just superficial. your contentment runs deep, touching on profound desires and perhaps even transformational shifts. this isn't a casual win — it's a deep resonance with what truly matters to you, a fulfillment that touches the core of who you are. you're not just getting what you wanted, you’re getting what you *needed*, on a soul level. this is a powerful moment of knowing yourself and seeing that self reflected in your reality.
 
 ---
-*october 8, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 8, 2026 · archived at cassette.help*

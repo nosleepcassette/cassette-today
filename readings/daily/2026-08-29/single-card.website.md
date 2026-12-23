@@ -79,4 +79,4 @@ this isn't just about a practical disagreement, though. saturn retrograde in pis
 the invitation from the fool is still absolutely there, shining brightly, but it's asking you to approach it with intention. it's not a green light to do nothing, nor is it a blind charge forward. it's a call to integrate your fiery spirit with your grounded wisdom. feel the impulse, examine the fear, and then, from a place of genuine awareness, decide your next step. you’re not meant to stay stuck. you’re just meant to move smarter.
 
 ---
-*august 29, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 29, 2026 · archived at cassette.help*

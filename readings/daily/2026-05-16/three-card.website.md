@@ -198,4 +198,4 @@ the sky backs this up. saturn in aries is sitting on your drive, demanding you p
 
 you have to move before you feel ready. the readiness is a mirage constructed by the self-doubt that woke up with you this morning. the past you are tempted to romanticize did not have the answers either — it just had the benefit of being already lived, so the edges are sanded down. let the curiosity lead. let the spark be enough. walk away from the closed loop.
 
-*may 16, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 16, 2026 · archived at cassette.help*

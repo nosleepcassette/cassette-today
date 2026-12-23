@@ -64,4 +64,4 @@ the relating hexagram, Joyful, is what happens if you get this right: success, t
 so here's the practical move: you're right to charge forward. the initiating hexagram says the power is there, the moment is real. but line 3 says danger lurks at the transition from lowliness to the heights, and line 6 says arrogance leads to repentance. the four of pentacles this morning was about control -- not letting go of what you have. the hexagram is saying: you can let go of the tight grip, but you can't let go of discernment. charge forward, yes -- but stay in touch with the ground, stay in touch with the people, stay in touch with the reality that the foundation needs to be built as you go. creative power all day long, but at nightfall, let your mind be beset with cares. that's not weakness -- that's what keeps the dragon from becoming arrogant.
 
 ---
-*2026-11-13 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-13 -- archived at cassette.help*

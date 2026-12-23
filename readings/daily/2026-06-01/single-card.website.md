@@ -76,4 +76,4 @@ the magician's power isn't mystical — it's practical. it's the ability to look
 
 you know what you want to build. pick up the tool closest to your hand and start.
 
-*june 1, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 1, 2026 · archived at cassette.help*

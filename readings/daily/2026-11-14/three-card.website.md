@@ -202,4 +202,4 @@ this isn't about abandoning your responsibilities. it's about being honest about
 
 ---
 
-*november 14, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 14, 2026 · archived at cassette.help*

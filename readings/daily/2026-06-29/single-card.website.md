@@ -78,4 +78,4 @@ The Devil wants you to think the deal is permanent. It's not. The sky isn't cons
 
 ---
 
-*june 29, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 29, 2026 · archived at cassette.help*

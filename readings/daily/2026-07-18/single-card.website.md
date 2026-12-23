@@ -78,4 +78,4 @@ The horizon hasn’t changed. You’ve just stopped looking at it. The two of wa
 
 This is the moment where the only thing constricting your planning is your own grip. The world is still open. Confidence and direction aren’t fully aligned yet, but alignment happens in motion, not in stillness. So stop polishing the plan. Pick a direction — any direction — and let the friction tell you if it’s right.
 
-*july 18, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 18, 2026 · archived at cassette.help*

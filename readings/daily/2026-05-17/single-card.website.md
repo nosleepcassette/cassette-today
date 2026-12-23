@@ -71,4 +71,4 @@ the empress always shows up when you need a reminder that you are a body, not a 
 the cancer moon piles on. it drags the feeling right to the surface — the creative urge, the maternal instinct, the raw want to care for something or someone until it thrives. it is deeply personal. you aren't just making art or tending a project; you are trying to birth a specific feeling of safety in your own life. the empress says you can. but only if you stop pretending you can live on adrenaline and good intentions. feed yourself first. then feed the work. 
 
 ---
-*may 17, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 17, 2026 · archived at cassette.help*

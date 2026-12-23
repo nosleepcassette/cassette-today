@@ -189,4 +189,4 @@ That difficult pause, that shift in perspective, is precisely what allowed the P
 And all of this careful, grounded effort is directly feeding into the expansive energy of The Empress. She isn't a destination you arrive at by sheer force of will — she's the natural outcome of nurturing, of understanding cycles, of allowing things to ripen in their own time. The abundance promised here isn't a quick win; it's the rich, fertile flourishing that comes from deep care, practical wisdom, and the patience to let things grow organically. Your diligent study now is the seed for that future abundance, a tangible investment in your own thriving.
 
 ---
-*november 11, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 11, 2026 · archived at cassette.help*

@@ -70,4 +70,4 @@ the warmth of this card is undeniable — it's a sense of belonging, of being se
 when you put it all together, the three of cups is a beautiful reminder that community is key — and that doesn't just mean the people you surround yourself with, but also the way you show up for them. with venus in leo sparking your creative flame, you're inspired to bring your passions and interests to the table, to share them with the people who matter most. but the moon in virgo keeps things grounded, reminding you that it's not just about the big, flashy gestures — it's about the little things, too, the everyday moments of connection and care. and with jupiter in aries urging you to take the leap, to be bold and fearless, you're reminded that even in the midst of community and connection, you still have your own path to follow. 
 it's a delicate balance, but one that's worth striving for. 
 you are not alone.
-*july 2, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 2, 2026 · archived at cassette.help*

@@ -238,4 +238,4 @@ put one obstacle into plain language, make one bounded request, and decide what 
 
 ---
 
-*october 17, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 17, 2026 · archived at cassette.help*

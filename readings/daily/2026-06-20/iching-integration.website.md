@@ -313,4 +313,4 @@ the relating hexagram is multitude. an army. not a war — an organization. a gr
 
 so the posture for today: hold inwardly. leave the net open on one side. don't chase what runs. and trust that what stays is what was always meant to be in the circle with you.
 
-*june 20, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 20, 2026 · archived at cassette.help*

@@ -81,4 +81,4 @@ then there's the moon in scorpio, pulling you into the deep end of your emotions
 and saturn retrograde in pisces? it's the universe's way of saying, "remember that thing you thought you dealt with?" it’s bringing those old, unaddressed fears back to the surface. the combination of these transits with the nine of swords means your current mental anguish isn't just new stress; it’s likely a culmination, a reawakening of old patterns of worry or unacknowledged guilt. the key here is to stop fighting the darkness and start asking what it’s trying to show you — even if it’s just that you need to open a window and let some light in.
 
 ---
-*june 8, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 8, 2026 · archived at cassette.help*

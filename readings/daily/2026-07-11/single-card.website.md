@@ -75,4 +75,4 @@ is it a genuine need, or is it a distraction from the real work at hand?
 you're at a crossroads, and the hanged man is asking you to take a step back, to re-examine your priorities, and to let go of what's no longer serving you. 
 it's scary, but it's necessary. 
 breathe. 
-*july 11, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 11, 2026 · archived at cassette.help*

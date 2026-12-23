@@ -20,4 +20,4 @@ There is compassion in making things plain. It gives another person a chance to 
 
 ---
 
-*2026-11-06 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-06 -- archived at cassette.help*

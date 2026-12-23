@@ -3,18 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="maps / cassette — AI-assisted developer and systems architect. 6 projects in 30 days.">
+<meta name="description" content="maps / cassette — developer and systems architect. 6 projects in 30 days.">
 <meta property="og:title" content="NO SLEEP CASSETTE · portfolio">
-<meta property="og:description" content="AI-assisted developer and systems architect. Multi-agent workflows, TUI tools, iOS apps, infrastructure.">
+<meta property="og:description" content="Developer and systems architect. TUI tools, iOS apps, infrastructure.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#05070a">
-<title>NO SLEEP CASSETTE · portfolio</title>
+<title>NO SLEEP CASSETTE · portfolio</title><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='12' fill='%2305070a'/><rect x='10' y='20' width='80' height='60' rx='6' fill='none' stroke='%23ffb000' stroke-width='4'/><circle cx='35' cy='50' r='12' fill='none' stroke='%23ffb000' stroke-width='3'/><circle cx='65' cy='50' r='12' fill='none' stroke='%23ffb000' stroke-width='3'/><line x1='47' y1='50' x2='53' y2='50' stroke='%23ffb000' stroke-width='2'/></svg>">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+
+
+
 
 <style>
 :root {
@@ -397,8 +399,8 @@ body::after {
 
   <div class="portfolio-hero">
     <h1>maps / cassette</h1>
-    <p class="portfolio-tagline" id="portfolio-tagline">AI-Assisted Developer &amp; Systems Architect</p>
-    <p class="portfolio-context">6 projects · 30 days · AI-assisted development</p>
+    <p class="portfolio-tagline" id="portfolio-tagline">Developer &amp; Systems Architect</p>
+    <p class="portfolio-context">6 projects · 30 days</p>
   </div>
 
   <div class="tui-rule" aria-hidden="true">────────────────────────────────────────────────────────────────────────────────</div>
@@ -421,20 +423,14 @@ body::after {
   <div class="tui-rule" aria-hidden="true">────────────────────────────────────────────────────────────────────────────────</div>
 
   <div class="portfolio-cta">
-    <a class="cta-btn" href="https://ko-fi.com/nosleepcassette" target="_blank" rel="noopener">hire via ko-fi</a>
+    <a class="cta-btn" href="mailto:bitch@cassette.help" target="_blank" rel="noopener">contact maps</a>
     <a class="cta-btn" href="mailto:bitch@cassette.help">email directly</a>
     <a class="cta-btn" href="https://github.com/nosleepcassette" target="_blank" rel="noopener">github</a>
   </div>
 
   <div class="tui-rule" aria-hidden="true">════════════════════════════════════════════════════════════════════════════════</div>
 
-  <section class="gfm-section" aria-label="Support maps">
-    <div class="section-label">SUPPORT THE TAPE</div>
-    <div class="gfm-wrap">
-      <div class="gfm-embed" data-url="https://www.gofundme.com/f/support-needed-for-unexpected-expenses-brn6h/widget/large?sharesheet=undefined&attribution_id=sl:dc6b46c5-de6d-4f76-bb1e-5a7cd25daabb"></div>
-    </div>
-  </section>
-  <script defer src="https://www.gofundme.com/static/js/embed.js"></script>
+  <p class="strip"><a href="https://www.gofundme.com/f/support-needed-for-unexpected-expenses-brn6h">support the tape ↗</a></p>
 
   <footer class="tui-footer" role="contentinfo">
     <a href="index.html">today</a>
@@ -449,7 +445,7 @@ body::after {
     <span class="sep">·</span>
     <a href="feed.xml">rss</a>
     <span class="sep">·</span>
-    <a href="https://ko-fi.com/nosleepcassette" target="_blank" rel="noopener">ko-fi</a>
+    <a href="about.html#book" target="_blank" rel="noopener">venmo / etsy</a>
   </footer>
 
 </div>
@@ -489,7 +485,7 @@ body::after {
   <div class="help-row"><span class="key">:fx crt</span><span class="help-desc">CRT (default)</span></div>
   <div class="help-row"><span class="key">:fx vhs</span><span class="help-desc">VHS + noise</span></div>
   <div class="help-row"><span class="key">:fx chaos</span><span class="help-desc">maximum damage</span></div>
-  <div class="help-row"><span class="key">:kofi</span><span class="help-desc">support the work</span></div>
+  <div class="help-row"><span class="key">:book</span><span class="help-desc">venmo / etsy</span></div>
   <div class="help-close" id="help-close" tabindex="0" role="button" aria-label="Close help">[ close ]</div>
 </div>
 
@@ -637,7 +633,7 @@ body::after {
     if (cmd === 'samples') { window.location.href = 'samples.html'; return; }
     if (cmd === 'about') { window.location.href = 'about.html'; return; }
     if (cmd === 'portfolio') { window.location.href = 'portfolio.html'; return; }
-    if (cmd === 'kofi') { window.open('https://ko-fi.com/nosleepcassette', '_blank'); return; }
+    if (cmd === 'book') { window.location.href = 'about.html#book'; return; }
     if (cmd === 'help') { if (helpPanel) helpPanel.hidden = false; }
     else if (cmd.indexOf('theme ') === 0) { setTheme(cmd.slice(6).trim()); }
     else if (cmd.indexOf('fx ') === 0) {

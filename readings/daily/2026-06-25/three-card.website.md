@@ -200,4 +200,4 @@ The Five of Pentacles that set this morning's undertone isn't a contradiction. I
 
 You're not stuck anymore. You're just learning the difference between a full cup and a full performance.
 
-*june 25, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 25, 2026 · archived at cassette.help*

@@ -260,4 +260,4 @@ The tarot and the I Ching see the same thing from different angles; both highlig
 
 Practically, this means carrying a posture of openness and honesty into your day. It means recognizing the areas where you may be holding onto falsehoods or pretenses and letting them go. The success and joy hinted at by the Three of Cups are within reach, but they require a commitment to living in a state of innocence and perseverance. This is not about being naive or weak but about being strong enough to be vulnerable and honest. As you move forward, especially into the uncertainty marked by The Moon, remember that your guide is the principle of innocence, and your strength lies in your perseverance.
 
-*july 2, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 2, 2026 · archived at cassette.help*

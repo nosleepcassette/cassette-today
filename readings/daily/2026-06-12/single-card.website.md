@@ -82,4 +82,4 @@ and saturn retrograde in the 5th house? that's the priestess saying: your creati
 
 the thread here is surrender — not the kind where you give up, but the kind where you stop gripping so hard. let the answer come when it's ready. you'll know it when you feel it.
 
-*june 12, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 12, 2026 · archived at cassette.help*

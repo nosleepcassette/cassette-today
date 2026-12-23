@@ -199,4 +199,4 @@ if there is a necessary hard conversation, have it in concrete terms and let the
 
 ---
 
-*october 19, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 19, 2026 · archived at cassette.help*

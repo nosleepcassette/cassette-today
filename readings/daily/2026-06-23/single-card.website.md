@@ -82,4 +82,4 @@ the sky's silence is a gift here. no cosmic drama to distract. just you, and the
 
 ---
 
-*june 23, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 23, 2026 · archived at cassette.help*

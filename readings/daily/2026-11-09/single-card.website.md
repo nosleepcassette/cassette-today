@@ -19,4 +19,4 @@ Let the pleasant thing be pleasant today. You do not owe anyone a justification 
 
 ---
 
-*2026-11-09 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-09 -- archived at cassette.help*

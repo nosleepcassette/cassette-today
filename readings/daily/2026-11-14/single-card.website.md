@@ -72,4 +72,4 @@ the card isn't telling you to force optimism or fake energy. it's telling you to
 
 ---
 
-*november 14, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 14, 2026 · archived at cassette.help*

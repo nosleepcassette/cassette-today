@@ -202,4 +202,4 @@ It may help to separate preparation from postponement. Gathering the information
 
 ---
 
-*2026-11-01 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-01 -- archived at cassette.help*

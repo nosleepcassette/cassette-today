@@ -198,4 +198,4 @@ the nine of swords this morning is the clue. that anxiety isn't random — it's 
 
 so the thread is: you've been giving too much, now you're being called to lead, but the leadership that works here is the kind that also holds space for your own soft underbelly. don't let the king of wands turn you into a machine. let him turn you into a person who knows what they want and also knows when to stop.
 
-* july 20, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette
+* july 20, 2026 · archived at cassette.help

@@ -36,4 +36,4 @@ you can honor what didn't work without deciding that trying was foolish. let the
 
 ---
 
-*october 10, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 10, 2026 · archived at cassette.help*

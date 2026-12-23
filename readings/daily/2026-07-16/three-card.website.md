@@ -200,4 +200,4 @@ Then there's Mars in Leo, sitting right in the house of self-expression, and the
 
 The synthesis is simple in structure, hard in practice. Let the Moon in Scorpio feel what it needs to feel. Let the Sun in Cancer build a home that doesn't lock you in. And let Mars in Leo — that theatrical, proud little fire — take a backseat to the Fool's complete lack of shame. The step is the point. Not the landing.
 
-*july 16, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 16, 2026 · archived at cassette.help*

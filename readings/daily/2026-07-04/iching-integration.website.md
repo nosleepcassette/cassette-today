@@ -286,4 +286,4 @@ the sky leans into this narrative of meticulous release and confident forward mo
 so, what does this mean for you today? this is not a day for passive waiting. it is a day for active discernment. look for the small, seemingly insignificant thing that’s still tethering you to a past burden — the "great toe" that’s preventing your full freedom of movement. deliver yourself from it, precisely and without fanfare. then, with the space cleared, assess your path: are you truly done, ready to return to comfortable ground? or is there a next step, a new, organized effort that needs your liberated energy? the universe is asking you to move from individual deliverance to a more structured, purposeful engagement. your freedom isn't just an absence of burden; it's the fertile ground upon which you're meant to build something new, something organized, something that will lead you to that quiet, self-possessed abundance of the nine of pentacles. don't just breathe the fresh air — decide where you're running next.
 
 ---
-*july 4, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 4, 2026 · archived at cassette.help*

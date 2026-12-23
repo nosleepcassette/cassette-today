@@ -199,4 +199,4 @@ so here's the shape of the day: you're moving from inner knowing to outer action
 the practical move: treat today's action as reconnaissance, not conquest. the knight energy wants to charge all the way to the finish line. the reversed four of wands says the finish line isn't solid yet. so move boldly, yes, but with the understanding that you're building the path as you go, not running down a road that's already there. one bold move today that also strengthens the foundation -- not purely momentum, not purely caution, but both at once.
 
 ---
-*2026-11-13 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-13 -- archived at cassette.help*

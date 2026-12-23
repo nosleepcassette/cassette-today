@@ -84,5 +84,5 @@ Fairness does not require perfect symmetry. People have different capacities, an
 
 ---
 
-*november 19, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 19, 2026 · archived at cassette.help*
 

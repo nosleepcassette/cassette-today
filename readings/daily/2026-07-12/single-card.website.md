@@ -72,4 +72,4 @@ the ace of pentacles reversed, with the moon in virgo, suggests that you're not 
 you need to take a breath, and look at the details. 
 what's the plan? 
 then, make it happen. 
-*july 12, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 12, 2026 · archived at cassette.help*

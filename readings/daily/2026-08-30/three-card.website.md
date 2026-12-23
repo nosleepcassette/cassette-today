@@ -194,4 +194,4 @@ this isn't about rushing the queen of cups. it's about honoring her wisdom, lett
 
 ---
 
-*august 30, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 30, 2026 · archived at cassette.help*

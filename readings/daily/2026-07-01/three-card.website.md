@@ -198,4 +198,4 @@ and mercury in cancer in the 4th is the bridge between the five of swords future
 
 the thread here is simple: you stopped running. the knight of pentacles doesn't know how to sprint, and that's the whole point. the seven of swords got you out. the five of swords will test whether you stay. but right now, in this present moment, you're just putting one foot in front of the other — and that's the only move that actually builds anything.
 
-*july 1, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 1, 2026 · archived at cassette.help*

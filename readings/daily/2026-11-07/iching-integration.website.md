@@ -293,4 +293,4 @@ The fifth line gives permission to drink. Growing Upward gives permission to tak
 
 ---
 
-*2026-11-07 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-07 -- archived at cassette.help*

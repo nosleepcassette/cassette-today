@@ -79,4 +79,4 @@ the key is to not get too caught up in it, to remember that there's a world outs
 and with venus in leo, and mars in gemini, there's a sense of creativity and energy that can help you break free from the cycle of worry and anxiety — if you can just tap into it. 
 it's a delicate balance, but one that's worth striving for. 
 you can do this. 
-*july 20, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 20, 2026 · archived at cassette.help*

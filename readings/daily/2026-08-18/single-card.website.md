@@ -80,4 +80,4 @@ This combination suggests your current connections, or the ones you’re calling
 
 ---
 
-*august 18, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 18, 2026 · archived at cassette.help*

@@ -233,4 +233,4 @@ You don't have to turn every difficulty into a battle to take it seriously. You 
 
 ---
 
-*November 17, 2026 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*November 17, 2026 -- archived at cassette.help*

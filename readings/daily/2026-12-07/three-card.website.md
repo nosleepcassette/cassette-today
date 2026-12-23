@@ -206,5 +206,5 @@ The wheel is slow because the old pattern is losing its grip in increments. Let 
 
 ---
 
-*december 7, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*december 7, 2026 · archived at cassette.help*
 

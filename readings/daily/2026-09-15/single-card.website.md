@@ -76,4 +76,4 @@ perhaps you're being asked to consider your own place within that long line of p
 
 ---
 
-*september 15, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 15, 2026 · archived at cassette.help*

@@ -74,4 +74,4 @@ so it’s just you and the empress. no planetary noise, no celestial static. tha
 
 the empress in this stillness asks: what would you do if you weren’t afraid of looking like you cared too much? if you let yourself be generous with your own energy, with your time, with your body — what would you say yes to? you already know. the card doesn’t reveal it. it just holds the space while you remember.
 
-*july 6, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 6, 2026 · archived at cassette.help*

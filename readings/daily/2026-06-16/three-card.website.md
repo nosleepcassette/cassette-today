@@ -198,4 +198,4 @@ Mercury in the 8th is the conversation you keep circling but haven’t had. The 
 
 The thread: you’re in the middle of a slow unhooking, and the thing you’re reaching for is starting to take shape. The fog is thinning, but it’s thinning toward something real — not toward a perfect picture, but toward a truer one. Keep your grip loose. Keep looking up.
 
-*june 16, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 16, 2026 · archived at cassette.help*

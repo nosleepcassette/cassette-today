@@ -201,4 +201,4 @@ the ten of wands reversed isn't a threat; it's an invitation to liberation. it�
 this isn't about abandoning responsibilities, but about shedding the ones that were never truly yours, or that have become unsustainable. the compassion of the ace of cups, ever-present, reminds you that releasing this weight is an act of love for yourself. you’ve created stability; now, create space. you've earned this ease.
 
 ---
-*august 9, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 9, 2026 · archived at cassette.help*

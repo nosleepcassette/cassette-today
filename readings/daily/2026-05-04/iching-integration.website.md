@@ -65,4 +65,4 @@ The relating hexagram is 4, Childhood. The Receptive arrives at the beginner's m
 
 ---
 
-*may 4, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 4, 2026 · archived at cassette.help*

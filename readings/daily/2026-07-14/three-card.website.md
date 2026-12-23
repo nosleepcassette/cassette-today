@@ -189,4 +189,4 @@ you're at a crossroads, in other words. you can keep on keeping on, using your g
 you're ready. 
 you're done waiting. 
 
-*july 14, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 14, 2026 · archived at cassette.help*

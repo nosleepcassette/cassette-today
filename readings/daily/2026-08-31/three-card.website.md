@@ -203,4 +203,4 @@ now, with the fool reversed, the universe is offering a way out, a chance to beg
 if you don't find a way to loosen that grip, to redefine what constitutes "enough" or "safe," the future will be a series of near-misses and frustrating stops and starts. the energy to move is there, but it will be constantly derailed by your own internal resistance, by miscommunications stemming from a lack of clear intention, or by simply being too slow to adapt when opportunities arise. the message is clear: the most effective way to protect your kingdom might be to bravely step outside its walls. the walls are the problem now.
 
 ---
-*august 31, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 31, 2026 · archived at cassette.help*

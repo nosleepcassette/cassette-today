@@ -81,4 +81,4 @@ saturn in aries, meanwhile, is all about establishing new foundations, standing 
 so, what does this all mean for you? it means paying meticulous attention to how you're communicating your vision, how you're receiving feedback, and whether the people around you (or even the parts of yourself) are genuinely aligned with the task. the call for balance from libra is a direct counter to the poor coordination shown by the reversed pentacles. and saturn in aries reminds you that true independence means building something solid, not just quickly. this is your chance to refine, to re-evaluate the workmanship, and to make sure your structure stands the test of time. no one wants a leaning tower.
 
 ---
-*september 23, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 23, 2026 · archived at cassette.help*

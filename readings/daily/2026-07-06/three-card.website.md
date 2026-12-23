@@ -199,4 +199,4 @@ The **Queen of Wands** is a powerful symbol of what it means to be a strong, ind
 It's a journey, not a destination. 
 You're already on your way.
 
-*july 6, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 6, 2026 · archived at cassette.help*

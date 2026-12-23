@@ -31,4 +31,4 @@ For today, choose one boundary that has a clear purpose and a clear limit. You m
 
 ---
 
-*2026-11-07 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-07 -- archived at cassette.help*

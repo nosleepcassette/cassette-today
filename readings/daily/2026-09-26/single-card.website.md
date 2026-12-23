@@ -74,4 +74,4 @@ what does 'home' mean to you right now? it might not be a physical address, but 
 
 ---
 
-*september 26, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 26, 2026 · archived at cassette.help*

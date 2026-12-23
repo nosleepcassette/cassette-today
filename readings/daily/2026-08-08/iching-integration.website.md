@@ -272,4 +272,4 @@ the posture to carry into the day is one of calm, clarity, and inner stillness �
 this stillness is not a passive state, but an active one, requiring discipline, self-awareness, and a willingness to listen to the inner voice. 
 it's a reminder that the greatest wisdom and guidance often come from within, and that the most powerful actions are often the ones that arise from a place of quiet, contemplation, and inner focus.
 
-*august 8, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 8, 2026 · archived at cassette.help*

@@ -285,4 +285,4 @@ the relating hexagram, Exhaustion, serves as a powerful cautionary tale. you’v
 your task now is to celebrate your current abundance, yes, but to remain keenly aware of what you choose to follow next. you have a solid foundation. the new opportunity is practical and demands your focused attention. don't squander your hard-won stability by chasing superficialities. lean into the wisdom of your roots, trust your discernment, and apply your energy to what truly matters. your power lies in choosing wisely, in aligning yourself with principles and people that genuinely build upon your legacy, rather than diminish it.
 
 ---
-*october 1, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 1, 2026 · archived at cassette.help*

@@ -25,4 +25,4 @@ Mercury in Aries in the 2nd says you know what it's worth. You've been calculati
 
 ---
 
-*april 28, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*april 28, 2026 · archived at cassette.help*

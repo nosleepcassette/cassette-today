@@ -69,4 +69,4 @@ Little Accumulation does not promise a dramatic resolution. It points toward the
 
 ---
 
-*2026-11-04 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-04 -- archived at cassette.help*

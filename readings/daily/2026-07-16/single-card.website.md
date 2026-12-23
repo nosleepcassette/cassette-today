@@ -78,4 +78,4 @@ you're being asked to embrace the beginner's mind, to approach your world with f
 
 ---
 
-*july 16, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 16, 2026 · archived at cassette.help*

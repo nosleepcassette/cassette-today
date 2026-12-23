@@ -81,4 +81,4 @@ the sun in virgo is busy picking apart the details, making sure every cog in the
 the thread here is about slowing down, about listening more than you dictate, about building a foundation that can actually support your vision. your power isn’t in forcing things, it’s in inspiring them — but inspiration comes from trust, not tyranny. give your certainty a break. it's okay to not have all the answers. it’s even better to ask for help, or at least, to actually hear the answers when they’re offered.
 
 ---
-*september 14, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 14, 2026 · archived at cassette.help*

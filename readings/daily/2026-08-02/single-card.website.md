@@ -71,4 +71,4 @@ you can't just sweep things under the rug and expect them to stay there.
 the tower, reversed, is like the universe giving you a timeout — a chance to get your act together before things really hit the fan. and with the moon in virgo, you're being prompted to take a hard look at your life, and get things in order. it's not about being perfect, it's about being honest with yourself. the venus in leo is a reminder that your self-worth isn't defined by external validation — you need to be creating, and expressing yourself in a way that feels true to you. and mars in gemini is just making everything feel a bit more frantic than it needs to — try to focus on one thing at a time, and don't get too caught up in the distractions. 
 it all feels a bit much, maybe — but the tower, reversed, is a chance to take a breath, and get things sorted before the storm hits. 
 you've got this. 
-*august 2, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 2, 2026 · archived at cassette.help*

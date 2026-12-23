@@ -41,4 +41,4 @@ this morning's single card — **Seven of Cups** — is the context for the with
 
 ---
 
-*may 4, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 4, 2026 · archived at cassette.help*

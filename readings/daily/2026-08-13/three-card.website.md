@@ -201,4 +201,4 @@ this present moment of comfort, of sincere emotional exchange, is actually criti
 the thread here is about learning to be your own audience, your own source of validation. the kindness you’re experiencing now, the gentle truths from your past moon-led wanderings — these are your anchors. when the external world doesn’t reflect your success back to you with enough shine, you'll need to remember the quiet satisfaction of the six of cups. you'll need to tap into that deep, intuitive knowing from the moon. your worth isn’t dictated by the volume of applause. it’s built on what you know to be true, deep down. keep that close.
 
 ---
-*august 13, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 13, 2026 · archived at cassette.help*

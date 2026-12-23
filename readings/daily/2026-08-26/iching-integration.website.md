@@ -282,4 +282,4 @@ the future six of wands offers a compelling counterpoint to this present sorrow 
 
 
 ---
-*august 26, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 26, 2026 · archived at cassette.help*

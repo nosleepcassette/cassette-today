@@ -74,4 +74,4 @@ the sun in leo is all about performance — showing up, being seen, claiming you
 
 what you're attached to right now isn't the thing itself. it's the story you've attached to the thing. the devil is the card of the golden handcuffs — and the moment you see them as handcuffs, you're already halfway out. you don't have to wrench yourself free today. just look down at your wrists. ask: *is this holding me, or am I holding it?*
 
-*july 22, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 22, 2026 · archived at cassette.help*

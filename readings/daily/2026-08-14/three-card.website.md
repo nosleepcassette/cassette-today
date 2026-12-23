@@ -198,4 +198,4 @@ the world reversed suggests this recovery, this passage, isn’t going to be a c
 
 ---
 
-*august 14, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 14, 2026 · archived at cassette.help*

@@ -80,4 +80,4 @@ take the ride. even if you don’t know where it goes.
 
 ---
 
-*july 14, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 14, 2026 · archived at cassette.help*

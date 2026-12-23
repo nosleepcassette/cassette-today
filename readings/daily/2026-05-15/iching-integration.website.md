@@ -289,4 +289,4 @@ The sky confirms the posture. The Moon in Virgo needs to count what is there. Me
 
 So here is the practical shape of the day. You are in water. You have been in it long enough that pretending you are not wet is useless. The second line says aim small. The sixth line says you might feel bound, and that is real, but it is also the end of the pattern. The Queen of Pentacles says keep tending what is in front of you — the body, the bills, the immediate task that can be completed. The Wheel says the turning is not yours to direct. The Four of Swords says the rest is coming, and it is not laziness, it is strategy. And the relating hexagram says the destination is not resolution but perspective. You will get out of this. You will stand on solid ground again. But first you have to stop fighting the water and let it teach you what flows downward, because that is the only direction that leads out.
 
-*may 15, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 15, 2026 · archived at cassette.help*

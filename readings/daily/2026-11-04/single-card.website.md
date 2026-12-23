@@ -18,4 +18,4 @@ The upright Five is not a command to move on by tonight. It's permission to turn
 
 ---
 
-*2026-11-04 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-04 -- archived at cassette.help*

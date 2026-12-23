@@ -84,5 +84,5 @@ Keep the clarity. Leave the blade in the drawer.
 
 ---
 
-*november 22, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 22, 2026 · archived at cassette.help*
 

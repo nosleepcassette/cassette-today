@@ -79,4 +79,4 @@ the practical ask stays small. one thing you can adjust today that gets you clos
 then let the fire move. reversed wands aren't dead wands -- they're misdirected. point the heat somewhere it can actually burn.
 
 ---
-*2026-11-11 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-11 -- archived at cassette.help*

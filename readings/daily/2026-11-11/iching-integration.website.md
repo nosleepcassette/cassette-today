@@ -60,4 +60,4 @@ the relating hexagram, Watching, is your ultimate posture: you are meant to obse
 what this means for you, right now, is to lean into the careful, observant energy of the Page of Pentacles. explore this new thing, this idea, this person, this opportunity, but do so with a clear understanding of its power and your own boundaries. don't push for progress where it feels hard; that difficulty is your intuition speaking. The Empress is waiting, yes, but she is cultivated through careful, discerning work, not through being swept away by the first powerful encounter that arrives. your task is to watch, to learn, and to refuse to fully embrace what might divert you, even if it seems attractive.
 
 ---
-*2026-11-11 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-11 -- archived at cassette.help*

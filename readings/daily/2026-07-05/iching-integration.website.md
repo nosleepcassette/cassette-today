@@ -272,4 +272,4 @@ but then there’s the future, the ten of swords. this isn’t a gentle increase
 together, these cards and the hexagram show you a powerful truth: true increase isn't always comfortable. sometimes, it demands profound release, a willingness to let go of what’s dead weight, however familiar. the hexagram calls you to be the superior man, to imitate good and rid yourself of faults. the tarot shows you that ridding faults might mean saying goodbye to old griefs (five of cups) and embracing a complete, even painful, ending (ten of swords) to protect and grow what you’ve built (ten of pentacles). the sky provides the emotional depth (moon in scorpio) to process these releases, the grounded expansion (jupiter in taurus) to build your foundation, and the clear, decisive action (mars in gemini) to navigate the changes. your task today is to see these endings not as failures, but as the fertile ground for genuine, lasting increase. you are clearing the way.
 
 ---
-*july 5, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 5, 2026 · archived at cassette.help*

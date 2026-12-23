@@ -82,4 +82,4 @@ saturn in aries is the kicker. it says you've been grinding on this problem like
 
 the invitation here isn't to force gratitude or manufacture enthusiasm. it's to sit with the dissatisfaction long enough to tell the difference between what's truly not for you and what you've convinced yourself isn't for you because reaching for it would mean admitting you wanted it all along. you don't have to take the cup. but you do have to look at it.
 
-*june 28, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 28, 2026 · archived at cassette.help*

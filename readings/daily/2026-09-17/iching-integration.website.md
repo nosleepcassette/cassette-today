@@ -283,4 +283,4 @@ the sky reinforces this. the sun in virgo is demanding that you analyze the situ
 what it means together: you’ve been feeling the chill of the five of pentacles, the imbalance of the reversed two. now, the page of swords is waking you up to the need for clear, decisive action. hexagram 21 is your instruction manual for this moment: identify the obstruction, administer justice, bite through the gristle. don't shy away from the difficulty; face it head-on with perseverance. the discomfort is part of the process of clarity. the goal isn't just to survive this moment of lack, but to actively dismantle what causes it, so you can move into the nourishing, sun-drenched future you’re working towards. it’s about making the hard choices now so you can thrive later. the thread is clear: confront what's not working, cut it out, and then thoughtfully cultivate what truly sustains you.
 
 ---
-*september 17, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 17, 2026 · archived at cassette.help*

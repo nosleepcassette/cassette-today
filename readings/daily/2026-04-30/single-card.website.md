@@ -34,4 +34,4 @@ judgement into death in two days — two major arcana back to back is unusual. t
 
 ---
 
-*april 30, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*april 30, 2026 · archived at cassette.help*

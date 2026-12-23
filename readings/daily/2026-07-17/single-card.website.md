@@ -76,4 +76,4 @@ The Six of Cups is already a soft card, and the Moon in Cancer turns that softne
 
 This isn’t about going back. It’s about letting the sweetness in without needing to rebuild the whole house around it. You can visit. You can leave. The door stays unlocked either way.
 
-*july 17, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 17, 2026 · archived at cassette.help*

@@ -303,4 +303,4 @@ the relating hexagram is darkness, and that sounds like a problem. it's not. it'
 
 the game is there. the army is ready. let the eldest lead.
 
-*june 27, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 27, 2026 · archived at cassette.help*

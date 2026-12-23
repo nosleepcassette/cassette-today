@@ -78,4 +78,4 @@ you’re being asked to be brutally honest with yourself about where you've comp
 
 ---
 
-*september 13, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 13, 2026 · archived at cassette.help*

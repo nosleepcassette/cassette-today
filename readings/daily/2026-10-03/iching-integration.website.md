@@ -287,4 +287,4 @@ the shift to hexagram 7, multitude, as the relating hexagram, is a powerful arc.
 what this means for you, practically, is to keep building on the emotional stability you've found. your inner character is your most valuable asset right now; don't let it waver. the choices you make today, especially those that feel deeply aligned with your values, are the ones that will carry you through. cultivate that inner rhythm, that persistent, gentle strength. trust that your intuition is guiding you towards what truly matters, and away from what doesn't. this is a time for building, for maintaining, for showing up consistently for what you believe in. your endurance is your power.
 
 ---
-*october 3, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 3, 2026 · archived at cassette.help*

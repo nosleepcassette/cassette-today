@@ -281,4 +281,4 @@ the future, the page of pentacles, is the practical, grounded outcome of this en
 this moment isn't just about cutting ties; it's about clearing space for genuine connection and growth. the hermit’s wisdom informs the king of cups’ steady hand, allowing you to make the necessary declaration of hexagram 43. you’re eliminating not out of anger, but out of a deep understanding of what needs to go for true harmony to emerge. don’t shy away from the breakthrough, even if it feels unsettling. the alternative, according to line 6, is far worse. speak your truth, clear the path, and prepare for the practical, harmonious future waiting on the other side.
 
 ---
-*august 28, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 28, 2026 · archived at cassette.help*

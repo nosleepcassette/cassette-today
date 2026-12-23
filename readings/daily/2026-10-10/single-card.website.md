@@ -21,4 +21,4 @@ you don't need to stop caring in order to stop overextending. choose what matter
 
 ---
 
-*october 10, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 10, 2026 · archived at cassette.help*

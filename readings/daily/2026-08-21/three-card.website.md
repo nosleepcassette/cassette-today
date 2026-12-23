@@ -198,4 +198,4 @@ this isn't just about overcommitment; it's about the *source* of that overcommit
 
 ---
 
-*august 21, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 21, 2026 · archived at cassette.help*

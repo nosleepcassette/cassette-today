@@ -73,4 +73,4 @@ saturn doesn't care how nice the garden looks if you're too exhausted to sit in 
 
 ---
 
-*may 15, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 15, 2026 · archived at cassette.help*

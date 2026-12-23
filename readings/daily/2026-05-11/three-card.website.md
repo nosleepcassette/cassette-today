@@ -198,4 +198,4 @@ venus in taurus grounds the eighth house, asking for real intimacy and shared re
 the thread is simple: you moved past the worst of the grief — five of cups reversed, real acceptance — and now you're stuck in the in-between. the hanged man is the in-between. the world is what's coming when you stop fighting the suspension. stop trying to rush the resolution. the recklessness won't get you there faster. let the view invert.
 
 ---
-*may 11, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 11, 2026 · archived at cassette.help*

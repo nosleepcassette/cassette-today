@@ -80,4 +80,4 @@ and venus in scorpio? that's the deep desire for real value, for something that 
 
 ---
 
-*september 29, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 29, 2026 · archived at cassette.help*

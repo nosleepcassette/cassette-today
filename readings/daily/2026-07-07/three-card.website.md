@@ -193,4 +193,4 @@ the thread pulling through here is about release and reception. you moved from a
 that ace of pentacles this morning, that undertone of manifestation and new beginnings, it clarifies the whole sequence. you're not just surviving; you're intentionally navigating this juggling act to bring something tangible into being. the flexibility you’re cultivating now is precisely what allows the star’s healing and inspiration to arrive. you’re loosening your grip in the present so that the future can unfold with ease, with a renewed sense of purpose and a quiet confidence that the universe is actually on your side. it's a journey from constriction to flow, culminating in a beautiful, open receiving. you’re ready to catch what comes next.
 
 ---
-*july 7, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 7, 2026 · archived at cassette.help*

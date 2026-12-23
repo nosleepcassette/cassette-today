@@ -294,4 +294,4 @@ The Page of Wands is the spark that survives the dissolution. It's not the full 
 
 What this means practically: you have permission to let things fall apart today. The structure you've been holding — the stalled project, the depleted caretaking, the loyalty that's become a weight — it's not failing. It's dispersing. That's the natural movement of the moment. Your job isn't to save it. Your job is to notice what's already hurrying toward you, to stay in the room while the noise passes, and to walk away from the blood without looking back. The Fool is waiting at the other end. He doesn't need you to be ready. He just needs you to take the step.
 
-*july 16, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 16, 2026 · archived at cassette.help*

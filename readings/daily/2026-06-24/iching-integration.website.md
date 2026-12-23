@@ -299,4 +299,4 @@ the fourth line's wavering flight is not a failure to act. it's the necessary pa
 
 so hold the pause. feel the depth below you. then let the small work begin.
 
-*june 24, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 24, 2026 · archived at cassette.help*

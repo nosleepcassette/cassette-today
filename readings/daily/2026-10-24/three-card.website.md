@@ -204,4 +204,4 @@ you don't have to become hard to take yourself seriously. and you don't have to 
 
 ---
 
-*october 24, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 24, 2026 · archived at cassette.help*

@@ -214,5 +214,5 @@ So: less control, less noise, and fewer masks. The Hermit is doing the hard part
 
 ---
 
-*december 1, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*december 1, 2026 · archived at cassette.help*
 

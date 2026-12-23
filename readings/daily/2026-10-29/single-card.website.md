@@ -74,4 +74,4 @@ You may want a precise date for when the ache will stop. Most hearts do not work
 
 ---
 
-*2026-10-29 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-10-29 -- archived at cassette.help*

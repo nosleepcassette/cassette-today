@@ -198,4 +198,4 @@ the king of cups is the synthesis. he's the person who learned that speed withou
 
 the past gave you a mirror. the present is asking you to hold it steady. the future is the person who already knows how.
 
-*june 7, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 7, 2026 · archived at cassette.help*

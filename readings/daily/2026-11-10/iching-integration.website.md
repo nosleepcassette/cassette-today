@@ -53,4 +53,4 @@ the two of cups doesn't arrive until the organization is real. you can't skip th
 stop trying to solve this by adding more options. the seven of cups is already past. organize what you have. that's the emperor. the hexagram is saying the same thing in a different register: the army is already there. give it discipline, give it a strong man, give it the confidence of the ruler. not because war is good, but because sometimes the last recourse is the only one that works -- and you're already in it.
 
 ---
-*2026-11-10 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-10 -- archived at cassette.help*

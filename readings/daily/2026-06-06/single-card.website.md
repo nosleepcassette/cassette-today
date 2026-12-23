@@ -76,4 +76,4 @@ you already know what you want. the two of wands reversed only shows up when you
 
 so here's the actionable piece: pick one small thing today that moves you toward the decision, not away from it. not the whole leap. just the lean. open the browser tab. send the text. put the shoes on. the two of wands reversed doesn't need a grand breakthrough. it needs you to prove to yourself that the doorway is real, and that you — not the map, not the fear — are the one who walks through it.
 
-*june 6, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 6, 2026 · archived at cassette.help*

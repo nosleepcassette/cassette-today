@@ -278,4 +278,4 @@ the future card, strength, perfectly embodies what hexagram 32, especially throu
 the changing lines add nuance: "remorse disappears" (line 2) tells you to shed those lingering doubts from the past (the reversed king of wands, the hesitant page). let them go. and "no game in the field" (line 4) whispers that this fool's journey isn't about immediate external rewards or validation. don’t look for quick wins. the real game right now is internal, a commitment to your path, even when the external landscape seems empty. your long-term success isn't about grand gestures or fleeting sparks; it hinges on your ability to stay the course with quiet conviction, cultivating that inner strength. this is your moment to commit, deeply and humbly, to the journey ahead.
 
 ---
-*september 11, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 11, 2026 · archived at cassette.help*

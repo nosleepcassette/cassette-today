@@ -81,4 +81,4 @@ and with venus in virgo, you’re naturally drawn to the details, to the fine pr
 mars in taurus grounds all of this in steady action. no rushing. no shortcuts. this is the energy of persistent, patient building. you’re being asked to commit to the process, to show up day after day, and to trust that consistent effort will yield solid results. the collaboration implied by the card isn't just about working with others, it's about building a shared vision, step by practical step. you have the skills, you have the team, and you have the sky’s backing for a project that truly lasts.
 
 ---
-*october 7, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 7, 2026 · archived at cassette.help*

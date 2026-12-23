@@ -74,4 +74,4 @@ The future card is an invitation, not a prediction that everything will resolve.
 Let rest become a bridge rather than a hiding place. Pick one small practical task and do it without demanding a complete life plan. The Fool can travel light because Temperance has already taught you to carry only what belongs in the next step.
 ---
 
-*2026-11-01 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-01 -- archived at cassette.help*

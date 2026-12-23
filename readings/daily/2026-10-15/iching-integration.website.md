@@ -242,4 +242,4 @@ then leave room for the small offering. you don't have to fund the entire future
 
 ---
 
-*october 15, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 15, 2026 · archived at cassette.help*

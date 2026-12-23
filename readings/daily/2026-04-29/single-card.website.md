@@ -33,4 +33,4 @@ three cups cards in a row then a major arcana — the emotional field has been d
 
 ---
 
-*april 29, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*april 29, 2026 · archived at cassette.help*

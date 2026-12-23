@@ -202,4 +202,4 @@ all three cards are reversed, but reversal isn't a stamp reading bad day. it dra
 
 ---
 
-*october 21, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 21, 2026 · archived at cassette.help*

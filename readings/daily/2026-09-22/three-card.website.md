@@ -199,4 +199,4 @@ you’ve been doing the work, even if it felt like just standing still. the herm
 that sharp truth? it’s not an attack. it’s the key. you needed that clean cut through the noise, the moment mars in leo pushes you to take bold, confident action, to finally step into a new, more authentic way of being in the world. it’s about claiming your space, expressing who you are without apology, which is impossible to do when you’re still hiding from your own perceived flaws. once that truth is out, once you’ve acknowledged the hard facts of what was holding you back, the emotional channels open. venus in scorpio wants to delve deep into what truly matters, what you value on a soul level. this isn’t superficial feeling. this is the profound, intuitive renewal of the ace of cups — a genuine, heartfelt connection that comes from finally being honest with yourself. you feel renewed.
 
 ---
-*september 22, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 22, 2026 · archived at cassette.help*

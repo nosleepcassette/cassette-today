@@ -204,4 +204,4 @@ and saturn retrograde in aries in the 4th house is the pressure test. the founda
 
 you're not being asked to choose between growth and stillness. you're being asked to let stillness be the ground that growth happens on. that's the thread. the empress planted it, the star watered it, and the hermit is going to show you what it actually is when you stop performing it for anyone else.
 
-*june 30, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 30, 2026 · archived at cassette.help*

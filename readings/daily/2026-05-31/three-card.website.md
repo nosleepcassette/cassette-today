@@ -214,4 +214,4 @@ So the actionable part is simple: stop trying to finish what won't be finished t
 
 You are. That's the point.
 
-*may 31, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 31, 2026 · archived at cassette.help*

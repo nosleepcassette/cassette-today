@@ -300,5 +300,5 @@ The spark can wait. Your life is larger than the flash.
 
 ---
 
-*november 27, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 27, 2026 · archived at cassette.help*
 

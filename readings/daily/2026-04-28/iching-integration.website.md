@@ -24,4 +24,4 @@ the cards today — six of cups and past: six of cups (reversed) — were the su
 
 ---
 
-*april 28, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*april 28, 2026 · archived at cassette.help*

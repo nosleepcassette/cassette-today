@@ -280,4 +280,4 @@ and then the future, the hanged man reversed. this is your warning. if you resis
 what does this mean for you, today? you're being asked to actively participate in bringing things together, yes—but first, to gather yourself. to face those past misalignments, to make a clear, unvarnished assessment of where you stand, and to be willing to see things differently. this isn't just about external connections; it's about internal coherence. your own resources, your own values, your own spirit. consolidate them. make the choice. and whatever you do, don't rush the final step. the completion is *not yet fulfilled*, and your willingness to surrender to the process, rather than resist it, is what will get you across.
 
 ---
-*september 6, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 6, 2026 · archived at cassette.help*

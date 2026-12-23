@@ -202,4 +202,4 @@ Mutuality does not require you to reveal every vulnerable thought the instant it
 
 ---
 
-*2026-10-30 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-10-30 -- archived at cassette.help*

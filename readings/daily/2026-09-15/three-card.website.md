@@ -200,4 +200,4 @@ this current moment, this defensive stand, it’s not just a reaction. it’s a 
 you're asked to persevere now, yes, but also to remember that true leadership — whether your own or from others — requires both strength *and* adaptability. if you find yourself becoming that reversed emperor, too stubborn to pivot, too focused on absolute control, then the hard-won ground you defended might feel more like a prison than a sanctuary. keep your convictions, absolutely, but ensure your boundaries are permeable enough to allow for growth, for a different kind of strength. this isn't about giving up the fight, it's about making sure the fight doesn't define you too narrowly.
 
 ---
-*september 15, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 15, 2026 · archived at cassette.help*

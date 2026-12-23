@@ -237,4 +237,4 @@ Keep one thing in your hands today: a commitment to your own care that doesn't d
 
 ---
 
-*2026-11-16 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-16 -- archived at cassette.help*

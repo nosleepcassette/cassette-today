@@ -200,4 +200,4 @@ Venus in Taurus in the 9th house is the Queen of Pentacles in transit language �
 
 The thread here is simple: you cleaned the slate, you found the structure, and now you get to build something that actually holds. The celebration isn’t at the end. It’s in the middle, while you’re doing it, with people who already know your name.
 
-*june 18, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 18, 2026 · archived at cassette.help*

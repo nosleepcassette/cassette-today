@@ -26,4 +26,4 @@ These aren't contradictions. They're a sequence. Feel first (knight), then get h
 Something genuine is trying to reach you. The knight doesn't knock twice.
 
 ---
-*2026-04-27 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-04-27 -- archived at cassette.help*

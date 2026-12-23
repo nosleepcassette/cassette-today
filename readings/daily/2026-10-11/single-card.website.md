@@ -84,4 +84,4 @@ the reading's bottom line: clarity comes from cutting through, not circling. you
 
 ---
 
-*october 11, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 11, 2026 · archived at cassette.help*

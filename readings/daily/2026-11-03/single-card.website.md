@@ -74,4 +74,4 @@ If a memory brings sadness as well as warmth, you don't have to select the accep
 
 ---
 
-*2026-11-03 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-03 -- archived at cassette.help*

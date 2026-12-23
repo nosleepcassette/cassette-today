@@ -79,4 +79,4 @@ are you truly connecting, or are you just performing? is the company you keep li
 it's about recognizing that true celebration comes from a place of genuine presence and mutual respect, not from obligation or excess. sometimes, the most nurturing thing you can do is to decline an invitation, or to consciously shift the dynamic within a group. you get to decide what fills your cup, and what empties it.
 
 ---
-*october 4, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 4, 2026 · archived at cassette.help*

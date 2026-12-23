@@ -192,4 +192,4 @@ Yet, this underlying current of the Lovers reversed — that subtle sense of dis
 The Page of Wands in your future offers a way forward, a gentle nudge toward what might re-align you. This isn’t a grand revolution, but a curious exploration. The stable foundation you’ve built provides the perfect launchpad for this new adventure. You have the security to experiment, to follow a nascent passion, to entertain a new message or idea without immediately committing to the whole journey. Perhaps this new discovery, this fresh burst of enthusiasm, is precisely what will address that quiet discord. It's about trying something new, not to escape, but to find a better fit. A more authentic resonance.
 
 ---
-*september 13, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 13, 2026 · archived at cassette.help*

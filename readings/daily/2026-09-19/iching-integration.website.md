@@ -282,4 +282,4 @@ the "flying bird" message — "It is not well to strive upward, It is well to re
 so, what do you do? you lean into the small. you give yourself permission to not be productive in the way the world expects. you honor the need for rest that the Four of Swords reversed demands. you accept the stalled nature of the Wheel of Fortune reversed not as a defeat, but as a necessary pause. this isn't about giving up; it's about strategic retreat. it’s about conserving your energy, focusing on the minute details, and cultivating your inner strength. the big leap of The Fool is waiting for you, but only after you’ve truly rested, truly integrated, and truly understood the power of remaining below. this is your quiet season. make the most of it.
 
 ---
-*september 19, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 19, 2026 · archived at cassette.help*

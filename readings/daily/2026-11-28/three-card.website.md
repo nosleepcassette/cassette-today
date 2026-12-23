@@ -202,5 +202,5 @@ the sky puts all three cards close to identity. Sagittarius wants you to become 
 
 do not force a dramatic ending just to prove you are capable of choosing. the queen of swords is not reckless. she gathers the facts, states the boundary, and lets the consequences identify themselves. but do not confuse restraint with silence. the choice you avoid is still shaping your life. The pressure is already speaking.
 
-*[november 28, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*]
+*[november 28, 2026 · archived at cassette.help*]
 

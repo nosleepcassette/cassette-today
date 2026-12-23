@@ -71,4 +71,4 @@ That's what this day is asking you to find out.
 
 ---
 
-*april 30, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*april 30, 2026 · archived at cassette.help*

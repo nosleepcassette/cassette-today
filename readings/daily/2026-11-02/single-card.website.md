@@ -74,4 +74,4 @@ Opening the door does not mean inviting everything back in. Pay attention to how
 
 ---
 
-*2026-11-02 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-02 -- archived at cassette.help*

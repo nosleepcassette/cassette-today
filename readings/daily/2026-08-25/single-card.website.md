@@ -76,4 +76,4 @@ you're not just building something, you're building something that will last.
 the key is to stay focused, to keep your eyes on the prize. 
 don't get distracted by all the shiny objects — stay grounded, and keep moving forward. 
 and then, suddenly, you're there. 
-*august 25, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 25, 2026 · archived at cassette.help*

@@ -290,4 +290,4 @@ the future, however, brings the two of pentacles reversed. while you’re breaki
 what does this mean for you, practically? it means your primary task right now is to disengage from the underlying attachments that fuel the conflict. don't push through; instead, pivot. if a resolution is necessary, seek it through impartial channels, as line 5 suggests, rather than direct confrontation. then, once you’ve liberated yourself from the binding struggle, you must consciously and diligently build a new sense of balance and order in your life. the real work isn’t just cutting the chains, but learning to walk freely and steadily afterwards.
 
 ---
-*october 28, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 28, 2026 · archived at cassette.help*

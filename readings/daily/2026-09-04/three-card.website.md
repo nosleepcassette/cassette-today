@@ -193,4 +193,4 @@ the ace of wands reversed in the future isn't a bad omen, but a realistic one. i
 
 ---
 
-*september 4, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 4, 2026 · archived at cassette.help*

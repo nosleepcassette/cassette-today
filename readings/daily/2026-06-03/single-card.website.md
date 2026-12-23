@@ -82,4 +82,4 @@ Saturn in Pisces is the quiet counterweight. You’ve been holding a boundary th
 
 The thread here is simple: you already know how to do this. You’ve been doing it. The card isn’t giving you new instructions — it’s confirming you’re on the right path. Keep feeding what needs feeding. Keep your hands in the dirt. The rest will follow.
 
-*june 3, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 3, 2026 · archived at cassette.help*

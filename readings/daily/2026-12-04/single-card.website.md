@@ -88,5 +88,5 @@ The collapse you fear may be the collapse of a story that has already stopped pr
 
 ---
 
-*december 4, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*december 4, 2026 · archived at cassette.help*
 

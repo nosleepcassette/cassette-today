@@ -271,4 +271,4 @@ The hexagram names the structural layer: you're a wanderer in all of this. The K
 
 What to carry into today: stay small. Accept the inn when it appears. Don't mistake the Knight's velocity for progress. And if the nest burns, don't rebuild it — just walk to the next ridge. The fire on the mountain doesn't need a home. It just needs to burn.
 
-*july 17, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 17, 2026 · archived at cassette.help*

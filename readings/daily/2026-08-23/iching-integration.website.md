@@ -274,4 +274,4 @@ the advice to "see the great man" is crucial here. this isn’t a fight you shou
 the hexagram also advises, "it does not further one to cross the great water." this means don't embark on grand, risky ventures, don't overextend yourself, and certainly don't get drawn into a sprawling legal or emotional battle that takes you far from your secure ground. your path to the nine of pentacles, to that independent abundance, is not through direct, aggressive expansion or confrontation. it's through careful cultivation, strategic withdrawal from conflict, and perhaps even a quiet, focused building of your own garden. the "world" of completion might mean completing the cycle of conflict *by choosing not to engage*, by finding a way to integrate your desires without falling into the trap of endless dispute. your self-sufficiency will be won by smart strategy, not by brute force.
 
 ---
-*august 23, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 23, 2026 · archived at cassette.help*

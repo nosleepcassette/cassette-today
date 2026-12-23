@@ -86,5 +86,5 @@ The door is not locked in the way you think it is. It is just heavy, and you hav
 
 ---
 
-*november 25, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 25, 2026 · archived at cassette.help*
 

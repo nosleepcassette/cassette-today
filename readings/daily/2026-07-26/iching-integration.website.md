@@ -278,4 +278,4 @@ What this means practically: do not force a breakthrough today. Do not chase cla
 
 The day’s energy is pure, unmoving, bright. That brightness is not a spotlight — it’s a hearth. Sit near it. Let it warm the things you’ve been carrying. You don’t need to know where you’re going. You just need to know what you’re holding.
 
-*july 26, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 26, 2026 · archived at cassette.help*

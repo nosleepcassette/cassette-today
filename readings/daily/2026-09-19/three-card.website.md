@@ -195,4 +195,4 @@ this present moment is the hinge. the resistance you feel, the setbacks that see
 the thread here is simple: you can't rush healing, and you can't force a fresh start when you're running on fumes. the universe is asking you to slow down, to actually *receive* the rest you've been fighting. only when you truly allow yourself to pause, to breathe, to restore your energy, will that beautiful, spontaneous leap of The Fool feel like an adventure instead of another act of defiance. the journey will wait. your well-being can't.
 
 ---
-*september 19, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 19, 2026 · archived at cassette.help*

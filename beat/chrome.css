@@ -256,14 +256,7 @@ body.chaos-glitch .card-name {
 .project-name a:hover { text-decoration: underline; }
 .project-desc { color: var(--dim); font-size: .88rem; line-height: 1.4; }
 
-.kofi-btn {
-  display: inline-block; color: var(--accent); text-decoration: none;
-  border: 1px solid var(--border); padding: .3rem 1.4ch; font-size: 1rem;
-  letter-spacing: .05em; margin: .3rem 0 .5rem;
-  transition: border-color .15s, box-shadow .15s;
-}
-.kofi-btn::before { content: '→ '; }
-.kofi-btn:hover, .kofi-btn:focus-visible { border-color: var(--accent); box-shadow: 0 0 16px var(--glow); outline: none; }
+
 .intake-note { color: var(--dim); font-size: .78rem; line-height: 1.5; }
 .gfm-section {
   margin: 1.1rem 0 .6rem;

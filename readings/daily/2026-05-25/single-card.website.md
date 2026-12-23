@@ -71,4 +71,4 @@ mercury is at home in gemini but the twelfth house traps it in a room with no wi
 the confusion you're feeling isn't an accident. it's a defense mechanism — if you stay clouded, you don't have to make the cut. the ace of swords upright is a clean break, a sudden knowing, a slice through the bullshit. reversed, it's the hesitation before the swing. it's the lie you tell yourself so you don't have to face what needs to be faced. stop trying to force the clarity right now. you cannot brute-force a fog. put the sword down. mars in leo will keep screaming at you to do something, anything, but doing the wrong thing with confidence is just a louder way of being lost. wait for the static to break. the truth is still there. it will wait.
 
 ---
-*may 25, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 25, 2026 · archived at cassette.help*

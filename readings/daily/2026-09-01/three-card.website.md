@@ -202,4 +202,4 @@ and then, the king of wands, emboldened by mars in capricorn’s focused drive. 
 
 ---
 
-*september 1, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 1, 2026 · archived at cassette.help*

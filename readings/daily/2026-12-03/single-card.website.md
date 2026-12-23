@@ -86,5 +86,5 @@ One thing to try: put the actual numbers on the table. The money question, the c
 
 ---
 
-*december 3, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*december 3, 2026 · archived at cassette.help*
 

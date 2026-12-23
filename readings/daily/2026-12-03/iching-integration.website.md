@@ -312,5 +312,5 @@ The Moon in Libra wants the future to look harmonious. Mercury in Scorpio knows 
 
 Today, take the stable branch. Keep the promise that supports the larger promise. Let the wheel turn without chasing it down the hill. The life you are becoming does not need to be dragged into existence by force. It needs to be met, gradually, by someone who keeps showing up.
 
-*december 3, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*december 3, 2026 · archived at cassette.help*
 

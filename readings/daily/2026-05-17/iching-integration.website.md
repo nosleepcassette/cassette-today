@@ -282,4 +282,4 @@ The tarot and the I Ching confirm each other completely. The Three of Pentacles 
 
 What this means practically: stop asking the question you've already gotten the answer to. You know what the work is. You know the foundation requires your attention, not your departure. The Knight of Cups is seductive, but the spring is what sustains you. Do the boring thing. Be thorough. The deliverance — the sudden release, the breaking of the tension — is coming, but it only lands cleanly if the structure is ready for it. If you ride out now, you just get the chaos without the relief. Sit with the not-knowing. Let the basin fill.
 
-*may 17, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 17, 2026 · archived at cassette.help*

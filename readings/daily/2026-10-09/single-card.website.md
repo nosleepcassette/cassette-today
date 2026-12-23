@@ -80,4 +80,4 @@ so yes, celebrate. gather your people. but do it with a conscious awareness of t
 
 ---
 
-*october 9, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 9, 2026 · archived at cassette.help*

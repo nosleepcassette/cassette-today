@@ -190,4 +190,4 @@ and the nine of cups in the future position is like a promise — it's the sense
 you're being called to focus on the things that bring you joy, and fulfillment — to prioritize your relationships, and your own sense of satisfaction. this is a time to be practical, and responsible, but also to take risks, and be open to new experiences — to trust that the universe has your back, and that you're being guided towards something beautiful. 
 it's a good time to take a step back, and look at the big picture — to think about what you want to achieve, and how you can get there. the jupiter in taurus is a reminder that growth, and expansion are possible, but they need to be grounded in stability, and security. 
 so, take a deep breath, and trust that you're on the right path — you've got this. 
-*june 28, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 28, 2026 · archived at cassette.help*

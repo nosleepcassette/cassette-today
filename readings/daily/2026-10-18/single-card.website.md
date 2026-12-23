@@ -75,4 +75,4 @@ if this pattern is coming toward you, you don't have to earn safety by becoming 
 
 ---
 
-*october 18, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 18, 2026 · archived at cassette.help*

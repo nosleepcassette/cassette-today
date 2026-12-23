@@ -215,5 +215,5 @@ The cup is not empty. It is being held differently now.
 
 ---
 
-*december 3, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*december 3, 2026 · archived at cassette.help*
 

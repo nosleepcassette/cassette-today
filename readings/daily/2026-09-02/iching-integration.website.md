@@ -285,4 +285,4 @@ the mercury square jupiter transit suggests that your words, driven by the page 
 the thread here is clear: you have an opportunity for deep, shared joy and genuine communication. but it hinges on how you wield your truth. you’re moving from old structures (hierophant) to new insights (page of swords), and this transition is critical. you must engage in discussion and practice (hexagram 58's image) with the inner strength (strength card) that allows you to be both truthful and compassionate. if you chase external joy or allow your inquiries to become too critical, too ungrounded (line 3, mercury square jupiter), you risk the very connections you seek, potentially leading to the collapse of the "ridgepole" (hexagram 28) and the disappointment of the three of cups reversed. find your joy in the honest, present exchange, not in what you hope it will bring. speak your mind, yes, but let your words resonate, not just echo.
 
 ---
-*september 2, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 2, 2026 · archived at cassette.help*

@@ -191,4 +191,4 @@ here's the knot: the fool reversed's hesitation fed the pentacles knight's stagn
 
 the present card is the hinge. the knight of pentacles reversed is the one who has to decide: stay in the rut or accept the cup. the invitation won't feel logical. it'll feel like a risk. but the fool reversed already taught you that not moving is also a risk — just a slower, duller one. you know the difference between a leap of faith and a reckless jump. this one's the former. the knight of cups doesn't ask you to ignore consequences. he asks you to let your heart have a vote.
 
-*july 25, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 25, 2026 · archived at cassette.help*

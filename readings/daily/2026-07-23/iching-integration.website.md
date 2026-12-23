@@ -291,4 +291,4 @@ The hexagram sees the same arc from above. Line 4 is the Moon — the wavering f
 
 What this means practically: today is not the day to force a breakthrough. It is the day to hold your creative energy like water in your hands — cupped, not clenched. The wavering is not weakness. It is the body doing its job. The waiting is not failure. It is the necessary pause before the crossing. You have the power. You also have the humility to know that power is not the same as control. Trust the wavering. Let the dragon breathe. The crossing will come when the water is ready.
 
-*july 23, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 23, 2026 · archived at cassette.help*

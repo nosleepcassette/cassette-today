@@ -75,4 +75,4 @@ so, without any specific cosmic nudges to distract you, this king reversed is re
 think about where your resources are going. are they truly serving a greater purpose, or are they feeding a relentless cycle of accumulation that doesn't actually satisfy? sometimes, the greatest act of control is to loosen your grip. to trust that what you've built is sturdy enough to withstand a little generosity, a little less micromanagement. what would it feel like to share the wealth, literally or figuratively, without expecting anything in return? or to simply *stop* for a moment, and not immediately fill that space with more work? that's the real challenge here. that's where the wisdom lies.
 
 ---
-*august 31, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 31, 2026 · archived at cassette.help*

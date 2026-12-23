@@ -77,4 +77,4 @@ here's the rub: you’ve got the moon pulling you into the deep end, all intuiti
 this push-pull creates a kind of exquisite tension. you're trying to rationalize the irrational, to put a label on something that defies definition. mercury in libra, bless its heart, is attempting to find balance, to weigh the options, even when the options are "trust your gut" and "what gut?" the real work here isn't about forcing clarity or dissecting the illusion. it’s about observing the analytical impulse without letting it override the intuitive messages you’re receiving. you don’t need to solve the mystery. you just need to acknowledge it’s there, bubbling up from the deep. trust the weirdness.
 
 ---
-*september 4, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 4, 2026 · archived at cassette.help*

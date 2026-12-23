@@ -198,4 +198,4 @@ the sun in gemini is offering you a way out of the spiral: get curious instead o
 
 the future isn't a permanent state of weakness. it's a recalibration. strength reversed means you've forgotten what your own resilience feels like, not that you've lost it. the work now is to stop fighting the rest you need and start trusting that you'll still be yourself on the other side of it.
 
-*june 9, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 9, 2026 · archived at cassette.help*

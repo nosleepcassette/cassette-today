@@ -82,4 +82,4 @@ you don't have to be free by tonight. you just have to stop pretending the chain
 
 ---
 
-*june 24, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 24, 2026 · archived at cassette.help*

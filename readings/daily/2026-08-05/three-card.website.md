@@ -202,4 +202,4 @@ The Hanged Man in your future is the invitation to just let that process happen.
 
 The suspension isn't punishment. It's the only way to see what you couldn't see from up there on the throne.
 
-*august 5, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 5, 2026 · archived at cassette.help*

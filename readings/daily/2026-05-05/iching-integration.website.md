@@ -61,4 +61,4 @@ earlier this month: Knight of Cups*
 
 ---
 
-*may 5, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 5, 2026 · archived at cassette.help*

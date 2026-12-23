@@ -275,4 +275,4 @@ the hexagram sees the same structure but from underneath. already fulfilled is t
 
 practical: don't push. your wheels are already broken — trying to roll anyway will just grind the axle. instead, look at who's around you. the illustrious ancestor didn't conquer the devil's country alone; the line says *inferior people must not be employed*, which is a roundabout way of saying: employ the right ones. the union hexagram says hold together. call someone. let the five of wands be a conversation, not a war. the queen of wands reversed isn't a sign you've lost your fire — it's a sign you've been running on fumes. the hexagram says the thing is done. you can stop now.
 
-*july 28, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 28, 2026 · archived at cassette.help*

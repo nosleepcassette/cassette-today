@@ -79,4 +79,4 @@ meanwhile, mercury in libra in the 10th house means you’re probably trying to 
 the thread here is a heavy one, woven with self-imposed expectation and a meticulous refusal to let anything slip through the cracks. the sky isn't telling you to drop everything, but it is highlighting why this particular burden feels so entrenched and so difficult to manage. you need to examine what truly needs your individual attention and what could be set down, or even better, shared. the accounting is done. now comes the rebalancing.
 
 ---
-*september 12, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 12, 2026 · archived at cassette.help*

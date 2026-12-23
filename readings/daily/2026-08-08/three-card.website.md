@@ -194,4 +194,4 @@ it won't be easy, but it will be worth it.
 you're on the verge of something new, something that will require you to be brave, wise, and compassionate. 
 take a deep breath, and trust that you have what it takes to move forward.
 
-*august 8, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 8, 2026 · archived at cassette.help*

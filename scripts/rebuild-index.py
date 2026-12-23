@@ -26,16 +26,18 @@ SITE_URL = "https://cassette.help"
 
 
 def extract_card_name(md_text: str, reading_type: str) -> str:
+    # Ignore art before scanning for names, and keep sky positions out of spreads.
+    text = re.sub(r"(?ms)^```.*?^```[ \t]*$", "", md_text)
+    text = re.split(r"(?im)^##\s+the sky\s*$",text)[0]
     if reading_type == "iching-integration":
-        m = re.search(r"##\s+hexagram\s+\d+:\s+(.+)", md_text, re.I)
+        m = re.search(r"(?im)^(?:##\s+)?hexagram\s+\d+\s*[:-]\s*(.+)", text)
         if m:
             return m.group(1).strip()
+    bold = re.findall(r"\*\*([^*\n]+)\*\*",text)
     if reading_type == "three-card":
-        bold = re.findall(r"\*\*([^*]+)\*\*", md_text)[:3]
-        if len(bold) >= 3:
-            return " · ".join(bold)
-    m = re.search(r"\*\*([^*]+)\*\*", md_text)
-    return m.group(1).strip() if m else ""
+        parts = [x.strip() for item in bold for x in item.split("·") if x.strip()]
+        return " · ".join(parts[:3])
+    return bold[0].strip() if bold else ""
 
 
 def extract_tags(date_entries: dict) -> list:
@@ -75,7 +77,9 @@ def extract_tags(date_entries: dict) -> list:
 
 
 def rebuild_manifest() -> dict:
-    dates: dict = {}
+    # Retain curated titles and tags for the historical archive.
+    previous = json.loads(INDEX_PATH.read_text())["dates"] if INDEX_PATH.exists() else {}
+    dates: dict = {k:v for k,v in previous.items() if not any(v.values())}
     reading_types = ["single-card", "three-card", "iching-integration"]
 
     if not READINGS_DAILY.exists():
@@ -88,16 +92,35 @@ def rebuild_manifest() -> dict:
         date_str = date_dir.name
         if not re.match(r"^\d{4}-\d{2}-\d{2}$", date_str):
             continue
+        fields = previous.get(date_str, {})
+        explicit = date_dir / "edition.json"
+        if explicit.exists():
+            fields = json.loads(explicit.read_text())
         for rtype in reading_types:
             f = date_dir / f"{rtype}.website.md"
             if not f.exists():
                 continue
-            name = extract_card_name(f.read_text(), rtype)
+            name = fields.get(rtype, "")
+            if not name or (rtype == "three-card" and (name.count("·") > 2 or "\n" in name)):
+                name = extract_card_name(f.read_text(), rtype) or name
             if date_str not in dates:
                 dates[date_str] = {}
             dates[date_str][rtype] = name
         if date_str in dates:
-            dates[date_str]["tags"] = extract_tags(dates[date_str])
+            row = dates[date_str]
+            if fields.get("edition"):
+                row["edition"] = fields["edition"]
+                row["drawn"] = fields["drawn"]
+            if fields.get("unavailable"):
+                row["unavailable"] = dict(fields["unavailable"])
+            for rtype in reading_types:
+                if rtype not in row and fields.get(rtype):
+                    row.setdefault("unavailable", {})[rtype] = fields[rtype]
+                if rtype in row and "unavailable" in row:
+                    row["unavailable"].pop(rtype, None)
+            tags = fields.get("tags", [])
+            if tags or not fields or fields.get("edition") or date_str.startswith("2026-12-"):
+                row["tags"] = list(dict.fromkeys(tags + extract_tags(row)))
 
     return {
         "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -107,8 +130,8 @@ def rebuild_manifest() -> dict:
 
 def rebuild_feed(manifest: dict) -> str:
     dates_sorted = sorted(manifest["dates"].keys(), reverse=True)[:20]
-    first_updated = (dates_sorted[0] + "T12:00:00Z") if dates_sorted else datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
+    first_updated = manifest["updated"]
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<feed xmlns="http://www.w3.org/2005/Atom">',
@@ -122,7 +145,8 @@ def rebuild_feed(manifest: dict) -> str:
     ]
     for date_str in dates_sorted:
         d = manifest["dates"][date_str]
-        parts = [v for k, v in sorted(d.items()) if v and isinstance(v, str)]
+        parts = [d[key] for key in ("single-card","three-card","iching-integration") if d.get(key)]
+        updated = d.get("drawn", date_str + "T12:00:00Z")
         title = date_str + (" — " + " · ".join(parts) if parts else "")
         summary = " / ".join(parts) if parts else "readings for " + date_str
         lines += [
@@ -130,7 +154,7 @@ def rebuild_feed(manifest: dict) -> str:
             f"    <id>{SITE_URL}/?date={date_str}</id>",
             f"    <title>{escape(title)}</title>",
             f'    <link href="{SITE_URL}/?date={date_str}"/>',
-            f"    <updated>{date_str}T12:00:00Z</updated>",
+            f"    <updated>{updated}</updated>",
             f"    <summary>{escape(summary)}</summary>",
             "  </entry>",
         ]
@@ -159,6 +183,12 @@ def main():
 
     INDEX_PATH.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n")
     FEED_PATH.write_text(feed)
+    from datetime import date, timedelta
+    latest = max(dates)
+    streak = 1
+    while (date.fromisoformat(latest)-timedelta(days=streak)).isoformat() in dates:
+        streak += 1
+    (INDEX_PATH.parent / 'streak.json').write_text(json.dumps(dict(streak=streak,last_date=latest))+"\n")
     print(f"\nWrote {INDEX_PATH}")
     print(f"Wrote {FEED_PATH}")
 

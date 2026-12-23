@@ -309,4 +309,4 @@ The sky supports this. Mercury in the 12th means your mind is going to try to ta
 
 Bite. Then arrange. Then raise the glass.
 
-*june 18, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 18, 2026 · archived at cassette.help*

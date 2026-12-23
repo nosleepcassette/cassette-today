@@ -80,4 +80,4 @@ Venus in Taurus in the 2nd house softens the edges. This isn’t punishment. Thi
 
 And Mercury in Gemini in your 1st house wants you to *say it out loud*. Whatever you’ve been deciding in the quiet of your own head — put it into the air. The King of Pentacles doesn’t work in whispers. He works in agreements, contracts, handshakes, receipts. The thing you’ve been wanting to commit to? Commit to it today. Not tomorrow. Not when you feel ready. The King knows you’re ready because you’re still here, still reading, still showing up. That’s the discipline. That’s the whole thing.
 
-*june 13, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 13, 2026 · archived at cassette.help*

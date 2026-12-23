@@ -74,4 +74,4 @@ so, what's the first step?
 it's not about adding more to your plate — it's about subtracting, simplifying, and streamlining. 
 what can you let go of, right now, to make space for what truly needs your attention?
 
-*august 6, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 6, 2026 · archived at cassette.help*

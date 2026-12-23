@@ -283,5 +283,5 @@ The sky reinforces this. Your Sun in Sagittarius wants freedom and meaning, but 
 What this means for you, dingus, is that the small accumulation isn’t just about gathering resources; it’s about gathering the courage to let go of the things you *think* you need. The internal work you're doing now, that Hermit energy, isn't about figuring out what to *add*. It's about discerning what must be shed for the new to arrive. Be sincere. Return to your way. Don't fight the end. The choice, the connection, the love you're seeking in The Lovers, is on the other side of that release. The clouds are dense. Let the goddamn rain fall.
 
 ---
-*december 1, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*december 1, 2026 · archived at cassette.help*
 

@@ -305,4 +305,4 @@ what you get for it is the future card, and the future card is not a guarantee. 
 
 ---
 
-*2026-10-29 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-10-29 -- archived at cassette.help*

@@ -244,4 +244,4 @@ the changing line at position 6 is your exit route — the promise that if you d
 temperance in the future position confirms the direction. the alchemy works. but only if you stop adding ingredients and start finding the right ratio between what's already there.
 
 ---
-*may 20, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 20, 2026 · archived at cassette.help*

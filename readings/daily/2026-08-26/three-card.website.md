@@ -195,4 +195,4 @@ Now, in the Five of Cups, you're experiencing the fallout of that past. The loss
 The Six of Wands in your future isn’t a sudden miracle, but the result of truly processing this grief and disentangling yourself from the past’s unequal terms. That recognition you receive will be for *your* efforts, *your* independence. It’s the public acknowledgement of moving past dependency and claiming your own path, even after significant loss. The journey from strings attached to self-assured victory passes directly through the heart of what’s been lost. You’re not just recovering; you’re reshaping how you define success and self-reliance. This is about standing tall, not because someone lifted you, but because you learned to balance on your own two feet, even with grief as your companion.
 
 ---
-*august 26, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 26, 2026 · archived at cassette.help*

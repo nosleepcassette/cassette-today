@@ -270,4 +270,4 @@ the future, however, holds a challenging card: the eight of swords. this is the 
 this isn't a passive moment. it’s an active call to discern who you should align with, and how deeply. the past pain of the three of swords makes the present offer of the knight of cups feel precious, but the future warning of the eight of swords makes it urgent. the hexagram of union isn’t just about making friends; it’s about forming principled, lasting bonds. your task is to step into the knight of cups' offer with the same dedication and integrity that the three of pentacles brings to a shared project, ensuring that your connections are built on solid ground. otherwise, the ropes of the eight of swords might feel all too real.
 
 ---
-*october 7, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 7, 2026 · archived at cassette.help*

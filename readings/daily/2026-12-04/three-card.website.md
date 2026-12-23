@@ -200,5 +200,5 @@ Pick up the tool. The rest is tending.
 
 ---
 
-*december 4, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*december 4, 2026 · archived at cassette.help*
 

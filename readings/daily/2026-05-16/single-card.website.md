@@ -76,4 +76,4 @@ The resistance you're feeling isn't a character flaw — it's friction between t
 
 ---
 
-*may 16, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 16, 2026 · archived at cassette.help*

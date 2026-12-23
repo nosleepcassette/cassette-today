@@ -78,4 +78,4 @@ This is your opportunity to redefine generosity, not just for others, but for yo
 
 ---
 
-*october 28, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 28, 2026 · archived at cassette.help*

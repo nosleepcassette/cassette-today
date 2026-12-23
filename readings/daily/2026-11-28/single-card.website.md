@@ -86,5 +86,5 @@ the relief comes through contact with reality — a conversation, a fact, a plan
 
 ---
 
-*november 28, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 28, 2026 · archived at cassette.help*
 

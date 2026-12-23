@@ -72,4 +72,4 @@ This integration is powerful. It means you're not fragmented, not pulled in a mi
 
 ---
 
-*august 23, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 23, 2026 · archived at cassette.help*

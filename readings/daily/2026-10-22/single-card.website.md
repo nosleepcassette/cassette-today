@@ -77,4 +77,4 @@ today, choose a direction that asks less of your defenses. take what you need, l
 
 ---
 
-*october 22, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 22, 2026 · archived at cassette.help*

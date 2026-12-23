@@ -265,4 +265,4 @@ What this means practically: walk into whatever recognition is coming today — 
 
 That's the posture. Not aggressive, not passive. Just visible. Let the sun do its work. You do yours.
 
-*july 24, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 24, 2026 · archived at cassette.help*

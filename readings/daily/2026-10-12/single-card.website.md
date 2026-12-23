@@ -80,4 +80,4 @@ and with mercury in scorpio digging through the archives, you’re not just skim
 
 ---
 
-*october 12, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 12, 2026 · archived at cassette.help*

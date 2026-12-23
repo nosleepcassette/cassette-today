@@ -35,4 +35,4 @@ four days of cups and majors: knight of cups, six of cups, judgement, death, two
 
 ---
 
-*may 1, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 1, 2026 · archived at cassette.help*

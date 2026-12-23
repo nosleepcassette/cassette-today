@@ -303,4 +303,4 @@ The moon in virgo in the tenth house wants you to account for what you have done
 
 You will stop eventually. The relating hexagram promises that. But you are not there yet. Today you are the wanderer. Travel light. Shoot straight. Do not pretend the shelter is home. And do not pretend you are not grateful for the roof.
 
-*may 30, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 30, 2026 · archived at cassette.help*

@@ -199,4 +199,4 @@ the present is a prison of your own making, a consequence of that shift. you kno
 the way out isn’t to break free with a grand, king-of-wands-style gesture. it’s much simpler, much quieter. it’s about realizing the blindfold isn’t tied, the ropes are loose, and the swords are just… there. they aren’t moving. it’s about remembering the sun, remembering that you *know* how to see clearly. you know how to step into the light. this isn't about external forces, it's about shifting your internal perspective, letting go of the need for control that might have built these walls in the first place. the wheel isn't broken, you're just standing in its way.
 
 ---
-*september 14, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 14, 2026 · archived at cassette.help*

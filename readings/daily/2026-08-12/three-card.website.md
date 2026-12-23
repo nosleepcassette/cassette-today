@@ -200,4 +200,4 @@ the fool’s energy, that quiet invitation to a new beginning, is really the eng
 this departure isn't just physical or circumstantial; it’s a profound shift away from the invisible chains that have held you back. the eight of cups is your active step towards the future promise of the devil reversed. you’re walking away from the very things that had you bound, even if you didn't fully recognize them as such before. it’s a quest for authenticity, a shedding of the illusions that promised fulfillment but delivered only partial satisfaction. the leaving is the beginning of the release. you're not just packing a bag, you're untying a knot.
 
 ---
-*august 12, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 12, 2026 · archived at cassette.help*

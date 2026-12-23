@@ -285,4 +285,4 @@ this is your moment to use your light — the clear understanding of hexagram 30
 the relating hexagram of abundance is your true north. it’s where you’re headed when you apply your brightness wisely. you move from tending your light to using it decisively, and from there, to a state of full, unreserved joy and success. the five of swords is a warning, a fork in the road. use the clarity you have now, the steady work you are doing, to prevent that outcome and instead, step fully into your abundance. shine.
 
 ---
-*july 1, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 1, 2026 · archived at cassette.help*

@@ -212,5 +212,5 @@ Something is moving. You do not need to become fearless before you move with it.
 
 ---
 
-*november 27, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*november 27, 2026 · archived at cassette.help*
 

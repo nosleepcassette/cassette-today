@@ -72,4 +72,4 @@ venus moving through cancer is making everything feel a bit more tender, a bit m
 the rainbow is not a prize you stumble into. it is the structure you maintain. keep the people who make the quiet feel safe. let the rest of it spin.
 
 ---
-*may 14, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 14, 2026 · archived at cassette.help*

@@ -271,4 +271,4 @@ The tarot and the I Ching see the same thing from different angles — the tarot
 
 Practically, this means adopting a posture of quiet attention and reflection, rather than one of action or aggression. It's about slowing down, reassessing priorities, and making sure that the foundation is solid before attempting to move forward. The Marrying Maiden is not a call to inaction, but rather a reminder that sometimes the most powerful thing we can do is to wait, to observe, and to listen. 
 
-*july 25, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 25, 2026 · archived at cassette.help*

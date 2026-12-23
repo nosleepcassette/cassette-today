@@ -20,4 +20,4 @@ this morning's single card — **Six of Cups** — is the undertone running thro
 
 ---
 
-*april 28, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*april 28, 2026 · archived at cassette.help*

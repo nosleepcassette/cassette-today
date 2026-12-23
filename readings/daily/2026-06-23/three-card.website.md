@@ -200,4 +200,4 @@ Mercury in Cancer in the 7th is the Queen of Cups reversed energy. The conversat
 
 The Three of Cups this morning wasn't a promise of easy. It was a reminder that you have people who will sit with you in the hard. That's the thread: the sword cuts the rope, the water catches you, and your friends are already there.
 
-*june 23, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 23, 2026 · archived at cassette.help*

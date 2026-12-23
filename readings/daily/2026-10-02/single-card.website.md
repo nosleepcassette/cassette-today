@@ -75,4 +75,4 @@ the three of pentacles reversed isn't a dramatic shift in your cosmic landscape 
 this is your reminder that integrity in creation isn't just about the finished product, it's about every single nail, every single brushstroke, every single line of code. you are being called to an honest self-assessment — or perhaps a gentle team assessment. where are the rough edges? where is the communication faltering? it's not about blame, it’s about honest observation. the structure you’re working on can absolutely stand strong, but only if you decide to address the less-than-stellar workmanship that’s happening right now. you know what needs tightening. go tighten it.
 
 ---
-*october 2, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 2, 2026 · archived at cassette.help*

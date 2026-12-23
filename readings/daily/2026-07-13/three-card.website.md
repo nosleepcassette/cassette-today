@@ -200,4 +200,4 @@ the page of cups, which set the undertone for this reading, is a card of sensiti
 this is especially important, given the fear and control that's present in the **Four of Pentacles** — you need to find a way to quiet that fear, and to listen to the whispers of your heart. 
 you take a deep breath.
 
-*july 13, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 13, 2026 · archived at cassette.help*

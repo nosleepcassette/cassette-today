@@ -79,4 +79,4 @@ it means you don't have to fight against any particular cosmic current to find y
 this quiet sky actually amplifies the Three of Cups, because it means the magic of *friendship* isn't a fated event. it's a choice. your choice to lean into the warmth, to share a laugh, to find common ground. the emotional nourishment you crave is right there, waiting for you to pour it.
 
 ---
-*october 1, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 1, 2026 · archived at cassette.help*

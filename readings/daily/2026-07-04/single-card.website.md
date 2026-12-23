@@ -74,4 +74,4 @@ when the sky holds no major aspects, the card speaks directly. there’s no tran
 
 you made it. that’s the whole thing. the world says you’re not lost, you’re not behind, you’re not missing something. you’re exactly where you need to be, and the shape of where you’ve been is finally visible. let yourself feel that. don’t reach for the next thing yet. the next thing will find you when you’re ready — and you will be, because you always are.
 
-*july 4, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 4, 2026 · archived at cassette.help*

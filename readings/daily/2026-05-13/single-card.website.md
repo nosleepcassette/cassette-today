@@ -71,4 +71,4 @@ mercury in gemini is giving you the vocabulary for something you’ve been chewi
 
 so make it. the ace of swords under this sky is a flash of honesty in a room that was getting too comfortable with polite evasion. you see the out. you see the answer. the overthinking loop — the one where you held every angle up to the light just in case you missed a softer option — ends today. clarity isn't always painless, but it is always a relief. stop negotiating with what you already know.
 
-*may 13, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 13, 2026 · archived at cassette.help*

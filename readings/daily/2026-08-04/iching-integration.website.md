@@ -203,4 +203,4 @@ The tarot and the I Ching are seeing the same thing from different angles — bo
 
 Practically, this means that you should be taking a posture of openness, receptivity, and generosity — but also of careful consideration, and responsible action. You should be recognizing your own potential, and using it to create something of value — but also being mindful of the potential risks, and challenges that come with growth, and expansion. You should be celebrating your successes, and acknowledging your achievements — but also being aware of the need for self-protection, and boundaries. 
 
-*august 4, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 4, 2026 · archived at cassette.help*

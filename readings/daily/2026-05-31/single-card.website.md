@@ -80,4 +80,4 @@ saturn retrograde in pisces in the 5th says the fun stopped being fun a while ag
 
 mercury in gemini in the 8th is the way out. it's a hard conversation, or a truth you've been swallowing. the 8th house doesn't do small talk — it wants the thing you've been afraid to say to the person you've been afraid to lose. say it. the group might fracture, or it might finally become real. either way, you stop standing outside the door.
 
-*may 31, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 31, 2026 · archived at cassette.help*

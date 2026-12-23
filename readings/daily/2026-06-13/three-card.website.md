@@ -202,4 +202,4 @@ The Three of Swords reversed in the future says the healing is already in motion
 
 What you built before might have been hollow. What you build next doesn't have to be. But you can't build it while you're still wearing the old garden like a costume. Take the King's steadiness, the Knight's fire, and the slow, tender work of pulling swords from your own chest. That's the only direction that matters.
 
-*june 13, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 13, 2026 · archived at cassette.help*

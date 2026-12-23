@@ -74,4 +74,4 @@ a card of near-completion meets a sky that offers no distraction. no planets in 
 
 the world reversed works like a held breath. you can keep holding it, but eventually the body decides. the cycle will close when you stop pretending it's already closed. so look at the loose end. name it. then do the thing you've been putting off — the email, the apology, the hard conversation, the final edit. the door won't unlock from the outside. you have to turn the key.
 
-*july 27, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 27, 2026 · archived at cassette.help*

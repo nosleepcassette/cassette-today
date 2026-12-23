@@ -307,4 +307,4 @@ The sky backs this up. Jupiter in Gemini in the 7th says your voice matters in r
 
 The thread: what needs to end is already ending. You're not causing it. You're not fighting it. You're arranging your face into the shape of someone who sees it clearly and doesn't flinch. The remorse disappears because there was never anything to feel guilty about. You were always going to arrive at this day.
 
-*june 12, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 12, 2026 · archived at cassette.help*

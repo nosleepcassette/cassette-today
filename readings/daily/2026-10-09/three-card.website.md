@@ -201,4 +201,4 @@ this present moment, with The Chariot in full stride, is about purposeful action
 and this steady, focused momentum is precisely what sets the stage for The Magician. you're not just hoping for a better future, you are actively, deliberately building it. the skills you've honed, the lessons learned from past disarray, the control you've established in the present — all of it becomes the raw material for your manifestation. your willpower isn't just a force, it's a focused beam. you're translating vision into reality, one intentional step at a time. this is your power, fully realized.
 
 ---
-*october 9, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 9, 2026 · archived at cassette.help*

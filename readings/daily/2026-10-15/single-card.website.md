@@ -80,4 +80,4 @@ you don't have to extract a revelation from every quiet hour. a little room betw
 
 ---
 
-*october 15, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 15, 2026 · archived at cassette.help*

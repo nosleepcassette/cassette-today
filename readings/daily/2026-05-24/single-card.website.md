@@ -73,4 +73,4 @@ you might feel the friction between wanting to just enjoy what you have and know
 so look at what you're stewarding today. your body, your bank account, your creative energy, your peace. pick one thing that needs a boundary, and draw the line. not later. now. the abundance is already there — it's the discipline that makes it last.
 
 ---
-*may 24, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 24, 2026 · archived at cassette.help*

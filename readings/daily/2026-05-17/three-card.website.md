@@ -191,4 +191,4 @@ the emress pulled this morning as the undertone, and she is still humming undern
 venus in gemini wants you to talk about it. mars in leo wants you to act on it. the moon in virgo wants you to make sure the insurance papers are signed before you ride off. all three are correct. the thread running through this spread is momentum with a conscience — the movement from "we built this" to "i feel this" to "i am going after this." the knight of wands does not wait. he charges. but he charges better when he knows what he is charging toward, and that is what the knight of cups is handing you right now: the direction. the desire. the specific shape of the thing you actually want. do not confuse the invitation with the destination. the invitation is the door. the destination is the fire.
 
 ---
-*may 17, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 17, 2026 · archived at cassette.help*

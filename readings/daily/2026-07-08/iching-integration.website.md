@@ -270,4 +270,4 @@ diversity, the hexagram, shows that beneath these psychological arcs and daily n
 
 together, they suggest a day that's about finding a delicate balance, a way to coexist with opposition, rather than trying to overcome or avoid it. practically, this means adopting a posture of nuanced awareness, recognizing that every situation contains within it the seeds of both conflict and harmony, and that the path forward often lies in the small, everyday choices, rather than the grand, sweeping actions. it's about embracing diversity, not just as a concept, but as a lived experience, where fire and lake, though different, can exist in a balanced, beautiful whole. 
 
-*july 8, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 8, 2026 · archived at cassette.help*

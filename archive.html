@@ -8,13 +8,15 @@
 <meta property="og:description" content="Daily oracle readings — tarot, I Ching, astrology. Browse the full archive.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#05070a">
-<title>NO SLEEP CASSETTE · archive</title>
+<title>NO SLEEP CASSETTE · archive</title><script>
+ window.nscStore = {getItem(k){try{return localStorage.getItem(k)}catch{return null}},setItem(k,v){try{localStorage.setItem(k,v)}catch{}}};
+ </script>
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='12' fill='%2305070a'/><rect x='10' y='20' width='80' height='60' rx='6' fill='none' stroke='%23ffb000' stroke-width='4'/><circle cx='35' cy='50' r='12' fill='none' stroke='%23ffb000' stroke-width='3'/><circle cx='65' cy='50' r='12' fill='none' stroke='%23ffb000' stroke-width='3'/><line x1='47' y1='50' x2='53' y2='50' stroke='%23ffb000' stroke-width='2'/></svg>">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+
+
+
 
 <style>
 :root {
@@ -400,26 +402,40 @@ body.chaos-glitch .card-name {
   .tui-title { display: none; }
 }
 </style>
+<link rel="stylesheet" href="studio.css">
+<link rel="stylesheet" href="deck/phosphor.css">
+<script src="deck/config.js"></script>
+<script src="deck/deck.js" defer></script>
 </head>
 
-<body>
+<body data-page="archive">
 
-<canvas id="noise-canvas" style="position:fixed;inset:0;z-index:198;pointer-events:none;opacity:0;transition:opacity .5s" aria-hidden="true"></canvas>
+
 <div class="crt-vignette" aria-hidden="true"></div>
 
-<div class="tui-bar tui-top" role="banner">
+<div class="mobile-head"><button type="button" aria-expanded="false" aria-controls="bays" id="rack-open">☰ rack</button><a href="index.html">NSC / ARCHIVE</a><a href="about.html#book">book ↗</a></div>
+ <button type="button" hidden id="dimmer" aria-label="Close rack"></button>
+ <div id="apparatus" aria-hidden="true"><pre id="engrave"></pre></div>
+ <script src="deck/machine.js"></script><script src="deck/draw.js"></script>
+ <div class="plaque" aria-hidden="true">NSC • MODEL 86</div><div class="lamp"></div>
+ <div class="screen-keys"><button id="zoom" aria-label="Toggle large screen">[ + ]</button>
+ <button data-switch="theme">mono</button><button data-switch="effects">vhs</button><button data-switch="type">vga</button></div>
+ <div class="signal" aria-hidden="true"></div>
+ <div class="monitor-label"><span>◉ &nbsp;NO SLEEP CASSETTE</span><span> / &nbsp;ARCHIVE</span><span class="progress"><i></i></span><span>PT</span> <time id="pacific-clock"></time></div>
+ <div class="tui-bar tui-top" role="banner">
   <span class="tui-mode">ARCHIVE</span>
   <span class="tui-title">NO SLEEP CASSETTE · archive</span>
-  <nav class="tui-nav" aria-label="Site navigation">
+  <div class="rack-label">N S C &nbsp; / &nbsp; SELECT</div><nav id="bays" class="tui-nav" aria-label="Site navigation">
     <a href="index.html">today</a>
-    <span class="nav-sep">·</span>
     <a href="archive.html" class="active" aria-current="page">archive</a>
-    <span class="nav-sep">·</span>
     <a href="samples.html">samples</a>
-    <span class="nav-sep">·</span>
+    <a href="chart/index.html">chart</a>
+    <a href="beat/index.html">beat</a>
     <a href="about.html">about</a>
+    <a class="nav-book" href="about.html#book">venmo / etsy</a>
   </nav>
-  <span class="tui-leds" aria-label="Status indicators" aria-hidden="true">
+  <button aria-label="Open the archive" class="tape-door" data-tapes><span>C - 6 0 &nbsp; • &nbsp; A</span><b>✛</b><b>✛</b></button>
+ <div class="meters" aria-hidden="true"><span>▮▮▮▮▮</span><br><span>▮▮▮</span></div><span class="tui-leds" aria-label="Status indicators" aria-hidden="true">
     <span class="led led-rec" title="REC">●</span>
     <span class="led led-pwr" title="PWR">●</span>
     <span class="led led-live" title="LIVE">●</span>
@@ -427,7 +443,7 @@ body.chaos-glitch .card-name {
 </div>
 
 <main class="tui-main" id="main" tabindex="0" aria-label="Archive">
-<div class="inner">
+<div class="inner"><h1 class="drip">archive</h1>
 
   <div class="section-label">ARCHIVE · PAST READINGS</div>
   <div class="tui-rule" aria-hidden="true">════════════════════════════════════════════════════════════════════════</div>
@@ -455,7 +471,7 @@ body.chaos-glitch .card-name {
 
     <section class="reading-slot" id="v-slot-single-card" aria-label="Single card">
       <div class="slot-header">
-        <span class="slot-time">7AM</span>
+
         <span class="slot-title">THE SINGLE CARD</span>
       </div>
       <div class="card-name" id="v-card-single-card" data-text="—">—</div>
@@ -466,7 +482,7 @@ body.chaos-glitch .card-name {
 
     <section class="reading-slot" id="v-slot-three-card" aria-label="Three card spread">
       <div class="slot-header">
-        <span class="slot-time">9AM</span>
+
         <span class="slot-title">THE THREE CARD SPREAD</span>
       </div>
       <div class="card-name" id="v-card-three-card" data-text="—">—</div>
@@ -477,7 +493,7 @@ body.chaos-glitch .card-name {
 
     <section class="reading-slot" id="v-slot-iching" aria-label="I Ching synthesis">
       <div class="slot-header">
-        <span class="slot-time">12PM</span>
+
         <span class="slot-title">THE SYNTHESIS</span>
       </div>
       <div class="card-name" id="v-card-iching" data-text="—">—</div>
@@ -485,13 +501,7 @@ body.chaos-glitch .card-name {
     </section>
   </div>
 
-  <section class="gfm-section" aria-label="Support maps">
-    <div class="section-label">SUPPORT THE TAPE</div>
-    <div class="gfm-wrap">
-      <div class="gfm-embed" data-url="https://www.gofundme.com/f/support-needed-for-unexpected-expenses-brn6h/widget/large?sharesheet=undefined&attribution_id=sl:dc6b46c5-de6d-4f76-bb1e-5a7cd25daabb"></div>
-    </div>
-  </section>
-  <script defer src="https://www.gofundme.com/static/js/embed.js"></script>
+  <p class="strip"><a href="https://www.gofundme.com/f/support-needed-for-unexpected-expenses-brn6h">support the tape ↗</a></p>
 
   <footer class="tui-footer" role="contentinfo">
     <a href="index.html">today</a>
@@ -504,10 +514,17 @@ body.chaos-glitch .card-name {
     <span class="sep">·</span>
     <a href="feed.xml">rss</a>
     <span class="sep">·</span>
-    <a href="https://ko-fi.com/nosleepcassette" target="_blank" rel="noopener">ko-fi</a>
+    <a href="about.html#book" target="_blank" rel="noopener">venmo / etsy</a>
   </footer>
 
 </div>
+<div class="growth" aria-hidden="true"><pre>           .::::.                  .-~~-.                       .:::.
+    _     /: .  :\    .--.       .' .: . ':         .::.       /:.  .\     _
+ .-(:)-. /.:  :. :\  /: . \     /:. .  :. .\    _  / . :\     /:  .  :\ .-(:)-.
+(_______)\________/ (______)   (____________)  (:) \____/    (________)(_______)
+   ) (      |  |      ) (         \|   |/       |   ) (         |  |      ) (
+.,.| |....,.)  (..::..| |...::...,.|   |.,..::..|.,.| |..::..,..)  (...::.| |.,.</pre></div>
+ <footer class="credit"><a href="deck/CREDITS.txt">type credits</a> &nbsp; / &nbsp; NO SLEEP CASSETTE</footer>
 </main>
 
 <div class="tui-bar tui-bottom" role="status" aria-label="Status bar">
@@ -548,7 +565,7 @@ body.chaos-glitch .card-name {
   <div class="help-row"><span class="key">:fx crt</span><span class="help-desc">CRT (default)</span></div>
   <div class="help-row"><span class="key">:fx vhs</span><span class="help-desc">VHS + noise</span></div>
   <div class="help-row"><span class="key">:fx chaos</span><span class="help-desc">maximum damage</span></div>
-  <div class="help-row"><span class="key">:kofi</span><span class="help-desc">support the work</span></div>
+  <div class="help-row"><span class="key">:book</span><span class="help-desc">venmo / etsy</span></div>
   <div class="help-close" id="help-close" tabindex="0" role="button" aria-label="Close help">[ close ]</div>
 </div>
 
@@ -602,107 +619,27 @@ body.chaos-glitch .card-name {
   }
 
   setInterval(function () {
+    if (!window.deckControls?.motion()) return;
     frame = (frame + 1) % 4;
     var sr = $('status-reel'); if (sr) sr.textContent = STATUS_FRAMES[frame];
   }, 175);
 
   // ── THEME ────────────────────────────────────────────────────────────────
-  var savedTheme = localStorage.getItem('nsc-theme') || 'amber';
+  var savedTheme = window.nscStore.getItem('nsc-theme') || 'amber';
   document.documentElement.setAttribute('data-theme', savedTheme);
   refreshBannerForTheme(savedTheme);
 
   function setTheme(t) {
-    var valid = ['amber','green','trans','lesbian'];
+    var valid = ['mono','amber','green','trans','lesbian'];
     if (valid.indexOf(t) === -1) return;
-    localStorage.setItem('nsc-theme', t);
+    window.nscStore.setItem('nsc-theme', t);
     document.documentElement.setAttribute('data-theme', t);
     refreshBannerForTheme(t);
   }
 
   // ── NOISE CANVAS ─────────────────────────────────────────────────────────────
-  var noiseCanvas = $('noise-canvas');
-  var noiseCtx = noiseCanvas ? noiseCanvas.getContext('2d') : null;
-  var noiseAnimId = null;
+  function applyFx(n) { window.deckControls?.fx(n); }
 
-  function resizeNoise() {
-    if (!noiseCanvas) return;
-    noiseCanvas.width = window.innerWidth;
-    noiseCanvas.height = window.innerHeight;
-  }
-
-  function drawNoise(intensity) {
-    var w;
-    var h;
-    var imgData;
-    var buf;
-    var i;
-    var v;
-    if (!noiseCtx || !noiseCanvas) return;
-    w = noiseCanvas.width;
-    h = noiseCanvas.height;
-    imgData = noiseCtx.createImageData(w, h);
-    buf = imgData.data;
-    for (i = 0; i < buf.length; i += 4) {
-      v = Math.random() < intensity ? (Math.random() * 255 | 0) : 0;
-      buf[i] = buf[i+1] = buf[i+2] = v;
-      buf[i+3] = v > 0 ? 180 : 0;
-    }
-    noiseCtx.putImageData(imgData, 0, 0);
-  }
-
-  var noiseLoop = null;
-  function startNoise(intensity) {
-    if (!noiseCanvas) return;
-    resizeNoise();
-    if (noiseLoop) clearInterval(noiseLoop);
-    noiseCanvas.style.opacity = '1';
-    noiseLoop = setInterval(function() { drawNoise(intensity); }, 80);
-  }
-  function stopNoise() {
-    if (noiseLoop) { clearInterval(noiseLoop); noiseLoop = null; }
-    if (noiseCanvas) noiseCanvas.style.opacity = '0';
-  }
-
-  window.addEventListener('resize', function() {
-    if (noiseLoop) resizeNoise();
-  });
-
-  // ── CHAOS GLITCH ─────────────────────────────────────────────────────────────
-  var chaosInterval = null;
-
-  function startChaosGlitches() {
-    if (chaosInterval) return;
-    chaosInterval = setInterval(function() {
-      if (parseInt(localStorage.getItem('nsc-fx'), 10) !== 4) { stopChaosGlitches(); return; }
-      document.body.classList.add('chaos-glitch');
-      setTimeout(function() { document.body.classList.remove('chaos-glitch'); }, 150 + Math.random() * 200);
-    }, 5000 + Math.random() * 10000);
-  }
-
-  function stopChaosGlitches() {
-    if (chaosInterval) { clearInterval(chaosInterval); chaosInterval = null; }
-    document.body.classList.remove('chaos-glitch');
-  }
-
-  // ── FX APPLY ─────────────────────────────────────────────────────────────────
-  var FX_NAMES = ['off','subtle','crt','vhs','chaos'];
-  var FX_NOISE = [0, 0, 0, 0.012, 0.028];
-
-  function applyFx(level) {
-    level = Math.max(0, Math.min(4, parseInt(level, 10) || 0));
-    localStorage.setItem('nsc-fx', level);
-    document.documentElement.setAttribute('data-fx', level);
-    if (level >= 3) {
-      startNoise(FX_NOISE[level]);
-    } else {
-      stopNoise();
-    }
-    if (level === 4) startChaosGlitches(); else stopChaosGlitches();
-  }
-
-  var savedFx = parseInt(localStorage.getItem('nsc-fx'), 10);
-  if (isNaN(savedFx)) savedFx = 2;
-  applyFx(savedFx);
 
   function inlineFormat(text) {
     text = text.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
@@ -855,6 +792,7 @@ body.chaos-glitch .card-name {
   }
 
   // Load manifest
+  var labels = {}, currentDate;
   fetch('./readings/index.json')
     .then(function(r) { return r.ok ? r.json() : null; })
     .then(function(manifest) {
@@ -862,7 +800,8 @@ body.chaos-glitch .card-name {
         if (statusEl) statusEl.textContent = 'no archived readings found';
         return;
       }
-      var dates = Object.keys(manifest.dates).sort(function(a, b) { return b > a ? 1 : -1; });
+      labels = manifest.dates;
+      var dates = Object.keys(labels).sort(function(a, b) { return b > a ? 1 : -1; });
       dates.forEach(function(date) {
         var d = manifest.dates[date];
         var cards = [];
@@ -901,6 +840,8 @@ body.chaos-glitch .card-name {
   ];
 
   function openDate(date) {
+    currentDate = date;
+    document.documentElement.dataset.day = date;
     if (listView) listView.style.display = 'none';
     if (viewer) viewer.classList.add('open');
     if (viewerDate) viewerDate.textContent = formatDateDisplay(date);
@@ -917,11 +858,13 @@ body.chaos-glitch .card-name {
         .then(function(r) { if (r.ok) return r.text(); throw new Error(''); })
         .then(function(md) {
           if (!md || md.trim().length < 10) throw new Error('');
-          var cn = extractCardName(md, slot.key);
+          if (date !== currentDate) return;
+          var cn = (labels[date] || {})[slot.key] || extractCardName(md, slot.key);
           if (cardEl) { cardEl.textContent = cn || '—'; cardEl.setAttribute('data-text', cn || '—'); }
           if (bodyEl) bodyEl.innerHTML = mdToHtml(md);
         })
         .catch(function() {
+          if (date !== currentDate) return;
           if (cardEl) { cardEl.textContent = '—'; cardEl.setAttribute('data-text', '—'); }
           if (bodyEl) bodyEl.innerHTML = '<p class="slot-missing">reading not available for this date</p>';
         });
@@ -929,6 +872,7 @@ body.chaos-glitch .card-name {
   }
 
   function closeViewer() {
+    delete document.documentElement.dataset.day;
     if (viewer) viewer.classList.remove('open');
     if (listView) listView.style.display = '';
     history.pushState(null, '', window.location.pathname);
@@ -964,6 +908,12 @@ body.chaos-glitch .card-name {
     next = allEntries[idx + dir];
     if (next) openDate(next.date);
   }
+
+  // Tape keys. From the list, rewind opens the newest day.
+  window.nscDay = function(by) {
+    if (document.documentElement.dataset.day) navigateDate(-by);
+    else if (by < 0 && allEntries[0]) openDate(allEntries[0].date);
+  };
 
   if (viewerBack) {
     viewerBack.addEventListener('click', closeViewer);
@@ -1007,7 +957,7 @@ body.chaos-glitch .card-name {
     if (cmd === 'archive') { window.location.href = 'archive.html'; return; }
     if (cmd === 'samples') { window.location.href = 'samples.html'; return; }
     if (cmd === 'about')   { window.location.href = 'about.html'; return; }
-    if (cmd === 'kofi')    { window.open('https://ko-fi.com/nosleepcassette', '_blank'); return; }
+    if (cmd === 'book')    { window.location.href = 'about.html#book'; return; }
     if (cmd === 'help') { if (helpPanel) helpPanel.hidden = false; }
     else if (cmd === 'q') { closeViewer(); }
     else if (cmd.indexOf('theme ') === 0) { setTheme(cmd.slice(6).trim()); }
@@ -1081,14 +1031,14 @@ body.chaos-glitch .card-name {
       case 'G': e.preventDefault(); if (main) main.scrollTo({ top: main.scrollHeight, behavior: 'smooth' }); break;
       case 't':
         e.preventDefault();
-        var THEMES = ['amber','green','trans','lesbian'];
-        var cur = localStorage.getItem('nsc-theme') || 'amber';
+        var THEMES = ['mono','amber','green','trans','lesbian'];
+        var cur = window.nscStore.getItem('nsc-theme') || 'amber';
         var idx = THEMES.indexOf(cur);
         setTheme(THEMES[(idx + 1) % THEMES.length]);
         break;
       case 'e':
         e.preventDefault();
-        var curFx = parseInt(localStorage.getItem('nsc-fx'), 10);
+        var curFx = parseInt(window.nscStore.getItem('nsc-fx'), 10);
         if (isNaN(curFx)) curFx = 2;
         applyFx((curFx + 1) % 5);
         break;
@@ -1110,5 +1060,11 @@ body.chaos-glitch .card-name {
   if (main) main.focus();
 }());
 </script>
-</body>
+<div class="transport" aria-label="Display controls">
+ <button type="button" title="Previous" aria-label="Previous" id="back">◀◀</button>
+ <button type="button" title="Stop effects" aria-label="Stop effects" id="stop">■</button>
+ <button type="button" title="Play effects" aria-label="Play effects" id="play">▶</button>
+ <button type="button" title="Next" aria-label="Next" id="forward">▶▶</button>
+ <button type="button" title="Archive" aria-label="Archive" data-tapes>▲</button></div>
+ </body>
 </html>

@@ -74,4 +74,4 @@ so, take a deep breath, get organized, and trust that the help is on its way.
 you got this. 
 *a little at a time*.
 *a step at a time*.
-*august 10, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 10, 2026 · archived at cassette.help*

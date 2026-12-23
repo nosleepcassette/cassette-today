@@ -299,4 +299,4 @@ So here's what this means practically: there's something you've been cooking tha
 
 The Wanderer is waiting. But you can't travel until you eat.
 
-*june 29, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*june 29, 2026 · archived at cassette.help*

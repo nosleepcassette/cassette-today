@@ -199,4 +199,4 @@ choose one modest repair today. name a preference without making it an accusatio
 
 ---
 
-*october 17, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 17, 2026 · archived at cassette.help*

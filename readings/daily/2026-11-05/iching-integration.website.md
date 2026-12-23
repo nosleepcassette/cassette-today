@@ -54,4 +54,4 @@ A little beauty is allowed even when things are difficult. It does not need to j
 
 ---
 
-*2026-11-05 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-05 -- archived at cassette.help*

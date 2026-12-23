@@ -273,4 +273,4 @@ The tarot cards complicate and add nuance to the hexagram's message, highlightin
 
 Practically, this means carrying a sense of humility and openness into our day, trusting in the natural unfolding of events, and being willing to slow down and pay attention to the complex web of relationships and energies at play. It means recognizing that true strength lies in subtlety and balance, and that our actions and decisions should be guided by a sense of receptivity and responsiveness to the needs of the moment.
 
-*august 10, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 10, 2026 · archived at cassette.help*

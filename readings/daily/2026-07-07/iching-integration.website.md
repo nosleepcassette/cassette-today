@@ -280,4 +280,4 @@ Together, these layers speak to a profound journey of illumination. The I Ching 
 What this means for you, right now, is to treat your inner light as a precious resource. Don’t let it be a sudden flame that dies down, like Line 4 warns. Instead, tend to it. Nurture the "cow" — the simple, sustaining elements of your life that provide comfort and stability. Lean into the emotional releases Line 5 describes; sometimes, a good cry is exactly what clears the vision. Your task is to consciously choose what you cling to, to align yourself with sources of genuine clarity and warmth. It’s about being a lighthouse, not just seeing one. Build your inner home, make it a place where your light can shine consistently.
 
 ---
-*july 7, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 7, 2026 · archived at cassette.help*

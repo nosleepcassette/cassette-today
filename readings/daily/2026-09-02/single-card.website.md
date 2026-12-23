@@ -81,4 +81,4 @@ then you have jupiter in leo, shining a spotlight on your heart — your actual,
 and with venus in libra, the compassion of strength gets a beautiful, balancing touch. you’re not just strong, you’re also seeking harmony. this means your resilience is tied to your ability to maintain equilibrium in your connections, to approach conflicts with grace, and to understand that true power often lies in finding common ground. it’s about demonstrating your inner resolve in a way that creates peace, rather than disrupting it. your power here is in your ability to be both firm and fair, courageous and kind, all at once.
 
 ---
-*september 2, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 2, 2026 · archived at cassette.help*

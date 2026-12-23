@@ -283,4 +283,4 @@ looking to the future, you see the page of swords — curious, direct, ready to 
 together, the tarot and the i ching are showing you that true duration isn't about being stubborn or unchanging, but about cultivating a deep, intuitive core. you’re being asked to commit to what truly resonates, especially in your connections and partnerships (two of cups). the past might have seen some missteps or hesitations (fool reversed), but now is the time to listen to your inner guide (high priestess). that internal wisdom will tell you when to push, when to pause, and when a particular "field" isn't yielding fruit. it will lead you to a future of clear communication and steady, deliberate growth (page of swords, growing upward). it’s a quiet strength that builds over time, a steady push that transforms maintenance into ascent. trust the rhythm of your own heart. the long game is the only game worth playing.
 
 ---
-*august 18, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 18, 2026 · archived at cassette.help*

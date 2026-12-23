@@ -57,4 +57,4 @@ Today's ask: stop waiting for the decisive moment. The advance has already start
 
 ---
 
-*may 1, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 1, 2026 · archived at cassette.help*

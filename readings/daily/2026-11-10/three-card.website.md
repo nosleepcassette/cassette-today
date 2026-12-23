@@ -207,4 +207,4 @@ the two of cups says the payoff is real. something is on the other side of the s
 so the thread is: stop keeping every door open, because the one that matters is being closed by your own indecision. choose the frame, build it honestly, let it hold weight. then notice who's standing on the other side of it -- because the emperor on his own will keep you in a very well-organized solitude.
 
 ---
-*2026-11-10 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-10 -- archived at cassette.help*

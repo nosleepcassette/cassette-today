@@ -61,4 +61,4 @@ the tower sees for miles and gets seen for miles. both are true at once, so choo
 
 ---
 
-*october 11, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 11, 2026 · archived at cassette.help*

@@ -192,4 +192,4 @@ and yet.
 you're tired. 
 you're wary. 
 you're still standing. 
-*august 4, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*august 4, 2026 · archived at cassette.help*

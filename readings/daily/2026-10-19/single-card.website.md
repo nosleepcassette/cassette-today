@@ -75,4 +75,4 @@ and keep the ordinary care embarrassingly ordinary. eat lunch. answer the necess
 
 ---
 
-*october 19, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 19, 2026 · archived at cassette.help*

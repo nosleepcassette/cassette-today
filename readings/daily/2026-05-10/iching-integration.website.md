@@ -31,4 +31,4 @@ the tarot shows you the surface weather. the iching shows you the geological fau
 
 ---
 
-*may 10, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*may 10, 2026 · archived at cassette.help*

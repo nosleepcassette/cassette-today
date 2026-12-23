@@ -193,4 +193,4 @@ the past, with its lovers reversed, set the stage for this moment of reckoning. 
 but here’s the rub: that future hanged man reversed is a warning. after such a profound awakening, there’s a real risk of getting stuck in the very process of letting go. you’ve reviewed the past, you’ve heard the call, but if you don’t actually *act* on that insight — if you refuse to surrender the old ways of thinking or being — that moment of clarity will simply become a stagnant pool. the call to transform is clear, but the power to move forward, to truly embrace that rebirth, rests entirely on your willingness to shift your perspective. this isn't about grand gestures; it's about the quiet, radical act of letting go of what you thought you knew.
 
 ---
-*september 6, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 6, 2026 · archived at cassette.help*

@@ -271,4 +271,4 @@ The tarot and the I Ching see the same situation from different angles, both poi
 
 Practically, this means that the person reading this should approach their day with a mindset of steady, persistent effort, balancing between the need for progress and the importance of depth and stability. The action to carry into the day is one of mindful, gradual movement towards goals, with an emphasis on perseverance, self-reflection, and the cultivation of inner strength and tolerance. This posture is not about rapid advancement but about laying the groundwork for supreme success, understanding that true approach is not a momentary act but a process that unfolds over time.
 
-*july 9, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 9, 2026 · archived at cassette.help*

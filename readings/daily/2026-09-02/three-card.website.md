@@ -196,4 +196,4 @@ the underlying strength in this reading speaks profoundly to your capacity for b
 
 ---
 
-*september 2, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*september 2, 2026 · archived at cassette.help*

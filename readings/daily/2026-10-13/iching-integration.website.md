@@ -66,4 +66,4 @@ read the ten of swords reversed as recovery available to work toward, not a guar
 
 ---
 
-*october 13, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*october 13, 2026 · archived at cassette.help*

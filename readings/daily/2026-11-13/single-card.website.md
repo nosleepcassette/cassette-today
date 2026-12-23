@@ -79,4 +79,4 @@ the practical ask is small: one thing today where you loosen the grip just enoug
 then let that be enough. the four of pentacles is not asking you to become careless. it's asking you to become discerning about what actually needs to be held.
 
 ---
-*2026-11-13 -- archived at cassette.help -- book a reading at ko-fi.com/nosleepcassette*
+*2026-11-13 -- archived at cassette.help*

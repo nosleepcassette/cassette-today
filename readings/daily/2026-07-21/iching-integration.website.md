@@ -271,4 +271,4 @@ The tarot and the I Ching see the same situation from different angles, confirmi
 
 Practically, this means that the posture to carry into the day is one of gentle openness and a willingness to let go. It's about embracing change not as a force to be feared, but as a natural part of growth and transformation. The action, or non-action, is to approach this change with the perseverance and clarity suggested by the hexagram, allowing the dispersal of stagnant energies to bring about a new state of being. This is not a call to drastic action, but to a mindful and gentle engagement with the currents of change that are already in motion.
 
-*july 21, 2026 · archived at cassette.help · book a reading at ko-fi.com/nosleepcassette*
+*july 21, 2026 · archived at cassette.help*
