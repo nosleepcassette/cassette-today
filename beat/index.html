@@ -4,7 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#05070a">
-<title>NO SLEEP CASSETTE · natal beat</title><script>
+<title>NO SLEEP CASSETTE · natal beat</title>
+<meta property="og:title" content="natal beat">
+<meta property="og:description" content="Your birth chart, played as a drum loop.">
+<meta property="og:url" content="https://cassette.help/beat/">
+<meta property="og:image" content="https://cassette.help/beat/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script>
  window.nscStore = {getItem(k){try{return localStorage.getItem(k)}catch{return null}},setItem(k,v){try{localStorage.setItem(k,v)}catch{}}};
  </script>
 <meta name="description" content="Turn a natal chart into a beat. The zodiac wheel is one bar; every planet is a drum. Runs entirely in your browser.">
@@ -50,7 +56,14 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none}
 .err{color:#ff6b4a;font-size:17px;min-height:1.4em}
 .result{display:none}
 .top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:start;margin-top:.6rem}
-@media(max-width:820px){.top{grid-template-columns:1fr}}
+/* minmax(0,…): without it the long log lines stretch the wheel off a phone screen */
+@media(max-width:920px){.top{grid-template-columns:minmax(0,1fr)}}
+.top>*{min-width:0}
+#result{margin-top:32px} /* keeps the form button from peeking in above the heading */
+#wh text{font-family:var(--font,monospace)}
+.trace{stroke:var(--side);stroke-opacity:.38;fill:none}
+.trace.sharp{stroke:var(--accent)}
+.pad{fill:var(--bg);stroke:var(--fg);stroke-width:2}
 .wheel{position:relative;aspect-ratio:1;width:100%;max-width:540px;margin:0 auto}
 .wheel svg{position:absolute;inset:0;width:100%;height:100%}
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:10px}
@@ -135,10 +148,10 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none}
     <div class="top">
       <div>
         <div class="tabs" id="tabs"></div>
+        <div class="row"><button class="btn" id="beat-play" type="button" disabled>PLAY</button><div class="meta" id="meta"></div></div>
         <div class="wheel"><svg id="wh" viewBox="0 0 500 500" role="img" aria-label="Your chart wheel with a playhead"></svg></div>
       </div>
       <div>
-        <div class="row"><button class="btn" id="play" type="button" disabled>PLAY</button><div class="meta" id="meta"></div></div>
         <div class="log" id="log" style="margin-top:10px"></div>
         <div class="prog"><span id="prog"></span></div>
         <p class="meta" id="barinfo"></p>

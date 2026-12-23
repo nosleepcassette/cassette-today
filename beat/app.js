@@ -53,14 +53,14 @@ function tabs() {
 function show(s) {
   const wasPlaying = !!src; stop(); sty = s; tabs(); D = COMPS[s]; drawWheel(); hand(0);
   const ready = !!AUD[s];
-  for (const id of ["play", "dlwav"]) $(id).disabled = !ready;
+  for (const id of ["beat-play", "dlwav"]) $(id).disabled = !ready;
   $("dlmid").disabled = $("dljson").disabled = false;
   $("meta").innerHTML = metaHtml(ready ? `${AUD[s].sec.toFixed(0)} s loop` : `<span class="busy">rendering…</span>`);
   // before playback the log lists bar 1, so the box is never empty
   $("log").innerHTML = D.events.filter(e => e.bar === 0 && e.voice !== "hat" && e.voice !== "cusp").slice(0, 14)
     .map(e => `<div class="idle"><i style="color:${VC[e.voice] || "#e9feff"}">${esc(e.voice)}</i>${esc(e.why)}</div>`).join("");
   $("barinfo").textContent = "bar 1 of 8, before you press play";
-  scoreTables();
+  scoreTables(); deckState();
   if (ready && wasPlaying) play();
 }
 $("tabs").addEventListener("click", e => { const b = e.target.closest("[data-s]"); if (b) show(b.dataset.s); });
@@ -97,8 +97,12 @@ function drawWheel() {
     s += `<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="var(--border)"/><text x="${tx}" y="${ty + 6}" fill="${ELC[i % 4]}" font-size="20" text-anchor="middle" font-family="VT323">${NB.SIGNS[i]}</text>`; }
   for (let k = 0; k < 4; k++) { const [x, y] = xy(o + k * 90, .8), [x0, y0] = xy(o + k * 90, .12); s += `<line x1="${x0}" y1="${y0}" x2="${x}" y2="${y}" stroke="var(--border)" stroke-dasharray="3 5"/>`; }
   const [bx, by] = xy(o, 1.05); s += `<text x="${bx}" y="${by + 7}" fill="var(--accent)" font-size="26" font-family="VT323" text-anchor="middle">1</text>`;
-  for (const [p, ab] of Object.entries(PL)) { const lon = AN.P[p], [x, y] = xy(lon, .8), [lx, ly] = xy(lon, .73);
-    s += `<circle cx="${x}" cy="${y}" r="4" fill="#e9feff"/><text x="${lx}" y="${ly + 5}" fill="#e9feff" fill-opacity=".75" font-size="15" text-anchor="middle" font-family="VT323">${ab}</text>`; }
+  // aspects are wires between the planets (like the NSC sigil); each one lights when its drum hits
+  AN.aspects.slice(0, 10).forEach(a => { if (AN.P[a.a] == null || AN.P[a.b] == null || a.n === 1) return;
+    const [x1, y1] = xy(AN.P[a.a], .8), [x2, y2] = xy(AN.P[a.b], .8);
+    s += `<line class="trace${a.n === 2 || a.n === 4 ? " sharp" : ""}" data-tag="${esc(`${a.a} ${a.name} ${a.b} (`)}" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"${a.n >= 5 ? ' stroke-dasharray="6 5"' : ""}/>`; });
+  for (const [p, ab] of Object.entries(PL)) { const lon = AN.P[p], [x, y] = xy(lon, .8), [lx, ly] = xy(lon, .7);
+    s += `<circle class="pad" cx="${x}" cy="${y}" r="7"/><circle cx="${x}" cy="${y}" r="2.5" fill="var(--fg)"/><text x="${lx}" y="${ly + 5}" fill="#e9feff" fill-opacity=".75" font-size="15" text-anchor="middle" font-family="VT323">${ab}</text>`; }
   s += `<g id="fx"></g><line id="hand" x1="${C}" y1="${C}" x2="${C}" y2="${C}" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/><circle cx="${C}" cy="${C}" r="5" fill="var(--accent)"/>`;
   $("wh").innerHTML = s;
 }
@@ -112,10 +116,10 @@ function play() {
   const buf = actx.createBuffer(2, a.L.length, NB.SR); buf.copyToChannel(a.L, 0); buf.copyToChannel(a.R, 1);
   const bar = 240 / D.bpm; loopLen = bar * D.phrase.length * Math.max(1, Math.ceil(42 / (bar * D.phrase.length)));
   src = actx.createBufferSource(); src.buffer = buf; src.loop = true; src.loopStart = 0; src.loopEnd = loopLen;
-  src.connect(actx.destination); t0 = actx.currentTime + .05; src.start(t0); last = -1; $("play").textContent = "STOP";
+  src.connect(actx.destination); t0 = actx.currentTime + .05; src.start(t0); last = -1; $("beat-play").textContent = "STOP"; deckState();
 }
-function stop() { if (src) { try { src.stop(); } catch (e) {} src = null; } $("play").textContent = "PLAY"; }
-$("play").addEventListener("click", () => src ? stop() : play());
+function stop() { if (src) { try { src.stop(); } catch (e) {} src = null; } $("beat-play").textContent = "PLAY"; deckState(); }
+$("beat-play").addEventListener("click", () => src ? stop() : play());
 function tick() {
   if (D && AN) {
     const bar = 240 / D.bpm, n = D.phrase.length;
@@ -126,7 +130,7 @@ function tick() {
         if (pos < last) last = pos - 1;
         const o = Math.floor(AN.asc / 30) * 30;
         for (const e of D.events) { if (e.bar !== bi || e.voice === "cusp") continue; const p = b * 1e3 + e.t * 999;
-          if (p > last && p <= pos) { flashes.push({ lon: o + e.t * 360, v: e.voice, a: e.vel, born: performance.now() });
+          if (p > last && p <= pos) { flashes.push({ lon: o + e.t * 360, v: e.voice, why: e.why, a: e.vel, born: performance.now() });
             if (e.voice !== "hat") { const d = document.createElement("div"); d.innerHTML = `<i style="color:${VC[e.voice] || "#e9feff"}">${esc(e.voice)}</i>${esc(e.why)}`;
               $("log").prepend(d); while ($("log").children.length > 14) $("log").lastChild.remove(); } } }
         last = pos;
@@ -134,12 +138,49 @@ function tick() {
       }
     }
     const now = performance.now(); flashes = flashes.filter(f => now - f.born < 500);
+    for (const w of document.querySelectorAll(".trace")) {
+      const k = Math.max(0, ...flashes.filter(f => f.why.startsWith(w.dataset.tag)).map(f => 1 - (now - f.born) / 500));
+      w.style.strokeOpacity = .38 + .62 * k; w.style.strokeWidth = 1 + 3 * k;
+    }
+    deckMotion(now);
     const fx = $("fx"); if (fx) fx.innerHTML = flashes.map(f => { const [x, y] = xy(f.lon, RING[f.v] || .6), k = 1 - (now - f.born) / 500;
       return `<circle cx="${x}" cy="${y}" r="${4 + 10 * f.a * k}" fill="${VC[f.v] || "#e9feff"}" opacity="${(.25 + .75 * f.a) * k}"/>`; }).join("");
   }
   requestAnimationFrame(tick);
 }
 requestAnimationFrame(tick);
+
+/* ---------- the NSC-86 plays the beat ----------
+   Once there's a chart, the deck's own keys work it: play, stop, and prev/next change the sound.
+   The tape is labelled with the chart, a reel turns once a bar and the meters follow the drums.
+   This only overrides the deck on this page; ../deck/deck.js itself isn't changed. */
+const deck = { keys: {}, reels: [], meters: [] };
+addEventListener("DOMContentLoaded", () => {                     // deck.js is deferred, so its handlers exist by now
+  for (const id of ["back", "stop", "play", "forward"]) deck.keys[id] = $(id);
+  deck.reels = [...document.querySelectorAll(".tape-door b")]; deck.meters = [...document.querySelectorAll(".meters span")];
+  deck.label = document.querySelector(".tape-door span");
+});
+function deckTake() {
+  const k = deck.keys; if (!k.play || deck.on) return; deck.on = true;
+  if (window.NSC) NSC.reels = false;                             // the reels follow the beat now, not the idle timer
+  const step = by => show(STY[(STY.indexOf(sty) + by + 3) % 3]);
+  const set = (b, name, fn) => { b.title = name; b.setAttribute("aria-label", name); b.onclick = fn; };
+  set(k.play, "Play the beat", () => src || play()); set(k.stop, "Stop the beat", stop);
+  set(k.back, "Previous sound", () => step(-1)); set(k.forward, "Next sound", () => step(1));
+}
+function deckState() {
+  if (!D) return; deckTake();
+  if (deck.label) deck.label.textContent = `${NB.SIGNS[AN.rising].toUpperCase()} \u00a0•\u00a0 ${Math.round(D.bpm)}`;
+  if (deck.keys.play) deck.keys.play.setAttribute("aria-pressed", !!src);
+}
+function deckMotion(now) {
+  if (!src || !(window.deckControls ? deckControls.motion() : true)) return;
+  const turn = Math.max(0, actx.currentTime - t0) / (240 / D.bpm) * 360;
+  deck.reels.forEach(r => r.style.transform = `rotate(${Math.round(turn / 22.5) * 22.5}deg)`);
+  const low = /^(kick|kick2|sub|bass|tom)$/;                     // top meter: low drums, bottom meter: the rest
+  deck.meters.forEach((m, i) => { const v = Math.max(0, ...flashes.filter(f => low.test(f.v) === (i === 0)).map(f => f.a * (1 - (now - f.born) / 500)));
+    m.textContent = "▮".repeat(1 + Math.round(v * 4)); });
+}
 
 /* ---------- downloads + share ---------- */
 const fname = ext => `natal-beat-${(CH.name || "you").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "you"}-${sty}.${ext}`;
