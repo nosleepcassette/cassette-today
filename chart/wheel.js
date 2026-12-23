@@ -105,19 +105,24 @@ function svg(ch, o = {}) {
 
   // planets: relax crowded glyphs apart (9 degrees minimum), leader line back to the true spot
   const names = BODY.map(b => b[0]), disp = Object.fromEntries(names.map(n => [n, ch.P[n]]));
-  for (let it = 0; it < 60; it++) {
+  const GAP = 10;
+  for (let it = 0; it < 200; it++) {
     let moved = false; const ord = [...names].sort((a, b) => norm(disp[a]) - norm(disp[b]));
     for (let i = 0; i < ord.length; i++) { const a = ord[i], b = ord[(i + 1) % ord.length], gap = norm(disp[b] - disp[a]);
-      if (gap < 9) { const push = (9 - gap) / 2 + .01; disp[a] -= push; disp[b] += push; moved = true; } }
+      if (gap < GAP) { const push = (GAP - gap) / 2 + .01; disp[a] -= push; disp[b] += push; moved = true; } }
     if (!moved) break;
   }
   for (const [n, g] of BODY) {
     const l = ch.P[n], [d, m] = dm(l);
     ln(l, R_ZOD, l, R_ZOD - 14, `stroke="${C.text}" stroke-width="2"`);
     ln(l, R_ZOD - 14, disp[n], R_PL + 11, `stroke="${C.minor}" stroke-opacity=".8" stroke-width=".6"`);
-    // glyph, then degrees and minutes stacked toward the centre, so labels stay as narrow as the glyph
-    const [gx, gy] = pt(disp[n], R_PL), [dx, dy] = pt(disp[n], R_DEG + 8), [mx, my] = pt(disp[n], R_DEG - 12);
-    add(`<text x="${f(gx)}" y="${f(gy)}" class="g pg">${g}${VS}</text>`);
+    // glyph, then degrees and minutes stacked toward the centre, so labels stay as narrow as the glyph.
+    // text is wider than it is tall, so near the horizon the three spread further apart
+    const side = Math.abs(pt(disp[n], 1)[0]);
+    const [gx, gy] = pt(disp[n], R_PL + 8 * side), [dx, dy] = pt(disp[n], R_DEG + 8 + 8 * side), [mx, my] = pt(disp[n], R_DEG - 12 + side);
+    // NSC Astro has no Sun, and browsers place a borrowed one differently, so it's drawn
+    if (n === "Sun") add(`<circle cx="${f(gx)}" cy="${f(gy)}" r="10" fill="${C.halo}"/><circle cx="${f(gx)}" cy="${f(gy)}" r="7.6" fill="none" stroke="${C.text}" stroke-width="1.7"/><circle cx="${f(gx)}" cy="${f(gy)}" r="1.5" fill="${C.text}"/>`);
+    else add(`<text x="${f(gx)}" y="${f(gy)}" class="g pg">${g}${VS}</text>`);
     add(`<text x="${f(dx)}" y="${f(dy)}" class="pd">${d}°</text>`);
     add(`<text x="${f(mx)}" y="${f(my)}" class="pm">${String(m).padStart(2, "0")}'${ch.R && ch.R[n] ? `<tspan class="g rx">℞</tspan>` : ""}</text>`);
   }
