@@ -24,25 +24,35 @@ Relating: Hexagram 42 - Increasing 益
 ───────────────
 ```
 
-wind blows right across the surface of the open water and moves it without touching it with hands. notice how the two solid lines at the bottom and the two solid lines at the top sandwich the weak broken lines in the middle, like a heavy wooden box holding something delicate inside. it means truth has to be hard on the outside and soft on the inside if it’s going to hold together at all.
+two solid lines on the bottom, two solid lines on the top, and in the middle a gap of two broken ones. it’s a hexagram with a hollow centre, and that turns out to be the point of it. the old idea is that you can’t be reached if you’re full, so the truth needs an empty space to get in and out through.
 
-the old text talks about pigs and fishes because they are the hardest things to reason with, and if you can reach them, you can reach anybody. when you are dealing with someone who is completely thick or stubborn, you cannot just yell louder because they only hear noise. you have to drop your own armor so completely that they stop fighting you by accident, which is a very annoying way to win an argument because it requires you to be honest first.
+wind blows over a lake. you can’t see the wind at all, you only know it’s there because the water moves, and that’s the kind of influence this hexagram is about. nobody gets argued into anything here. somebody means what they say, and it shows up on the surface of someone else.
 
-the changing line talks about a crane calling in the shade where nobody can see it, and its young hearing the call and answering back from somewhere else. you do not need to stand on a hill and wave your arms to find your people today because the right ones are already tuned to your frequency. maybe it is an email you send into the void that actually lands with the exact person who gets it.
+then the judgment says "pigs and fishes," which is my favourite opening in the whole book. the commentary explains that pigs and fish are the hardest creatures there are to get through to. if what you’re saying is true enough to reach a fish, it’ll work on your landlord. and the way in is a bit humbling, because you start by putting down your own opinion of the fish. you let the other person make an impression on you first, before you’ve got your speech ready.
 
-this changes into Hexagram 42, increasing, where wind moves over thunder to make everything grow faster. the sincerity you manage to scrape together this morning turns into actual momentum by the time the afternoon rolls around. it is the difference between sitting quietly in a room and finally watching the door swing open because the wind caught it just right.
+the second line is the one that’s changing. "a crane calling in the shade. its young answers it. i have a good goblet. i will share it with you." the crane isn’t up on a hill making an announcement. it’s off in the shade somewhere, out of sight, and it makes its own ordinary noise, and the ones who know that noise answer back. so whoever you’re hoping will hear you probably doesn’t need it louder. they need it to sound like you.
+
+when that line moves, the whole thing becomes Hexagram 42, Increasing, wind over thunder. now the judgment is all go, it furthers one to undertake something, it furthers one to cross the great water. what i like is the order. you say the true thing quietly first, and the big crossing comes after, with company.
+
+i should say where this falls down. some people are very sincere and completely wrong, and meaning it with your whole chest has never made a bad idea better. sincerity gets you heard. it doesn’t get you out of checking.
 
 ## the sky
 
-moon conjunction mercury in sagittarius means your feelings and your mouth are strapped to the same rocket ship today. when you talk, you are basically broadcasting your emotional weather report to the whole room without meaning to, so maybe keep a hand on the throttle if you are answering messages you have rewritten four times.
+the moon at 2°28' sagittarius and mercury at 2°14' sagittarius are sitting practically on top of each other. the moon is what you feel and mercury is what you say, so for a few hours the distance between the two is about as short as it gets. that’s the crane exactly, a feeling and the sound of it arriving together.
 
-moon opposition uranus brings a sudden jolt that makes you want to throw your current plan out the window just to see what happens when it hits the ground. it is a great aspect for breaking a stupid habit, but a terrible one for quitting your job because you hate the chair you are sitting in.
+uranus is opposite both of them, though, and uranus likes a surprise. something true could come out of your mouth today before you’ve decided to say it. if it does, i wouldn’t rush to take it back.
 
 ## synthesis
 
-earlier today the Wheel of Fortune was spinning upside down, which means the luck you were waiting for decided to take a lunch break and leave you holding the steering wheel. that ties straight into the devil and the Page of Pentacles and the High Priestess sitting in a row, showing you chained to a routine you could easily step out of if you just looked down at your ankles. the page is staring at a single coin like it holds the secrets of the universe while the High Priestess guards a scroll behind a veil that nobody locked.
+the cards today started with a Wheel of Fortune turned over, so the luck is stalled or running the wrong way. then The Devil sat in the past, with two people wearing chains loose enough to lift off over their heads. they could leave whenever they like, and the card is really about the fact that nobody has mentioned it. then the Page of Pentacles, a kid staring so hard at one coin that the mountains behind them may as well not be there. and at the end The High Priestess, who has a scroll half tucked in her robe and is letting you see just enough of it to know there’s more.
 
-Hexagram 61 tells you that the way out of the trap is not by kicking the walls down with a big dramatic speech. it is by telling the plain truth to yourself about why you keep choosing the heavy chain because it feels familiar. when you stop faking your own enthusiasm, the crane calls from the shade and the right person answers, and the wheel starts turning the right way again all by itself.
+so the open question was what she isn’t saying. Hexagram 61 says it’s you who hasn’t said it. put the crane next to her and they’re doing the same thing, sitting in the shade with something true. the only difference is that the crane makes a noise.
+
+that also sorts out the chains. nobody in that picture needs a hacksaw, they need one of them to turn to the other and say "hang on, are these even locked?" a wheel that’s stuck doesn’t start again because you shove it. sometimes it starts because somebody in the room finally says the obvious thing, and then everyone’s allowed to move.
+
+you could reasonably answer that the High Priestess keeps quiet for a reason, and some things do go off if you open them early. fine. pick the person carefully then. it only has to be one, and it should be someone who’d know your voice from the next room.
+
+tell them the plain version today, in about the length of a text message, and don’t add the paragraph explaining why it’s fine.
 
 ---
 

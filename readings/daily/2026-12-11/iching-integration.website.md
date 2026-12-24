@@ -13,23 +13,29 @@ Hexagram 46 - Growing Upward 升
 ──────   ──────
 ```
 
-earth sits right on top of wind which creates an image of a tree root pushing straight up through heavy dirt toward the light without making any loud noises. the old text for pushing upward talks about supreme success and meeting with great people and heading toward the south where action brings good fortune. this hexagram is about steady growth that happens underground where nobody can see you sweating and struggling with the roots. the wood bends around obstacles in the soil instead of trying to punch through solid rock because plants know that patience beats brute force every single time. 
+you’ve got earth on top and wood underneath, so this is a picture of something growing before it’s broken the surface. if you walked past, you’d see dirt. all of the activity is below, and it has been for a while.
 
-it means you are in a position where steady daily habits will carry you higher than any sudden burst of inspiration ever could. you do not need to make a massive splash or declare your intentions to the whole room because the real work is happening below the surface. maybe it is an ongoing project where you just need to add one small piece of wood to the pile every single afternoon. success here is built like a forest growing through earth because it relies on quiet accumulation rather than loud breakthroughs. 
+the book is cheerful about it. pushing upward has supreme success, it says, and one must see the great man, and fear not, and departure toward the south brings good fortune. the south part means get to work, the commentary explains, so nobody has to buy a ticket. and the great man is just whoever’s further along than you and could be asked a question. this is the hexagram of going and knocking.
 
-this connects directly back to the Nine of Cups where the man sat on his bench guarding his finished wins and refusing to move another inch. Hexagram 46 tells you that finishing one row of cups is nice but the earth keeps growing and you have to keep moving upward without resting on your old trophies. it also answers the heavy burdens of the Ten of Wands by showing you that growth does not require you to carry the whole forest on your back at once. you just have to be like the wood in the earth that pushes past rocks by being flexible and small enough to fit through the cracks. 
+the bit i keep going back to is how the wood does it. it "adapts itself to obstacles and bends around them," without haste and without rest. a root that meets a rock doesn’t take it personally. it goes round and it doesn’t stop to tell anyone about the rock. then the image says a person of character heaps up small things in order to achieve something high and great, and "heaps" is a nicely unglamorous word. it’s what you do with laundry.
 
-some people will argue that pushing upward requires aggressive ambition and a loud voice if you want anyone in authority to notice your progress. they think you have to break through the surface immediately or else nobody will ever know you are down there in the dirt. but the hexagram insists that the tree grows upward precisely because it adapts to obstacles instead of fighting them head on. 
+no lines are moving, so there’s no second hexagram and nothing about to flip. what you have is a steady condition. you’re growing and it’s slow, and it’ll be slow tomorrow as well. i think that’s meant to be reassuring, like hearing that the train is late but it’s definitely the right train.
 
-look at your routines today and find one small thing you can stack on top of yesterday’s work without making a big deal out of it. trust the slow upward movement of your own roots and let the results take care of themselves.
+the trouble with this image is that it can excuse anything. "it’s all happening underground" is also precisely what you’d say if nothing was happening. so check. roots leave evidence if you dig a little. something should be easier than it was in september, even if it’s only that you don’t dread it any more. if you can’t find a single thing like that, you might be watering a stick.
 
 ## the sky
 
-moon at 18 degrees capricorn squares nothing and grounds everything in practical steady steps that match the earth trigram of the hexagram perfectly. saturn at 7 degrees aries provides the backbone for this steady ascent by ensuring you have the discipline to keep stacking small things together without getting bored. these transits give you the patience of wood growing through dirt because you finally understand that rushing the process only breaks the branches.
+mercury is still trine saturn, 8°21' sagittarius to 7°55' aries. saturn is the slow builder and it’s just started moving forward again after months in reverse. mercury running alongside it means you can explain the slow thing to somebody today and have it make sense. that’s handy, considering the hexagram has told you to go and see someone about it.
 
 ## synthesis
 
-today brings together the satisfaction of the Nine of Cups and the heavy burdens of the past spread with the quiet persistent growth of growing upward. you spent enough time freezing outside the door and carrying loads that belonged to someone else. now you have the chance to stack small daily efforts like the wood in the earth and watch them rise without needing a loud parade to validate the climb. enjoy your wins when they come but do not stop growing just because you finally got a comfortable seat on the bench.
+the morning gave you a man on a bench with nine cups he couldn’t see. then the spread ran from a snowstorm to an armful of falling sticks to a parade that got called off. taken together they’re both about being looked at. he’s got something and wants it admired, and the one carrying the wood hoped to be.
+
+Growing Upward doesn’t have an audience in it anywhere, and that’s how it answers them. wood under the earth can’t be admired, and it does perfectly well. and i like that it’s wood, because there were ten sticks dropped on the ground a minute ago, and it turns out some of them can be planted. what was a load when you were carrying it is a different thing when it’s got roots.
+
+you might feel that’s a sad trade, a parade for some dirt, and on a bad day it would be. people do need to be seen. but the hexagram has a place for that too, since it tells you to go and find the one person who can help and not be afraid of them. it’s swapping a crowd for a conversation, and i’d take that deal.
+
+so keep the nine cups, enjoy them, and then do one small thing under the surface that nobody is going to clap for. heap it on the others.
 
 ---
 

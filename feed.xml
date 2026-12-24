@@ -4,7 +4,7 @@
   <link href="https://cassette.help/"/>
   <link rel="self" type="application/atom+xml" href="https://cassette.help/feed.xml"/>
   <id>https://cassette.help/</id>
-  <updated>2026-12-23T19:33:23Z</updated>
+  <updated>2026-12-24T00:29:42Z</updated>
   <author><name>maps</name><email>bitch@cassette.help</email></author>
   <subtitle>daily tarot · I Ching · astrology by maps</subtitle>
   <entry>
@@ -99,6 +99,13 @@
     <summary>Nine of Cups / Five of Pentacles · Ten of Wands (reversed) · Six of Wands (reversed) / Growing Upward (#46)</summary>
   </entry>
   <entry>
+    <id>https://cassette.help/?date=2026-12-10</id>
+    <title>2026-12-10 — Seven of Cups · Queen of Pentacles · Four of Wands · Ten of Wands · Darkness (#29)</title>
+    <link href="https://cassette.help/?date=2026-12-10"/>
+    <updated>2026-12-10T12:00:00Z</updated>
+    <summary>Seven of Cups / Queen of Pentacles · Four of Wands · Ten of Wands / Darkness (#29)</summary>
+  </entry>
+  <entry>
     <id>https://cassette.help/?date=2026-12-09</id>
     <title>2026-12-09 — Justice · The Emperor · Eight of Cups (reversed) · Ten of Wands · Taking Action (#51)</title>
     <link href="https://cassette.help/?date=2026-12-09"/>
@@ -127,24 +134,17 @@
     <summary>The Empress, reversed / Ten of Swords · Seven of Cups · Four of Wands / Increasing</summary>
   </entry>
   <entry>
+    <id>https://cassette.help/?date=2026-12-05</id>
+    <title>2026-12-05 — The Lovers (reversed) · Three of Wands · Four of Cups · Ace of Pentacles · Falling Away (#23)</title>
+    <link href="https://cassette.help/?date=2026-12-05"/>
+    <updated>2026-12-05T12:00:00Z</updated>
+    <summary>The Lovers (reversed) / Three of Wands · Four of Cups · Ace of Pentacles / Falling Away (#23)</summary>
+  </entry>
+  <entry>
     <id>https://cassette.help/?date=2026-12-04</id>
     <title>2026-12-04 — The Tower (reversed) · the high priestess · the magician · queen of pentacles · Establishing The New (#50)</title>
     <link href="https://cassette.help/?date=2026-12-04"/>
     <updated>2026-12-04T12:00:00Z</updated>
     <summary>The Tower (reversed) / the high priestess · the magician · queen of pentacles / Establishing The New (#50)</summary>
-  </entry>
-  <entry>
-    <id>https://cassette.help/?date=2026-12-03</id>
-    <title>2026-12-03 — Wheel of Fortune · Ace of Cups reversed · The World · The Hanged Man · Developing Gradually</title>
-    <link href="https://cassette.help/?date=2026-12-03"/>
-    <updated>2026-12-03T12:00:00Z</updated>
-    <summary>Wheel of Fortune / Ace of Cups reversed · The World · The Hanged Man / Developing Gradually</summary>
-  </entry>
-  <entry>
-    <id>https://cassette.help/?date=2026-12-02</id>
-    <title>2026-12-02 — Ace of Pentacles, reversed · Nine of Pentacles · The Lovers · Five of Pentacles (reversed) · Nourishing</title>
-    <link href="https://cassette.help/?date=2026-12-02"/>
-    <updated>2026-12-02T12:00:00Z</updated>
-    <summary>Ace of Pentacles, reversed / Nine of Pentacles · The Lovers · Five of Pentacles (reversed) / Nourishing</summary>
   </entry>
 </feed>

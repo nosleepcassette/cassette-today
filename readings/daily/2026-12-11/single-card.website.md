@@ -58,21 +58,23 @@
   'i~~iilI;;;IIIIl!llIIlllll!i!~~~i~~~iiiiiiiiiiiiiiiii~i~~ii,
 ```
 
-look at that man sitting on his wooden bench with his arms crossed over his chest and a red hat pulled tight on his head because he thinks he has figured out the whole room. behind him is a curved shelf draped in blue cloth holding nine heavy cups lined up in a neat little row like trophies on a mantle. it is often called the wish card because everyone wants to pull it and feel like they finally crossed the finish line of their desires. but look closer at his face and his posture because he is guarding his own satisfaction so hard that nobody else is allowed near the table. maybe it is an achievement you finally unlocked after months of sweating over the details and now you just want everyone to stand back and admire it. 
+a man in a red hat is sitting on a bench with his arms folded and he’s delighted with himself. behind him there’s a curved shelf with a blue cloth over it, and nine gold cups lined up along it like bowling trophies. people call this the wish card, and if you turn it up you’re supposed to be about to get what you want.
 
-upright, this card means you actually got what you wanted and you do not need to apologize for being glad about it. you worked for it and you ate the bitter parts and now you get to sit down with your arms crossed and enjoy the view. but satisfaction can turn into a fence if you are not careful about how you share it. being happy is great until you use your happiness as a velvet rope to keep other people from getting comfortable. 
+look where the cups are, though. they’re behind him and above his head, and he’s facing us. he can’t see a single one of them from where he’s sitting. he’s got the whole lot and what he’s enjoying is you looking at it.
 
-some people will tell you this card is pure unadulterated joy with zero fine print attached. they say you should just lean back and soak in the good vibes because the struggle is officially over for today. but joy that requires a bouncer at the door is usually just fear wearing a very expensive hat. if you are guarding your contentment like a dragon on a pile of gold coins, you are not actually enjoying the gold you are just working a second shift as a security guard.
+i don’t say that to be mean to him, because i think he’s earned the bench. the plain meaning here is contentment, and most of us are terrible at it. we get the thing we wanted and give it about eleven minutes before we start on the next one. if something in your life is good at the moment, this card would like you to notice it while it’s happening, which is harder than it sounds and doesn’t photograph well.
 
-take a look at those nine cups on the shelf behind his head and ask yourself if you are admiring what you built or just making sure nobody touches it. let your guard down just enough to let someone else pull up a chair to your table today. 
+it’s fair to ask what he’s so pleased about on his own. it’s nine cups and one man, and there isn’t a second seat. a person could read this card as smug, and some days i do. but you can fix smug by pouring somebody a drink. it’s a lot harder to fix never having enjoyed anything.
+
+so turn around on the bench. pick one thing you’ve got now that you badly wanted two years ago, and use it today on purpose.
 
 ## the sky
 
-mercury at 8 degrees sagittarius forms a trine with saturn at 7 degrees aries which brings a rare sort of disciplined optimism to the morning. when fast moving ideas lock into structural boundaries, you stop chasing every shiny object in the room and start building something that can actually hold weight. venus at 5 degrees scorpio is squaring pluto which adds a sharp edge of possessiveness and makes you want to hold your cards very close to your chest. these two aspects together explain why you want to sit alone with your nine cups and lock the door behind you.
+mercury at 8°01' sagittarius is trine saturn at 7°55' aries, and it’s within a hair of exact. mercury is your thoughts and saturn is whatever’s solid, and a trine is the angle where planets get along. saturn has also just finished going backwards, so it’s facing forward today for the first time in a while. thoughts have somewhere firm to land, which makes it a good day to count what’s really on the shelf.
 
 ## what it means together
 
-this morning asks you to enjoy your wins without turning them into a fortress. you earned the right to feel good about where you stand right now and you do not need to minimize your success just to make others comfortable. but you also do not need to act like you won a war when you just bought yourself a nice cup of coffee. share the good mood without needing everyone else to sign a guestbook first.
+saturn isn’t known for its parties, but it’s very good at telling you what’s yours to keep. let it do the inventory with you. what’s still there after an honest count is what the red hat is for, so put it on.
 
 ---
 

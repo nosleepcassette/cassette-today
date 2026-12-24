@@ -170,23 +170,25 @@
   .,,,:;;:Il;IIlIIIlIII;IlIlIlll!!lIIl!!i~~++_______+--~~_~+-,
 ```
 
-two freezing figures limping through deep snow past a stained glass window that offers light but no door to walk through. that was the past because you spent a long time feeling left out in the cold while everyone else seemed to have a key to the building. maybe it is an old project that refused to open up for you no matter how many times you knocked on the frame. then came the Ten of Wands upside down where a man is usually bent double under a huge bundle of logs but because it is flipped, the wood is dropping right out of his arms. you finally dropped the heavy load of carrying everything yourself because your back gave out and gravity simply refused to cooperate with your stubbornness any longer. 
+it’s snowing in the first card. two people are going past a church, one of them on crutches with a bell around the neck, and right above their heads there’s a stained glass window all lit up from inside. they don’t look up at it. and if you go hunting for the door, the artist hasn’t drawn one. so the past here is a cold stretch where there was plainly warmth around, and it belonged to other people, and nobody told you how to get in.
 
-that brings you straight to the future where the Six of Wands is also upside down showing a rider on a white horse with a laurel wreath while the crowd around him holds up their sticks in a messy way. flipped over, that victory parade loses its wheels and the applause turns into a hollow echo that makes you wonder why you cared about the trophy in the first place. the past hardship led straight to the present burnout because you tried to carry the weight of the whole enterprise by yourself. and that burnout leads right into the future warning where even if you cross the finish line, you might not feel any better than when you started running. 
+you can see what that does to a person in the next card. the Ten of Wands is somebody who picks up everything, ten big sticks at once with their face buried in the bundle, because if you’ve been cold you don’t leave wood lying around. you make yourself so useful that no one could shut you out again. but it’s upside down, and upside down there’s no way to hold ten sticks. they’re going everywhere. you’re either putting the load down or it’s putting itself down, and from inside it’s surprisingly hard to tell which.
 
-it is a straight line from freezing outside the door to picking up too many logs to realizing the parade you wanted was actually a trap. you thought working harder would fix the coldness of the past but it only gave you an arm full of wood you had to drop in the mud. the reversal in the present and the future means you are learning the hard way that not every struggle is worth the prize at the end. 
+then there’s a parade, also upside down. the Six of Wands is a rider with a laurel wreath on his head and another on his stick, with people walking alongside. flipped, he’s come off the horse and the wreath has gone in the mud. read on its own that’s a rotten card to have in the future. read after the other two, i don’t mind it. it says the applause isn’t coming, or it comes late, or it turns up and tastes of nothing.
 
-some folks will look at this line and tell you that dropping your burdens is always a pure blessing because rest is the ultimate goal. they want you to believe that walking away from a hollow victory is just another way of winning the game on your own terms. but dropping the wands can also feel like failure when you spent so much time convincing yourself that carrying them made you strong. 
-
-take a look at your current workload and ask yourself which logs you are still trying to lift off the ground just to prove you can do it. leave the extra weight in the snow today and let someone else lead the parade if they want the headache so badly.
+and that’s useful to know today, because the parade was the plan. carry enough and one day they’ll have to notice. if that isn’t how it pays out, you can stop buying tickets.
 
 ## the sky
 
-sun at 19 degrees sagittarius sits right alongside mercury at 8 degrees sagittarius which keeps your mind fixed on the big picture even when your body feels like it is dragging through snow. venus in scorpio squaring pluto makes you intensely aware of power dynamics and where you have been giving away your leverage for free. these placements match a spread about dropping heavy loads and questioning whether the prize was ever worth the cost. 
+venus at 5°13' scorpio is sextile mars at 5°32' virgo. venus is what you want and mars is what you do about it, and a sextile is a door that opens if you bother to push it. so what you want and what you’re willing to do about it are on speaking terms today, quietly, with no audience needed. it’s a much better offer than a parade.
 
 ## the thread
 
-the conclusion here is that you cannot outrun an old feeling of exclusion by working yourself into the ground for applause that turns hollow. the best argument against this reading is that hard work eventually pays off and reversals just mean a temporary delay in your rightful recognition. but the picture does not care about your future parade because right now your arms are full of wood and the snow is still falling. drop the extra weight today and figure out what you are actually trying to prove before you pick up another stick.
+you were cold, so you carried too much, hoping that somebody would eventually make a fuss of you for it. i think the cards are letting you off the last part. the sticks are already falling, and there isn’t a crowd waiting to be let down.
+
+now, wanting to be recognised isn’t a character flaw. everyone wants it, and sometimes the work really did deserve a horse and a wreath and somebody ought to have said so. if there’s one person whose thanks you’re owed, you can ask for it, out loud. just don’t pick the sticks back up to earn it.
+
+leave one of them on the ground today. choose the job you only do so that someone will see you doing it, skip it, and find out who notices. i suspect it’ll be nobody, and i think that could be a relief.
 
 ---
 
