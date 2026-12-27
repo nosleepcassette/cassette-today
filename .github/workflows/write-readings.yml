@@ -1,4 +1,4 @@
-# Keeps a week of readings waiting in robot/queue. Runs a few times a day because free Gemini has bad hours.
+# Keeps a week of readings waiting in robot/queue, checked before they go in. Runs a few times a day because free Gemini has bad hours.
 name: write readings
 on:
   schedule:
