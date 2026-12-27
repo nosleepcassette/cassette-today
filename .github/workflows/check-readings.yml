@@ -1,4 +1,4 @@
-# Fails, which makes GitHub email the owner, if the queue is under 3 days or today's reading isn't on the site.
+# Texts on Telegram and fails, which makes GitHub email the owner, if the queue is under 3 days or today's reading isn't on the site.
 name: check readings
 on:
   schedule:
@@ -15,3 +15,6 @@ jobs:
         with:
           ref: ${{ github.ref_name }}
       - run: python3 robot/readings.py status
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

@@ -5,7 +5,7 @@ readings.py: keeps cassette.help's daily readings coming from GitHub Actions.
 
     write     draw and write any missing day, from two weeks back to a week ahead, into robot/queue/
     post      move whatever is due (Pacific time) from the queue to readings/daily/
-    status    print the queue, and exit 1 if it is short or today's reading is missing
+    status    print the queue, and send an alarm and exit 1 if it is short or today is missing
 
 A day's draw is saved before it is written up and is never drawn twice.
 A write-up that fails the checks never reaches the queue.
@@ -391,6 +391,19 @@ def post():
         subprocess.run([sys.executable, str(SITE / "scripts" / "rebuild-index.py")], check=True)
 
 
+def telegram(message):
+    token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
+    if not (token and chat):
+        return
+    body = json.dumps({"chat_id": chat, "text": message}).encode()
+    request = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", body,
+                                     {"Content-Type": "application/json"})
+    try:
+        urllib.request.urlopen(request, timeout=30).close()
+    except OSError as e:
+        print(f"Telegram message didn't go out: {type(e).__name__}")
+
+
 def status():
     today = now().date()
     ahead = 0
@@ -405,7 +418,9 @@ def status():
                 problems.append("today's reading isn't on the site")
     print(f"{ahead} days queued after today")
     if problems:
-        print("cassette.help: " + " and ".join(problems) + ".")
+        message = "cassette.help: " + " and ".join(problems) + "."
+        print(message)
+        telegram(message)
         sys.exit(1)
 
 
