@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-24T00:29:42Z",
+  "updated": "2026-12-27T12:23:07Z",
   "dates": {
+    "2026-12-26": {
+      "single-card": "Justice",
+      "three-card": "Two of Swords · Ace of Swords (reversed) · The Devil",
+      "iching-integration": "Little Exceeding (#62)",
+      "tags": [
+        "Justice",
+        "Two of Swords",
+        "Ace of Swords (reversed)",
+        "The Devil",
+        "Little Exceeding (#62"
+      ]
+    },
+    "2026-12-25": {
+      "single-card": "The Magician",
+      "three-card": "Eight of Wands · Three of Cups · Six of Cups (reversed)",
+      "iching-integration": "Watching (#20)",
+      "tags": [
+        "The Magician",
+        "Eight of Wands",
+        "Three of Cups",
+        "Six of Cups (reversed)",
+        "Watching (#20"
+      ]
+    },
     "2026-12-23": {
       "single-card": "Five of Wands (reversed)",
       "three-card": "The Devil · The Star (reversed) · The Moon",
