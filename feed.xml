@@ -4,9 +4,16 @@
   <link href="https://cassette.help/"/>
   <link rel="self" type="application/atom+xml" href="https://cassette.help/feed.xml"/>
   <id>https://cassette.help/</id>
-  <updated>2026-12-27T12:38:13Z</updated>
+  <updated>2026-12-27T15:50:44Z</updated>
   <author><name>maps</name><email>bitch@cassette.help</email></author>
   <subtitle>daily tarot · I Ching · astrology by maps</subtitle>
+  <entry>
+    <id>https://cassette.help/?date=2026-12-27</id>
+    <title>2026-12-27 — Two of Pentacles</title>
+    <link href="https://cassette.help/?date=2026-12-27"/>
+    <updated>2026-12-27T12:00:00Z</updated>
+    <summary>Two of Pentacles</summary>
+  </entry>
   <entry>
     <id>https://cassette.help/?date=2026-12-26</id>
     <title>2026-12-26 — Justice · Two of Swords · Ace of Swords (reversed) · The Devil · Little Exceeding (#62)</title>
@@ -139,12 +146,5 @@
     <link href="https://cassette.help/?date=2026-12-08"/>
     <updated>2026-12-08T12:00:00Z</updated>
     <summary>Five of Pentacles (reversed) / Eight of Cups · Justice · Queen of Swords / Little Accumulation (#9)</summary>
-  </entry>
-  <entry>
-    <id>https://cassette.help/?date=2026-12-07</id>
-    <title>2026-12-07 — Wheel of Fortune, reversed · The Devil · Page of Pentacles · The High Priestess · Innermost Sincerity (#61)</title>
-    <link href="https://cassette.help/?date=2026-12-07"/>
-    <updated>2026-12-07T12:00:00Z</updated>
-    <summary>Wheel of Fortune, reversed / The Devil · Page of Pentacles · The High Priestess / Innermost Sincerity (#61)</summary>
   </entry>
 </feed>
