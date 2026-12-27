@@ -1,0 +1,235 @@
+{
+ "date": "2026-12-29",
+ "drawn": "2026-12-27",
+ "single-card": [
+  {
+   "name": "The Moon",
+   "reversed": true,
+   "facts": "The Moon (reversed). Picture notes: a moon with a face in profile, a dog and a wolf howling up at it, a crayfish crawling out of a pool, a long path running between two towers into the hills. It came up upside down. Traditional meaning: clarity emerging, confusion, fear, deception exposed, anxiety, misread signals."
+  }
+ ],
+ "three-card": [
+  {
+   "name": "Four of Cups",
+   "reversed": false,
+   "facts": "Four of Cups (upright). Picture notes: a young man under a tree with arms and legs crossed, three cups in front of him, a hand from a small cloud offering a fourth that he isn't looking at. Traditional meaning: contemplation, apathy, withdrawal, reevaluation, dissatisfaction, boredom."
+  },
+  {
+   "name": "Nine of Wands",
+   "reversed": false,
+   "facts": "Nine of Wands (upright). Picture notes: a man with a bandaged head leaning on a wand and looking sideways, eight more wands standing in a row behind him like a fence. Traditional meaning: resilience, persistence, boundaries, grit, vigilance, endurance."
+  },
+  {
+   "name": "Ten of Pentacles",
+   "reversed": true,
+   "facts": "Ten of Pentacles (reversed). Picture notes: an old man in a robe covered in grapes sitting at an archway petting two white dogs, a couple and a child behind him, ten coins laid over the whole scene. It came up upside down. Traditional meaning: instability, family conflict, loss, fragile legacy, short-term focus, mismanagement."
+  }
+ ],
+ "iching-integration": {
+  "hexagram": {
+   "number": 6,
+   "name": "Contention",
+   "chinese": "訟",
+   "lines": [
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     true
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     true,
+     true
+    ],
+    [
+     true,
+     false
+    ]
+   ]
+  },
+  "relating": {
+   "number": 35,
+   "name": "Proceeding Forward",
+   "chinese": "晉",
+   "lines": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     false
+    ]
+   ]
+  },
+  "facts": "Hexagram 6, Contention. Heaven over Water. Lines from bottom to top: broken, solid, broken, solid, solid, solid.\nJudgment: \"CONFLICT. You are sincere And are being obstructed. A cautious halt halfway brings good fortune. Going through to the end brings misfortune. It furthers one to see the great man. It does not further one to cross the great water.\" Conflict develops when one feels himself to be in the right and runs into opposition. If one is not convinced of being in the right, opposition leads to craftiness or high-handed encroachment but not to open conflict. If a man is entangled in a conflict, his only salvation lies in being so clear-headed and inwardly strong that he is always ready to come to terms by meeting the opponent halfway. To carry one the conflict to the bitter end has evil effects even when one is the right, because the enmity is then perpetuated. It is important to see the great man, that is, an impartial man whose authority is great enough to terminate the conflict amicably or assure a just decision. In times of str\nImage: \"Heaven and water go their opposite ways: The image of CONFLICT. Thus in all his transactions the superior man Carefully considers the beginning.\" The image indicates that the causes of conflict are latent in the opposing tendencies of the two trig rams. Once these opposing tendencies appear, conflict is inevitable. To avoid it, therefore, everything must be taken carefully into consideration in the very beginning. If rights and duties are exactly defined, or if, in a group, the spiritual trends of the individuals harmonize, the cause of conflict is removed in advance.\nChanging line 2: \"One cannot engage in conflict; One returns home, gives way. The people of his town, Three hundred households, Remain free of guilt.\" In a struggle with an enemy of superior strength, retreat is no disgrace. Timely withdrawal prevents bad consequences. If, out of a false sense of honor, a man allowed himself to be tempted into an unequal conflict, he would be drawing down disaster upon himself. In such a case a wise and conciliatory attitude benefits the whole community, which will then not be drawn into the conflict.\nChanging line 5: \"To contend before him Brings supreme good fortune.\" This refers to an arbiter in a conflict who is powerful and just, and strong enough to lend weight to the right side. A dispute can be turned over to him with confidence. If one is in the right, one attains great good fortune.\nIt changes into Hexagram 35, Proceeding Forward, Fire over Earth. Judgment: \"PROGRESS. The powerful prince Is honored with horses in large numbers. In a single day he is granted audience three times. As an example of progress, this pictures a time when a powerful feudal lord rallies the other lords around the sovereign and pledges fealty and peace. The sovereign rewards him richly and invites him to a closer intimacy.\"\nExplain what each changing line says, and end up at the second hexagram."
+ },
+ "sky": {
+  "single-card": {
+   "planets": {
+    "sun": "7°53' capricorn",
+    "moon": "23°36' virgo",
+    "mercury": "6°06' capricorn",
+    "venus": "21°08' scorpio",
+    "mars": "9°34' virgo",
+    "jupiter": "26°34' leo",
+    "saturn": "8°14' aries",
+    "uranus": "2°22' gemini",
+    "neptune": "1°41' aries",
+    "pluto": "4°16' aquarius"
+   },
+   "retrograde": [
+    "jupiter",
+    "uranus"
+   ],
+   "aspects": [
+    [
+     "sun",
+     "conjunction",
+     "mercury"
+    ],
+    [
+     "sun",
+     "trine",
+     "mars"
+    ],
+    [
+     "sun",
+     "square",
+     "saturn"
+    ],
+    [
+     "uranus",
+     "sextile",
+     "neptune"
+    ],
+    [
+     "uranus",
+     "trine",
+     "pluto"
+    ]
+   ]
+  },
+  "three-card": {
+   "planets": {
+    "sun": "7°59' capricorn",
+    "moon": "24°43' virgo",
+    "mercury": "6°14' capricorn",
+    "venus": "21°13' scorpio",
+    "mars": "9°34' virgo",
+    "jupiter": "26°34' leo",
+    "saturn": "8°15' aries",
+    "uranus": "2°22' gemini",
+    "neptune": "1°41' aries",
+    "pluto": "4°17' aquarius"
+   },
+   "retrograde": [
+    "jupiter",
+    "uranus"
+   ],
+   "aspects": [
+    [
+     "sun",
+     "conjunction",
+     "mercury"
+    ],
+    [
+     "sun",
+     "trine",
+     "mars"
+    ],
+    [
+     "sun",
+     "square",
+     "saturn"
+    ],
+    [
+     "uranus",
+     "sextile",
+     "neptune"
+    ],
+    [
+     "uranus",
+     "trine",
+     "pluto"
+    ]
+   ]
+  },
+  "iching-integration": {
+   "planets": {
+    "sun": "8°06' capricorn",
+    "moon": "26°24' virgo",
+    "mercury": "6°26' capricorn",
+    "venus": "21°20' scorpio",
+    "mars": "9°35' virgo",
+    "jupiter": "26°33' leo",
+    "saturn": "8°15' aries",
+    "uranus": "2°22' gemini",
+    "neptune": "1°41' aries",
+    "pluto": "4°17' aquarius"
+   },
+   "retrograde": [
+    "jupiter",
+    "uranus"
+   ],
+   "aspects": [
+    [
+     "sun",
+     "conjunction",
+     "mercury"
+    ],
+    [
+     "sun",
+     "trine",
+     "mars"
+    ],
+    [
+     "sun",
+     "square",
+     "saturn"
+    ],
+    [
+     "mercury",
+     "square",
+     "saturn"
+    ],
+    [
+     "uranus",
+     "sextile",
+     "neptune"
+    ],
+    [
+     "uranus",
+     "trine",
+     "pluto"
+    ]
+   ]
+  }
+ }
+}

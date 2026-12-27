@@ -1,0 +1,220 @@
+{
+ "date": "2027-01-03",
+ "drawn": "2026-12-27",
+ "single-card": [
+  {
+   "name": "Five of Pentacles",
+   "reversed": false,
+   "facts": "Five of Pentacles (upright). Picture notes: two poor people walking through snow, one on crutches with a bell around the neck, passing under a lit stained glass window, no door in sight. Traditional meaning: hardship, exclusion, poverty, worry, struggle, insecurity."
+  }
+ ],
+ "three-card": [
+  {
+   "name": "Seven of Swords",
+   "reversed": true,
+   "facts": "Seven of Swords (reversed). Picture notes: a man tiptoeing away from a camp of tents with five swords in his arms, looking back over his shoulder, two swords left standing behind. It came up upside down. Traditional meaning: exposure, confession, self-deception, accountability, sloppy plans, returning something."
+  },
+  {
+   "name": "Four of Pentacles",
+   "reversed": true,
+   "facts": "Four of Pentacles (reversed). Picture notes: a crowned man on a stone seat hugging one coin to his chest, one balanced on his head and one under each foot, a city behind him. It came up upside down. Traditional meaning: greed, fear of loss, stagnation, overspending, rigid holding, openness."
+  },
+  {
+   "name": "Seven of Pentacles",
+   "reversed": true,
+   "facts": "Seven of Pentacles (reversed). Picture notes: a young farmer leaning on his hoe looking at a leafy vine with six coins on it, a seventh coin by his feet. It came up upside down. Traditional meaning: impatience, poor return, frustration, quitting early, wasted effort, rethinking."
+  }
+ ],
+ "iching-integration": {
+  "hexagram": {
+   "number": 33,
+   "name": "Retreat",
+   "chinese": "遯",
+   "lines": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     true
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     true,
+     true
+    ],
+    [
+     true,
+     true
+    ],
+    [
+     true,
+     true
+    ]
+   ]
+  },
+  "relating": {
+   "number": 46,
+   "name": "Growing Upward",
+   "chinese": "升",
+   "lines": [
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ]
+  },
+  "facts": "Hexagram 33, Retreat. Heaven over Mountain. Lines from bottom to top: broken, broken, solid, solid, solid, solid.\nJudgment: \"RETREAT. Success. In what is small, perseverance furthers.\" Conditions are such that the hostile forces favored by the time are advancing. In this case retreat is the right course, and it is not to be confused with flight. Flight means saving oneself under any circumstances, whereas retreat is a sign of strength. We must be careful not to miss the right moment while we are in full possession of power and position. Then we shall be able to interpret the signs of the time before it is too late and to prepare for provisional retreat instead of being drawn into a desperate life-and-death struggle. Thus we do not simple abandon the field to the opponent; we make it difficult for him to advance by showing perseverance in single acts of resistance. In this \nImage: \"Mountain under heaven: the image of RETREAT. Thus the superior man keeps the inferior man at a distance, Not angrily but with reserve.\" The mountain rises up under heaven, but owing to its nature it finally comes to a stop. Heaven on the other hand retreats upward before it into the distance and remains out of reach. This symbolizes the behavior of the superior man toward a climbing inferior; he retreats into his own thoughts as the inferior man comes forward. He does not hate him, for hatred is a form of subjective involvement by which we are bound to the hated object. The superior man shows strength (heaven) in that he brings \nChanging line 2: \"he holds him fast with yellow oxhide.\" No one can tear him loose. Yellow is the color of the middle. It indicates that which is correct and in line with duty. Oxhide is strong and not to be torn. While the superior men retreat and the inferior press after them, the inferior man represented here holds on so firmly and tightly to the superior man that the latter cannot shake him off. And because he is in quest of what is right an so strong in purpose, he reaches his goal. Thus the line \nChanging line 4: \"Voluntary retreat brings good fortune to the superior man And downfall to the inferior man.\" In retreating the superior man is intent on taking his departure willingly and in all friendliness. He easily adjusts his mind to retreat, because in retreating he does not have to do violence to his convictions. The only one who suffers is the inferior man from whom he retreats, who will degenerate when deprived of the guidance of the superior man.\nChanging line 5: \"Friendly retreat. Perseverance brings good fortune.\" It is the business of the superior man to recognize in time that the moment for retreat has come. If the right moment is chosen, the retreat can be carried out within the forms of perfect friendliness, without the necessity of disagreeable discussions. Yet, for all the observance of amenities, absolute firmness of decision is necessary if one is not to be led astray by irrelevant considerations.\nChanging line 6: \"Cheerful retreat. Everything serves to further.\" The situation is unequivocal. Inner detachment has become an established fact, and we are at liberty to depart. When one sees the way ahead thus clearly, free of all doubt, a cheerful mood sets in, and one chooses what is right without further thought. Such a clear path ahead always leads to the good.\nIt changes into Hexagram 46, Growing Upward, Earth over Wind. Judgment: \"PUSHING UPWARD has supreme success. One must see the great man. Fear not. Departure toward the south Brings good fortune.\"\nExplain what each changing line says, and end up at the second hexagram. There are several changing lines, so be brief about each."
+ },
+ "sky": {
+  "single-card": {
+   "planets": {
+    "sun": "12°59' capricorn",
+    "moon": "27°00' scorpio",
+    "mercury": "14°07' capricorn",
+    "venus": "26°08' scorpio",
+    "mars": "10°07' virgo",
+    "jupiter": "26°16' leo",
+    "saturn": "8°26' aries",
+    "uranus": "2°13' gemini",
+    "neptune": "1°44' aries",
+    "pluto": "4°25' aquarius"
+   },
+   "retrograde": [
+    "jupiter",
+    "uranus"
+   ],
+   "aspects": [
+    [
+     "sun",
+     "conjunction",
+     "mercury"
+    ],
+    [
+     "moon",
+     "conjunction",
+     "venus"
+    ],
+    [
+     "moon",
+     "square",
+     "jupiter"
+    ],
+    [
+     "venus",
+     "square",
+     "jupiter"
+    ],
+    [
+     "uranus",
+     "sextile",
+     "neptune"
+    ]
+   ]
+  },
+  "three-card": {
+   "planets": {
+    "sun": "13°04' capricorn",
+    "moon": "28°00' scorpio",
+    "mercury": "14°15' capricorn",
+    "venus": "26°13' scorpio",
+    "mars": "10°08' virgo",
+    "jupiter": "26°16' leo",
+    "saturn": "8°26' aries",
+    "uranus": "2°13' gemini",
+    "neptune": "1°44' aries",
+    "pluto": "4°25' aquarius"
+   },
+   "retrograde": [
+    "jupiter",
+    "uranus"
+   ],
+   "aspects": [
+    [
+     "sun",
+     "conjunction",
+     "mercury"
+    ],
+    [
+     "moon",
+     "conjunction",
+     "venus"
+    ],
+    [
+     "moon",
+     "square",
+     "jupiter"
+    ],
+    [
+     "venus",
+     "square",
+     "jupiter"
+    ],
+    [
+     "uranus",
+     "sextile",
+     "neptune"
+    ]
+   ]
+  },
+  "iching-integration": {
+   "planets": {
+    "sun": "13°12' capricorn",
+    "moon": "29°31' scorpio",
+    "mercury": "14°28' capricorn",
+    "venus": "26°21' scorpio",
+    "mars": "10°08' virgo",
+    "jupiter": "26°15' leo",
+    "saturn": "8°26' aries",
+    "uranus": "2°13' gemini",
+    "neptune": "1°45' aries",
+    "pluto": "4°26' aquarius"
+   },
+   "retrograde": [
+    "jupiter",
+    "uranus"
+   ],
+   "aspects": [
+    [
+     "sun",
+     "conjunction",
+     "mercury"
+    ],
+    [
+     "venus",
+     "square",
+     "jupiter"
+    ],
+    [
+     "uranus",
+     "sextile",
+     "neptune"
+    ]
+   ]
+  }
+ }
+}

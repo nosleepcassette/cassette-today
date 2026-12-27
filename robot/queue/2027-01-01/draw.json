@@ -1,0 +1,230 @@
+{
+ "date": "2027-01-01",
+ "drawn": "2026-12-27",
+ "single-card": [
+  {
+   "name": "Page of Cups",
+   "reversed": false,
+   "facts": "Page of Cups (upright). Picture notes: a young person in a flowered blue tunic by the sea, holding a cup with a fish popping its head out and looking right at them. Traditional meaning: sensitivity, intuition, messages, curiosity, imagination, tenderness."
+  }
+ ],
+ "three-card": [
+  {
+   "name": "Knight of Cups",
+   "reversed": false,
+   "facts": "Knight of Cups (upright). Picture notes: a knight on a slow white horse holding a cup out in front of him, wings on his helmet and heels, a stream ahead of him. Traditional meaning: romance, charm, invitation, idealism, creativity, pursuit."
+  },
+  {
+   "name": "Seven of Pentacles",
+   "reversed": true,
+   "facts": "Seven of Pentacles (reversed). Picture notes: a young farmer leaning on his hoe looking at a leafy vine with six coins on it, a seventh coin by his feet. It came up upside down. Traditional meaning: impatience, poor return, frustration, quitting early, wasted effort, rethinking."
+  },
+  {
+   "name": "Eight of Wands",
+   "reversed": true,
+   "facts": "Eight of Wands (reversed). Picture notes: eight wands flying in parallel through a clear sky, angled down toward a river and green hills, no people at all. It came up upside down. Traditional meaning: delays, miscommunication, haste, disorder, stalled movement, frustration."
+  }
+ ],
+ "iching-integration": {
+  "hexagram": {
+   "number": 62,
+   "name": "Little Exceeding",
+   "chinese": "小過",
+   "lines": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     true
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ]
+  },
+  "relating": {
+   "number": 51,
+   "name": "Taking Action",
+   "chinese": "震",
+   "lines": [
+    [
+     true,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ]
+  },
+  "facts": "Hexagram 62, Little Exceeding. Thunder over Mountain. Lines from bottom to top: broken, broken, solid, solid, broken, broken.\nJudgment: \"PREPONDERANCE OF THE SMALL. Success. Perseverance furthers. Small things may be done; great things should not be done. The flying bird brings the message: It is not well to strive upward, It is well to remain below. Great good fortune. Exceptional modesty and conscientiousness are sure to be rewarded with success; however, if a man is not to throw himself away, it is important that they should not become empty form and subservience but be combined always with a correct dignity in personal behavior. We must understand the demands of the time in order to find the necessary offset for its deficiencies and damages. In any event we must not count on great success, since the requisite strength is lacking. In this lies the importance of the message that one should not strive after lofty things but hold to lowly things. The structure of the hexagram gives rise to the idea that this message is brought by a bird. In Ta Kuo, PREPONDERANCE OF THE GREAT\" 28, the four strong, heavy lines within, supported only by two weak lines without, give the image of a sagging ridgepole. Here the supporting weak lines are both outside and preponderant; this gives the image of a soaring bird. But a bird should not try to surpass itself and fly into the sun; it should descend to the earth, where its nest is. In this way it gives the message conveyed by the hexagram.\nImage: \"Thunder on the mountain: The image of PREPONDERANCE OF THE SMALL. Thus in his conduct the superior man gives preponderance to reverence. In bereavement he gives preponderance to grief. In his expenditures he gives preponderance to thrift.\" Thunder on the mountain is different from thunder on the plain. In the mountains, thunder seems much nearer; outside the mountains, it is less audible than the thunder of an ordinary storm. Thus the superior man derives an imperative from this image: he must always fix his eyes more closely and more directly on duty than does the ordinary man, even though this might make his behavior seem petty to the outside world. He is exceptionally conscientious in his actions. In bereavement emotion means m\nChanging line 1: \"The bird meets with misfortune through flying.\" A bird ought to remain in the nest until it is fledged. If it tries to fly before this, it invites misfortune. Extraordinary measures should be resorted to only when all else fails. At first we ought to put up with traditional ways as long as possible; otherwise we exhaust ourselves and our energy and still achieve nothing.\nChanging line 3: \"If one is not extremely careful,\" Somebody may come up from behind and strike him. Misfortune. At certain times extraordinary caution is absolutely necessary. But it is just in such life situations that we find upright and strong personalities who, conscious of being in the right, disdain to hold themselves on guard, because they consider it petty. Instead, they go their way proud and unconcerned. But this self-confidence deludes them. There are dangers lurking for which they are\nIt changes into Hexagram 51, Taking Action, Thunder over Thunder. Judgment: \"SHOCK brings success. Shock comes-oh, oh! Laughing words -ha, ha! The shock terrifies for a hundred miles, And he does not let fall the sacrificial spoon and chalice.\"\nExplain what each changing line says, and end up at the second hexagram."
+ },
+ "sky": {
+  "single-card": {
+   "planets": {
+    "sun": "10°57' capricorn",
+    "moon": "2°28' scorpio",
+    "mercury": "10°54' capricorn",
+    "venus": "24°06' scorpio",
+    "mars": "9°56' virgo",
+    "jupiter": "26°24' leo",
+    "saturn": "8°21' aries",
+    "uranus": "2°16' gemini",
+    "neptune": "1°43' aries",
+    "pluto": "4°22' aquarius"
+   },
+   "retrograde": [
+    "jupiter",
+    "uranus"
+   ],
+   "aspects": [
+    [
+     "sun",
+     "conjunction",
+     "mercury"
+    ],
+    [
+     "sun",
+     "trine",
+     "mars"
+    ],
+    [
+     "moon",
+     "square",
+     "pluto"
+    ],
+    [
+     "mercury",
+     "trine",
+     "mars"
+    ],
+    [
+     "uranus",
+     "sextile",
+     "neptune"
+    ]
+   ]
+  },
+  "three-card": {
+   "planets": {
+    "sun": "11°02' capricorn",
+    "moon": "3°30' scorpio",
+    "mercury": "11°02' capricorn",
+    "venus": "24°12' scorpio",
+    "mars": "9°56' virgo",
+    "jupiter": "26°23' leo",
+    "saturn": "8°21' aries",
+    "uranus": "2°16' gemini",
+    "neptune": "1°43' aries",
+    "pluto": "4°22' aquarius"
+   },
+   "retrograde": [
+    "jupiter",
+    "uranus"
+   ],
+   "aspects": [
+    [
+     "sun",
+     "conjunction",
+     "mercury"
+    ],
+    [
+     "sun",
+     "trine",
+     "mars"
+    ],
+    [
+     "moon",
+     "square",
+     "pluto"
+    ],
+    [
+     "mercury",
+     "trine",
+     "mars"
+    ],
+    [
+     "uranus",
+     "sextile",
+     "neptune"
+    ]
+   ]
+  },
+  "iching-integration": {
+   "planets": {
+    "sun": "11°10' capricorn",
+    "moon": "5°03' scorpio",
+    "mercury": "11°14' capricorn",
+    "venus": "24°19' scorpio",
+    "mars": "9°57' virgo",
+    "jupiter": "26°23' leo",
+    "saturn": "8°21' aries",
+    "uranus": "2°16' gemini",
+    "neptune": "1°43' aries",
+    "pluto": "4°22' aquarius"
+   },
+   "retrograde": [
+    "jupiter",
+    "uranus"
+   ],
+   "aspects": [
+    [
+     "sun",
+     "conjunction",
+     "mercury"
+    ],
+    [
+     "sun",
+     "trine",
+     "mars"
+    ],
+    [
+     "moon",
+     "square",
+     "pluto"
+    ],
+    [
+     "mercury",
+     "trine",
+     "mars"
+    ],
+    [
+     "uranus",
+     "sextile",
+     "neptune"
+    ]
+   ]
+  }
+ }
+}

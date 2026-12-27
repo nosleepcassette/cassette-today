@@ -1,0 +1,205 @@
+{
+ "date": "2027-01-02",
+ "drawn": "2026-12-27",
+ "single-card": [
+  {
+   "name": "Strength",
+   "reversed": false,
+   "facts": "Strength (upright). Picture notes: a woman in white with an infinity sign over her head, her hands at a lion's mouth, flowers around her waist. Traditional meaning: courage, compassion, resilience, inner power, patience, gentle mastery."
+  }
+ ],
+ "three-card": [
+  {
+   "name": "Two of Swords",
+   "reversed": false,
+   "facts": "Two of Swords (upright). Picture notes: a blindfolded woman in white on a stone bench, two long swords crossed over her chest, a sea with rocks behind her and a crescent moon. Traditional meaning: stalemate, balance, guardedness, difficult choice, denial, truce."
+  },
+  {
+   "name": "Ten of Pentacles",
+   "reversed": true,
+   "facts": "Ten of Pentacles (reversed). Picture notes: an old man in a robe covered in grapes sitting at an archway petting two white dogs, a couple and a child behind him, ten coins laid over the whole scene. It came up upside down. Traditional meaning: instability, family conflict, loss, fragile legacy, short-term focus, mismanagement."
+  },
+  {
+   "name": "Ten of Cups",
+   "reversed": false,
+   "facts": "Ten of Cups (upright). Picture notes: a couple with their arms around each other and one arm each raised to a rainbow of ten cups, two children dancing beside them, a small house and a stream. Traditional meaning: harmony, family, belonging, peace, fulfillment, legacy."
+  }
+ ],
+ "iching-integration": {
+  "hexagram": {
+   "number": 16,
+   "name": "Delight",
+   "chinese": "豫",
+   "lines": [
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ]
+  },
+  "relating": {
+   "number": 54,
+   "name": "Marrying Maiden",
+   "chinese": "歸妹",
+   "lines": [
+    [
+     true,
+     false
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ]
+  },
+  "facts": "Hexagram 16, Delight. Thunder over Earth. Lines from bottom to top: broken, broken, broken, solid, broken, broken.\nJudgment: \"ENTHUSIASM. It furthers one to install helpers And to set armies marching.\" The time of ENTHUSIASM derives from the fact that there is at hand an eminent man who is in sympathy with the spirit of the people and acts in accord with it. Hence he finds universal and willing obedience. To arouse enthusiasm it is necessary for a man to adjust himself and his ordinances to the character of those whom he has to lead. The inviolability of natural laws rests on this principle of movement along the line of least resistance. Theses laws are not forces external to things but represent the harmony of movement immanent in them. That is why the celestial bodies do not deviate from their orbits and why all events in nature occur with fixed regularity. It is the same with human soci\nImage: \"Thunder comes resounding out of the earth: The image of ENTHUSIASM. Thus the ancient kings made music In order to honor merit, And offered it with splendor To the Supreme Deity, Inviting their ancestors to be present.\" When, at the beginning of summer, thunder--electrical energy--comes rushing forth from the earth again, and the first thunderstorm refreshes nature, a prolonged state of tension is resolved. Joy and relief make themselves felt. So too, music has power to ease tension within the heart and to loosen the grip of obscure emotions. The enthusiasm of the heart expresses itself involuntarily in a burst of song, in dance and rhythmic movement of the body. From immemorial times the inspiring effect of th\nChanging line 1: \"Enthusiasm that expresses itself Brings misfortune.\" A man in an inferior position has aristocratic connections about which he boasts enthusiastically. This arrogance inevitably invites misfortune. Enthusiasm should never be an egotistic emotion; it is justified only when it is a general feeling that unites one with others.\nChanging line 2: \"Firm as a rock. Not a whole day. Perseverance brings good fortune.\" This describes a person who does not allow himself to be misled by any illusions. While others are letting themselves be dazzled by enthusiasm, he recognizes with perfect clarity the first signs of the time. Thus he neither flatters those above nor neglects those beneath him; he is as firm as a rock. When the first sign of discord appears, he knows the right moment for withdrawing and does not delay even for a day. Perseverance in such conduct wi\nIt changes into Hexagram 54, Marrying Maiden, Thunder over Lake. Judgment: \"THE MARRYING MAIDEN. Undertakings bring misfortune. Nothing that would further.\"\nExplain what each changing line says, and end up at the second hexagram."
+ },
+ "sky": {
+  "single-card": {
+   "planets": {
+    "sun": "11°58' capricorn",
+    "moon": "14°50' scorpio",
+    "mercury": "12°30' capricorn",
+    "venus": "25°07' scorpio",
+    "mars": "10°02' virgo",
+    "jupiter": "26°20' leo",
+    "saturn": "8°23' aries",
+    "uranus": "2°15' gemini",
+    "neptune": "1°44' aries",
+    "pluto": "4°23' aquarius"
+   },
+   "retrograde": [
+    "jupiter",
+    "uranus"
+   ],
+   "aspects": [
+    [
+     "sun",
+     "conjunction",
+     "mercury"
+    ],
+    [
+     "sun",
+     "trine",
+     "mars"
+    ],
+    [
+     "venus",
+     "square",
+     "jupiter"
+    ],
+    [
+     "uranus",
+     "sextile",
+     "neptune"
+    ]
+   ]
+  },
+  "three-card": {
+   "planets": {
+    "sun": "12°03' capricorn",
+    "moon": "15°51' scorpio",
+    "mercury": "12°38' capricorn",
+    "venus": "25°12' scorpio",
+    "mars": "10°02' virgo",
+    "jupiter": "26°20' leo",
+    "saturn": "8°23' aries",
+    "uranus": "2°15' gemini",
+    "neptune": "1°44' aries",
+    "pluto": "4°24' aquarius"
+   },
+   "retrograde": [
+    "jupiter",
+    "uranus"
+   ],
+   "aspects": [
+    [
+     "sun",
+     "conjunction",
+     "mercury"
+    ],
+    [
+     "venus",
+     "square",
+     "jupiter"
+    ],
+    [
+     "uranus",
+     "sextile",
+     "neptune"
+    ]
+   ]
+  },
+  "iching-integration": {
+   "planets": {
+    "sun": "12°11' capricorn",
+    "moon": "17°23' scorpio",
+    "mercury": "12°51' capricorn",
+    "venus": "25°20' scorpio",
+    "mars": "10°03' virgo",
+    "jupiter": "26°19' leo",
+    "saturn": "8°24' aries",
+    "uranus": "2°14' gemini",
+    "neptune": "1°44' aries",
+    "pluto": "4°24' aquarius"
+   },
+   "retrograde": [
+    "jupiter",
+    "uranus"
+   ],
+   "aspects": [
+    [
+     "sun",
+     "conjunction",
+     "mercury"
+    ],
+    [
+     "venus",
+     "square",
+     "jupiter"
+    ],
+    [
+     "uranus",
+     "sextile",
+     "neptune"
+    ]
+   ]
+  }
+ }
+}

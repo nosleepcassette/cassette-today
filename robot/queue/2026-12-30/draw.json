@@ -1,0 +1,295 @@
+{
+ "date": "2026-12-30",
+ "drawn": "2026-12-27",
+ "single-card": [
+  {
+   "name": "Nine of Wands",
+   "reversed": false,
+   "facts": "Nine of Wands (upright). Picture notes: a man with a bandaged head leaning on a wand and looking sideways, eight more wands standing in a row behind him like a fence. Traditional meaning: resilience, persistence, boundaries, grit, vigilance, endurance."
+  }
+ ],
+ "three-card": [
+  {
+   "name": "The Hermit",
+   "reversed": false,
+   "facts": "The Hermit (upright). Picture notes: an old man in a grey cloak alone on a snowy peak, holding up a lantern with a six-pointed star in it, leaning on a long staff. Traditional meaning: introspection, solitude, wisdom, guidance, contemplation, searching."
+  },
+  {
+   "name": "Two of Cups",
+   "reversed": false,
+   "facts": "Two of Cups (upright). Picture notes: a man and a woman facing each other exchanging cups, a winged lion's head over a staff with two snakes between them, a house on a hill behind. Traditional meaning: partnership, attraction, union, mutuality, harmony, trust."
+  },
+  {
+   "name": "The World",
+   "reversed": false,
+   "facts": "The World (upright). Picture notes: a naked dancer with a purple sash inside an oval laurel wreath tied with red ribbon at top and bottom, a short wand in each hand, the heads of a man, an eagle, a bull and a lion in the corners. Traditional meaning: completion, integration, fulfillment, accomplishment, wholeness, travel."
+  }
+ ],
+ "iching-integration": {
+  "hexagram": {
+   "number": 23,
+   "name": "Falling Away",
+   "chinese": "剝",
+   "lines": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     true
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     false
+    ]
+   ]
+  },
+  "relating": {
+   "number": 52,
+   "name": "Keeping Still",
+   "chinese": "艮",
+   "lines": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     false
+    ]
+   ]
+  },
+  "facts": "Hexagram 23, Falling Away. Mountain over Earth. Lines from bottom to top: broken, broken, broken, broken, broken, solid.\nJudgment: \"SPLITTING APART. IT does not further one To go anywhere.\" This pictures a time when inferior people are pushing forward and are about to crowd out the few remaining strong and superior men. Under these circumstances, which are due to the time, it is not favorable for the superior man to undertake anything. The right behavior in such adverse times is to be deduced from the images and their attributes. The lower trigram stands for the earth, whose attributes. The lower trigram stands for the earth, whose attributes are docility and devotion. The upper trigram stands for the mountain, whose attribute is stillness. This suggests that one should submit to the bad time and remain quiet. For it is a question not of man's doing but of time conditions, whic\nImage: \"The mountain rests on the earth: The image of SPLITTING APART. Thus those above can ensure their position Only by giving generously to those below.\" The mountain rests on the earth. When it is steep and narrow, lacking a broad base, it must topple over. Its position is strong only when it rises out of the earth broad and great, not proud and steep. So likewise those who rule rest on the broad foundation of the people. They too should be generous and benevolent, like the earth that carries all. Then they will make their position as secure as a mountain is in its tranquillity.\nChanging line 3: \"He splits with them. No blame.\" An individual finds himself in an evil environment to which he is committed by external ties. But he has an inner relationship with a superior man, and through this he attains the stability to free himself from the way of the inferior people around him. This brings him into opposition to them of course, but that is not wrong.\nIt changes into Hexagram 52, Keeping Still, Mountain over Mountain. Judgment: \"KEEPING STILL. Keeping his back still So that he no longer feels his body. He goes into his courtyard And does not see his people. No blame.\"\nExplain what each changing line says, and end up at the second hexagram."
+ },
+ "sky": {
+  "single-card": {
+   "planets": {
+    "sun": "8°55' capricorn",
+    "moon": "6°54' libra",
+    "mercury": "7°42' capricorn",
+    "venus": "22°07' scorpio",
+    "mars": "9°42' virgo",
+    "jupiter": "26°31' leo",
+    "saturn": "8°16' aries",
+    "uranus": "2°20' gemini",
+    "neptune": "1°42' aries",
+    "pluto": "4°18' aquarius"
+   },
+   "retrograde": [
+    "jupiter",
+    "uranus"
+   ],
+   "aspects": [
+    [
+     "sun",
+     "conjunction",
+     "mercury"
+    ],
+    [
+     "sun",
+     "trine",
+     "mars"
+    ],
+    [
+     "sun",
+     "square",
+     "saturn"
+    ],
+    [
+     "moon",
+     "square",
+     "mercury"
+    ],
+    [
+     "moon",
+     "opposition",
+     "saturn"
+    ],
+    [
+     "mercury",
+     "square",
+     "saturn"
+    ],
+    [
+     "uranus",
+     "sextile",
+     "neptune"
+    ],
+    [
+     "uranus",
+     "trine",
+     "pluto"
+    ]
+   ]
+  },
+  "three-card": {
+   "planets": {
+    "sun": "9°00' capricorn",
+    "moon": "8°00' libra",
+    "mercury": "7°50' capricorn",
+    "venus": "22°12' scorpio",
+    "mars": "9°42' virgo",
+    "jupiter": "26°31' leo",
+    "saturn": "8°17' aries",
+    "uranus": "2°20' gemini",
+    "neptune": "1°42' aries",
+    "pluto": "4°18' aquarius"
+   },
+   "retrograde": [
+    "jupiter",
+    "uranus"
+   ],
+   "aspects": [
+    [
+     "sun",
+     "square",
+     "moon"
+    ],
+    [
+     "sun",
+     "conjunction",
+     "mercury"
+    ],
+    [
+     "sun",
+     "trine",
+     "mars"
+    ],
+    [
+     "sun",
+     "square",
+     "saturn"
+    ],
+    [
+     "moon",
+     "square",
+     "mercury"
+    ],
+    [
+     "moon",
+     "opposition",
+     "saturn"
+    ],
+    [
+     "mercury",
+     "trine",
+     "mars"
+    ],
+    [
+     "mercury",
+     "square",
+     "saturn"
+    ],
+    [
+     "uranus",
+     "sextile",
+     "neptune"
+    ],
+    [
+     "uranus",
+     "trine",
+     "pluto"
+    ]
+   ]
+  },
+  "iching-integration": {
+   "planets": {
+    "sun": "9°07' capricorn",
+    "moon": "9°38' libra",
+    "mercury": "8°02' capricorn",
+    "venus": "22°19' scorpio",
+    "mars": "9°43' virgo",
+    "jupiter": "26°30' leo",
+    "saturn": "8°17' aries",
+    "uranus": "2°20' gemini",
+    "neptune": "1°42' aries",
+    "pluto": "4°19' aquarius"
+   },
+   "retrograde": [
+    "jupiter",
+    "uranus"
+   ],
+   "aspects": [
+    [
+     "sun",
+     "square",
+     "moon"
+    ],
+    [
+     "sun",
+     "conjunction",
+     "mercury"
+    ],
+    [
+     "sun",
+     "trine",
+     "mars"
+    ],
+    [
+     "sun",
+     "square",
+     "saturn"
+    ],
+    [
+     "moon",
+     "square",
+     "mercury"
+    ],
+    [
+     "moon",
+     "opposition",
+     "saturn"
+    ],
+    [
+     "mercury",
+     "trine",
+     "mars"
+    ],
+    [
+     "mercury",
+     "square",
+     "saturn"
+    ],
+    [
+     "uranus",
+     "sextile",
+     "neptune"
+    ],
+    [
+     "uranus",
+     "trine",
+     "pluto"
+    ]
+   ]
+  }
+ }
+}
