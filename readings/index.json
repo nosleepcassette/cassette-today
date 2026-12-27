@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T12:23:07Z",
+  "updated": "2026-12-27T12:38:13Z",
   "dates": {
     "2026-12-26": {
       "single-card": "Justice",
@@ -23,6 +23,18 @@
         "Three of Cups",
         "Six of Cups (reversed)",
         "Watching (#20"
+      ]
+    },
+    "2026-12-24": {
+      "single-card": "The Fool",
+      "three-card": "Four of Pentacles · Nine of Swords (reversed) · Queen of Pentacles",
+      "iching-integration": "Bringing Together (#45)",
+      "tags": [
+        "The Fool",
+        "Four of Pentacles",
+        "Nine of Swords (reversed)",
+        "Queen of Pentacles",
+        "Bringing Together (#45"
       ]
     },
     "2026-12-23": {
