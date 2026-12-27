@@ -22,7 +22,7 @@ window.nscFit=()=>{
  let key,draw;
  root.style.setProperty('--u',unit+'px');
  if(small){
-  const extra=Math.max(0,Math.floor(((innerHeight-94)/unit-172)/2));
+  const extra=Math.max(0,Math.floor(((innerHeight-94-(window.nscReserve||0))/unit-172)/2));
   root.style.setProperty('--grow',2*unit*extra+'px');
   key='p'+extra;draw=()=>{phone??=window.NSCMachine.map(r=>html(cells([r])[0]));return repeat(phone,55,1,extra)};
  }else{

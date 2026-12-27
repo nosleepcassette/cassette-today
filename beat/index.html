@@ -88,6 +88,24 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none}
 </style>
 <link rel="stylesheet" href="../studio.css">
 <link rel="stylesheet" href="../deck/phosphor.css">
+<style>
+/* The tape deck under a phone's screen, cut from the same drawing as the desktop rack.
+   app.js (pocket) sizes it: --a is the cassette's unit, --b the keys', --dx/--dy the corner, --dh the height. */
+#pocket{display:none}
+@media screen{
+body.pocket #pocket{display:block;position:fixed;left:var(--dx);top:var(--dy);pointer-events:none;user-select:none}
+html.large #pocket{display:none!important}
+#pocket div{position:absolute;overflow:hidden;isolation:isolate;background:#030303}
+#pocket pre{margin:0;font:16px/16px Phoenix,monospace;letter-spacing:0;font-kerning:none;font-variant-ligatures:none;transform-origin:0 0;white-space:pre;width:max-content}
+html:root[data-theme]:not([data-theme=mono]) #pocket div::after{content:'';position:absolute;inset:0;mix-blend-mode:multiply;background:var(--plastic)}
+html:root[data-theme]:not([data-theme=mono]) #pocket .door::after{background:linear-gradient(var(--tape) 0 0) calc(8 * var(--a)) calc(7 * var(--a)) / calc(37 * var(--a)) calc(17 * var(--a)) no-repeat,var(--plastic)}
+#pocket p{position:absolute;margin:0;font:15px/1 var(--font);color:var(--side);white-space:nowrap}
+html:not(.large) body.pocket #beat-play{display:none} /* the deck's own ▶ is right there */
+body.pocket .tape-door{display:block;--u:var(--a);--x:var(--dx);--y:var(--dy);--px:3;--py:2}
+body.pocket .transport{display:grid;--u:var(--b);--x:var(--kx);--y:var(--ky);--px:3;--py:2;--h:15}
+body.pocket .meters{display:block;left:auto;right:var(--dx);top:var(--dy);width:auto;height:auto;font:13px/13px var(--font);text-align:left;min-width:5ch}
+}
+</style>
 <script src="../deck/config.js"></script>
 <script src="../deck/deck.js" defer></script>
 </head>

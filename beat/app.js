@@ -111,6 +111,7 @@ function hand(t) { const o = Math.floor(AN.asc / 30) * 30, [x, y] = xy(o + t * 3
 /* ---------- playback: Web Audio, looping the whole phrase ---------- */
 function play() {
   const a = AUD[sty]; if (!a) return;
+  try { if (navigator.audioSession) navigator.audioSession.type = "playback"; } catch (e) {}   // iPhones: play even with the ringer off
   actx = actx || new (window.AudioContext || window.webkitAudioContext)();
   actx.resume();
   const buf = actx.createBuffer(2, a.L.length, NB.SR); buf.copyToChannel(a.L, 0); buf.copyToChannel(a.R, 1);
@@ -133,7 +134,7 @@ function tick() {
           if (p > last && p <= pos) { flashes.push({ lon: o + e.t * 360, v: e.voice, why: e.why, a: e.vel, born: performance.now() });
             if (e.voice !== "hat") { const d = document.createElement("div"); d.innerHTML = `<i style="color:${VC[e.voice] || "#e9feff"}">${esc(e.voice)}</i>${esc(e.why)}`;
               $("log").prepend(d); while ($("log").children.length > 14) $("log").lastChild.remove(); } } }
-        last = pos;
+        last = pos; deckLine(bi + 1);
         $("barinfo").textContent = `bar ${bi + 1} of ${n}: ${D.phrase[bi] === 1 ? "your natal chart" : `your ${D.phrase[bi]}th-harmonic chart (every longitude ×${D.phrase[bi]})`.replace("2th", "2nd").replace("3th", "3rd")}`;
       }
     }
@@ -167,12 +168,44 @@ function deckTake() {
   const set = (b, name, fn) => { b.title = name; b.setAttribute("aria-label", name); b.onclick = fn; };
   set(k.play, "Play the beat", () => src || play()); set(k.stop, "Stop the beat", stop);
   set(k.back, "Previous sound", () => step(-1)); set(k.forward, "Next sound", () => step(1));
+  pocket(); addEventListener("resize", pocket);
 }
+/* On a phone the rack is hidden, so once there's a chart the screen gives up some height and the deck
+   sits under it: the cassette on the left, the keys on the right. The art is cut from the wide drawing. */
+const small = matchMedia("(max-width:920px),(max-height:540px)");
+function pocket() {
+  const on = small.matches && innerHeight >= 560, H = 100, W = Math.min(innerWidth - 20, 440), st = document.body.style;
+  document.body.classList.toggle("pocket", on); window.nscReserve = on ? H + 8 : 0;
+  const door = document.querySelector(".tape-door"), eject = document.querySelector(".transport [data-tapes]");
+  for (const [b, fn, name] of [[door, () => src ? stop() : play(), "Play or stop the beat"], [eject, eject0, "Eject: make another chart"]]) {
+    b.nsc = b.nsc || { fn: b.onclick, name: b.getAttribute("aria-label") };
+    b.onclick = on ? fn : b.nsc.fn; b.setAttribute("aria-label", on ? name : b.nsc.name); b.title = on ? name : b.nsc.name;
+  }
+  if (window.nscFit) nscFit();
+  if (!on) return;
+  const a = H / 36, kx = 50 * a + 6, b = (W - kx) / 68, dx = (innerWidth - W) / 2, kh = 18 * b;
+  for (const [k, v] of Object.entries({ a, b, dx, kx: dx + kx })) st.setProperty("--" + k, v + "px");
+  st.setProperty("--dy", `calc(100dvh - ${48 + H}px)`); st.setProperty("--ky", `calc(100dvh - ${48 + kh}px)`);
+  if (!deck.box) {
+    const cut = (x, y, w, h) => window.NSCWide.slice(y, y + h).map(row => { let at = 0, out = "";
+      for (const [v, s] of row) { const t = s.slice(Math.max(0, x - at), Math.max(0, x + w - at)); at += s.length; if (t) out += `<span style="color:rgb(${v},${v},${v})">${t}</span>`; }
+      return out; }).join("\n");
+    deck.box = document.createElement("div"); deck.box.id = "pocket"; deck.box.setAttribute("aria-hidden", "true");
+    deck.box.innerHTML = `<div class="door"><pre>${cut(270, 69, 50, 18)}</pre></div><div class="keys"><pre>${cut(270, 87, 68, 9)}</pre></div><p></p>`;
+    document.getElementById("apparatus").after(deck.box);
+  }
+  const [dr, ks, p] = deck.box.children;
+  const put = (el, x, y, w, h, u) => { el.style.cssText = `left:${x}px;top:${y}px;width:${w * u}px;height:${h * u}px`; el.firstChild.style.transform = `scale(${u / 8})`; };
+  put(dr, 0, 0, 50, 36, a); put(ks, kx, H - kh, 68, 18, b); p.style.cssText = `left:${kx + 3 * b}px;top:6px`;
+}
+function eject0() { stop(); $("form").scrollIntoView({ behavior: "smooth", block: "start" }); }
 function deckState() {
   if (!D) return; deckTake();
   if (deck.label) deck.label.textContent = `${NB.SIGNS[AN.rising].toUpperCase()} \u00a0•\u00a0 ${Math.round(D.bpm)}`;
   if (deck.keys.play) deck.keys.play.setAttribute("aria-pressed", !!src);
+  deckLine(src ? 1 : 0);
 }
+function deckLine(bar) { const t = bar ? `${sty} ${bar}/${D.phrase.length}` : AUD[sty] ? sty : "rendering"; if (deck.box && deck.line !== t) deck.box.lastChild.textContent = deck.line = t; }
 function deckMotion(now) {
   if (!src || !(window.deckControls ? deckControls.motion() : true)) return;
   const turn = Math.max(0, actx.currentTime - t0) / (240 / D.bpm) * 360;
