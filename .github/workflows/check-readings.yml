@@ -2,7 +2,7 @@
 name: check readings
 on:
   schedule:
-    - cron: "41 17 * * *"
+    - cron: "44 17 * * *"
   workflow_dispatch:
 permissions:
   contents: read

@@ -2,7 +2,7 @@
 name: write readings
 on:
   schedule:
-    - cron: "23 9,15,21 * * *"
+    - cron: "26 3,9,15,21 * * *"
   workflow_dispatch:
 permissions:
   contents: write
