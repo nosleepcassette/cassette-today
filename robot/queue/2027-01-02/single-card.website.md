@@ -62,7 +62,7 @@ a woman in white stands with an infinity symbol hovering over her head, gently t
 
 this card gets mixed up with brute force all the time, but it’s really about the quiet kind of control that doesn’t need to yell to be obeyed. she isn’t wrestling the beast into a cage or proving she can take a punch. she is just touching the sharpest part of it until the animal forgets it was supposed to bite. 
 
-today that means you win by being ridiculously calm while something loud happens around you. maybe it’s a tense message you decide not to reply to for six hours, or a argument where you just lower your voice until the other person has to stop shouting to hear you. i think the temptation today is to jump into the ring, but your actual leverage comes from staying completely still.
+today that means you win by being ridiculously calm while something loud happens around you. maybe it’s a tense message you decide not to reply to for six hours, or an argument where you just lower your voice until the other person has to stop shouting to hear you. i think the temptation today is to jump into the ring, but your actual leverage comes from staying completely still.
 
 the trouble with this card is that it can sell you a cheap version of martyrdom, where you sit there taking mistreatment and calling it your great inner patience. if you’re just letting someone chew on your arm while you smile, that isn’t Strength, it’s just being eaten. look at your hands today and notice if you’re actually guiding the animal or just letting it use you as a chew toy.
 

@@ -186,6 +186,7 @@ def tidy_text(t):
     t = re.sub(r"\b(the )(high priestess|hierophant|hanged man|empress|emperor|magician)\b",
                lambda m: m[1] + m[2].title(), t)
     t = re.sub(r"\bwheel of fortune\b", "Wheel of Fortune", t)
+    t = re.sub(r"\ba (?=[aeio]\w)(?!one|once|eu)", "an ", t)
     return re.sub(r"\bhexagram (\d+)", r"Hexagram \1", t)
 
 
@@ -193,12 +194,18 @@ SHAPE = {SINGLE: (["the card", "the sky", "what it means together"], 250),
          THREE: (["the spread", "the sky", "the thread"], 420),
          ICHING: (["the hexagram", "the sky", "synthesis"], 560)}
 STYLE = ["—", ";", "here's the thing", "honestly", "invites you", "asks you to", "reminds us", "the universe",
-         "hold space", "sit with", "best argument against", "journey", "yesterday", "last night", "christmas",
+         "hold space", "sit with", "argument against this", "best argument against", "argument against it", "the odd detail",
+         "the odd thing", "rewritten four times", "journey", "yesterday", "last night", "christmas",
          "new year", "solstice", "as a tarot reader", "clients"]
 ASPECT_WORDS = {w: name for name, words in {
     "trine": "trine trines trining", "square": "square squares squaring squared",
     "opposition": "opposition opposes opposing opposite", "sextile": "sextile sextiles sextiling",
     "conjunction": "conjunct conjunction conjoins"}.items() for w in words.split()}
+
+
+SENTENCE_STARTS = "A An And As At But If In It It's Maybe Sometimes That The There This Today What When You Your".split()
+MAJOR_WORDS = ("Fool|Magician|High|Empress|Emperor|Hierophant|Lovers|Chariot|Hermit|Hanged|Devil|Tower|Star|Moon|Sun|World|"
+               "Wheel|I Ching|Judgment|Image|Ace|Two|Three|Four|Five|Six|Seven|Eight|Nine|Ten|Page|Knight|Queen|King")
 
 
 def split_readings(text):
@@ -264,6 +271,11 @@ def check(text, d):
                 name = c["name"].lower()
                 if name not in bold or (name + " (reversed)" in bold) != c["reversed"]:
                     wrong.append(f"{kind}: {c['name']} should be {'reversed' if c['reversed'] else 'upright'} in the bold line")
+        if "close aspects:" in low or "sky facts" in low or part.count("°") > 6:
+            wrong.append(f"{kind}: don't list the sky facts, pick one or two and explain them")
+        shouted = re.findall(rf"(?:^|[.!?] )({'|'.join(SENTENCE_STARTS)})\b(?! (?:{MAJOR_WORDS})\b)", part, re.M)
+        if len(shouted) > 2:
+            wrong.append(f"{kind}: sentences start with capitals, write in lowercase except card and hexagram names")
         wrong += [f"{kind}: {e}" for e in sky_errors(part, d["sky"][kind])]
         clumsy += [f"{kind}: don't use \"{w}\"" for w in STYLE if w in low]
     return wrong, clumsy

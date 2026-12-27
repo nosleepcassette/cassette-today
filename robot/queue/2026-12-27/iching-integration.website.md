@@ -44,7 +44,7 @@ the I Ching steps in here to tell you that a quiet, stealthy exit isn’t how th
 
 the change into Hexagram 16 proves that what feels like an embarrassing or scary disruption right now leads directly into real movement. instead of tiptoeing around in the dark with stolen swords, you get to stand in the clear light of day and rally proper support for what comes next. the shock strips away your need for clever maneuvers and leaves you with genuine momentum.
 
-i think you should stop trying to cushion the blow or hide your next move under a blanket. off course, maybe you really do need a quiet, low key morning without any sudden drama or loud surprises. but avoiding the thunder just means you spend all your energy worrying about when the storm will hit, which is far more tiring than just letting it rain.
+i think you should stop trying to cushion the blow or hide your next move under a blanket. of course, maybe you really do need a quiet, low key morning without any sudden drama or loud surprises. but avoiding the thunder just means you spend all your energy worrying about when the storm will hit, which is far more tiring than just letting it rain.
 
 today, when something unexpected disrupts your carefully managed routine, don’t try to fix it right away or hide your reaction, but laugh out loud at the chaos and let the old setup break.
 
