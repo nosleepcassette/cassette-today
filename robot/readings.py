@@ -430,10 +430,8 @@ def status():
     if ahead < LOW_WATER:
         problems.append(f"only {ahead} day{'' if ahead == 1 else 's'} of readings left in the queue")
     # The page reads due pieces straight from the queue, so a late post only matters once it's a day old.
-    yesterday = (today - dt.timedelta(1)).isoformat()
-    with urllib.request.urlopen(f"https://cassette.help/readings/index.json?{int(time.time())}", timeout=60) as r:
-        if yesterday not in json.load(r)["dates"]:
-            problems.append("yesterday's reading was never posted")
+    if not is_complete(DAILY / (today - dt.timedelta(1)).isoformat()):
+        problems.append("yesterday's reading was never posted")
     print(f"{ahead} days queued after today")
     if problems:
         message = "cassette.help: " + " and ".join(problems) + "."
