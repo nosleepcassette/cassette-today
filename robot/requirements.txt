@@ -1,0 +1,2 @@
+augury @ git+https://github.com/nosleepcassette/augury@ed0fec63d568d123f4d65684f6274ec1dd4c61f1
+pyswisseph==2.10.3.2

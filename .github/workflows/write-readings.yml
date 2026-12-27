@@ -1,0 +1,27 @@
+# Keeps a week of readings waiting in robot/queue. Runs a few times a day because free Gemini has bad hours.
+name: write readings
+on:
+  schedule:
+    - cron: "23 9,15,21 * * *"
+  workflow_dispatch:
+  push:
+    branches: [claude/readings-robot]
+    paths: [robot/readings.py, robot/brief.txt, .github/workflows/write-readings.yml]
+permissions:
+  contents: write
+concurrency:
+  group: write-readings
+jobs:
+  write:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: ${{ github.ref_name }}
+      - run: python3 -m venv /tmp/venv && /tmp/venv/bin/pip install -q -r robot/requirements.txt
+      - run: /tmp/venv/bin/python robot/readings.py write
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - if: ${{ !cancelled() }}
+        run: 'robot/save.sh "readings: refill the queue"'

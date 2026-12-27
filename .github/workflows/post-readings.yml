@@ -1,0 +1,29 @@
+# Puts each queued reading up at its slot: 7am, 9am and noon Pacific. Needs no key and no other machine.
+# It runs often because GitHub starts scheduled jobs late or skips them, and each run posts whatever is due.
+name: post readings
+on:
+  schedule:
+    - cron: "7,37 14-21 * * *"
+    - cron: "7 0,4,8,12,23 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency:
+  group: post-readings
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          ref: ${{ github.ref_name }}
+      - run: python3 robot/readings.py post
+      - id: save
+        run: 'robot/save.sh "readings: post what is due"'
+      # A push made with the built-in token doesn't rebuild the site by itself.
+      - if: steps.save.outputs.pushed == 'true'
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+        env:
+          GH_TOKEN: ${{ github.token }}

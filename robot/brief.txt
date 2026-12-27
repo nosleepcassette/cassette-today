@@ -20,6 +20,13 @@ Examples of the sound (other cards, don't reuse the lines):
 "upright, it's someone on a cliff watching their ships come in. reversed, the ships don't come. so the safe option, the one where you wait, is the one that actually costs you."
 "Strength can dress exhaustion up as grace, too. if you've been calling your tiredness patience, i'd take another look at that picture."
 
+ALSO
+- Break each section into paragraphs of two to four sentences. The main section of each reading needs at least three paragraphs.
+- Put the picture in your own words. Don't copy the picture notes, and leave out details that do no work.
+- Don't announce your moves. Never write "the best argument against this reading" or "the odd detail is". Just make the argument, just point at the thing.
+- Don't mention what time it is, the holidays, the news, or yesterday's reading. The date is only there for you.
+- Reversed cards are upside down, so use that. Say what the picture does when it's flipped.
+
 DON'T
 - No strings of tiny sentences. No one-word sentences.
 - No em dashes, semicolons or colons. No lists of three. No "it's not x, it's y".
@@ -32,7 +39,7 @@ TODAY
 
 FORMAT
 Return only the three readings in markdown, with a line ===NEXT=== between them. No title, footer or notes.
-Reading 1, 280 to 360 words. ## the card, then **card name (orientation)** in bold on its own line, then the reading. ## the sky. ## what it means together.
-Reading 2, 480 to 620 words. ## the spread, then the three cards in bold on one line separated by " · ". ## the sky. ## the thread.
-Reading 3, 650 to 850 words. ## the hexagram, then the number and name in bold on its own line. ## the sky. ## synthesis. The synthesis ties the day's cards and the hexagram into one answer. Bring earlier cards back only where they do work.
-In each sky section pick one or two of the facts given, exactly as given, say what they mean in plain words, and connect them to the card. Never invent a placement.
+Reading 1, 280 to 360 words. Headings: ## the card, then **card name** in bold on its own line, with (reversed) after the name if it is, then the reading. ## the sky. ## what it means together.
+Reading 2, 480 to 620 words. Headings: ## the spread, then the three cards in bold on one line separated by " · ", with (reversed) after any that are, then past, present and future read as one line of thought. ## the sky. ## the thread, which is only the conclusion, the counterargument and the thing to do.
+Reading 3, 650 to 850 words. Headings: ## the hexagram, then **Hexagram number, name** in bold on its own line, then the reading. ## the sky. ## synthesis, which ties the day's cards and the hexagram into one answer. Bring earlier cards back only where they do work.
+In each sky section pick one or two of the facts given for that reading, exactly as given, say what they mean in plain words, and connect them to the card. Never invent a placement or an aspect.
