@@ -3,9 +3,9 @@
    the only "dice" are hashes of the chart itself, so a chart always makes
    the same beat.
 
-   Pipeline:  analyse(chart) -> compose(A, style) -> render(A, comp) -> {L, R}
-              + toMidi(comp), toWav(L, R), reading(A, comps)
-   Works in a page (window.NB) and in a Web Worker (self.NB). */
+   Pipeline:  analyse(chart) -> compose(A, style, opts) -> events that rig.js plays
+              + makeSynth(style, seed).hit(event) for one drum sound
+              + toMidi(comp), toWav(L, R), reading(A, comps) */
 (function (root) {
 "use strict";
 const SR = 44100;
@@ -94,8 +94,13 @@ function tempoFor(A, style) {
 }
 
 /* ---------------------------------------------------------------- 2. compose */
-function compose(A, style) {
-  const S = STYLES[style], G = S.grid;
+/* opts.grid    steps in a bar, if not the style's own
+   opts.asc     read this chart against someone else's Ascendant (the second person in a two-chart beat)
+   opts.second  leave out the parts the two charts share: downbeat, hats, house cusps, crash */
+const NEED = { Saturn: 0, Sun: .08, Mars: .16, Moon: .24, Node: .28, Venus: .32, Pluto: .34, Mercury: .38, Jupiter: .42, Neptune: .46, Uranus: .5, Lilith: .54 };
+function compose(A, style, opts = {}) {
+  const S = STYLES[style], G = opts.grid || S.grid, asc = opts.asc ?? A.asc;
+  const hats = G === S.grid ? S.hats : G === 48 ? 0 : G;
   let q = S.q;
   if (style === "tape") q = q - 0.25 * A.modes.mutable + 0.15 * A.modes.cardinal;   // mutable drags, cardinal pushes
   const bpm = tempoFor(A, style);
@@ -103,42 +108,44 @@ function compose(A, style) {
   const angVel = { 1: 1, 4: 1, 7: 1, 10: 1, 2: .85, 5: .85, 8: .85, 11: .85 };
   const events = [];
   S.phrase.forEach((h, b) => {
-    const origin = Math.floor(norm(A.asc * h) / 30) * 30;       // beat one = start of the rising sign
+    const origin = Math.floor(norm(asc * h) / 30) * 30;         // beat one = start of the rising sign
     const place = lon => {                                     // longitude -> fraction of the bar
       const t = pmod(norm(lon * h) - origin, 360) / 360;
       const slot = Math.floor(t * G), frac = t * G - slot;
-      return (slot + frac * (1 - q)) / G;                       // partial snap: the degree becomes drag
+      return { t: r((slot + frac * (1 - q)) / G, 5), s: slot, f: r(frac, 4) };   // partial snap: the degree becomes drag
     };
     const signPc = lon => Math.floor(norm(lon * h) / 30);      // Aries = C ... Pisces = B
-    const add = (lon, voice, vel, planet, why, pitch = null) => events.push({ bar: b, t: r(place(lon), 5), voice,
-      vel: r(Math.min(vel, 1), 3), planet, h, pan: r(-Math.cos(norm(lon * h - A.asc * h) * Math.PI / 180), 3), pitch, why });
-    add(origin, "kick", 1, "Asc", `downbeat = start of rising sign (${SIGN_NAMES[origin / 30]})`, signPc(origin));
+    // need = how far up the simple-to-busy slider has to be before this hit plays
+    const add = (lon, voice, vel, planet, why, pitch, need) => events.push({ bar: b, ...place(lon), voice, need,
+      vel: r(Math.min(vel, 1), 3), planet, h, pan: r(-Math.cos(norm(lon * h - asc * h) * Math.PI / 180), 3), pitch, why });
+    if (!opts.second) add(origin / h + 1e-7, "kick", 1, "Asc", `downbeat = start of rising sign (${SIGN_NAMES[origin / 30]})`, Math.floor(origin / 30), 0);
     for (const [p, voice] of Object.entries(VOICE)) {
       const lon = A.P[p], v = angVel[A.house[p]] ?? .72;
-      add(lon, voice, v, p, `${p} ${fmt(lon)} house ${A.house[p]}`, signPc(lon));
-      if (p === "Saturn") add(lon + 180, "snare", v * .9, p, "Saturn's polar point (backbeat mirror)", signPc(lon + 180));
+      add(lon, voice, v, p, `${p} ${fmt(lon)} house ${A.house[p]}`, signPc(lon), NEED[p]);
+      if (p === "Saturn") add(lon + 180, "snare", v * .9, p, "Saturn's polar point (backbeat mirror)", signPc(lon + 180), NEED[p]);
     }
-    for (const a of A.aspects) {                               // aspects -> n-fold polyrhythm
+    A.aspects.forEach((a, rank) => {                               // aspects -> n-fold polyrhythm
       const car = a.carrier, lon = A.P[car], voice = VOICE[car];
       const gate = hval(A.key, a.a, a.b, a.name, b) * .8;
-      if (a.tight < gate) continue;                            // loose aspects only in some bars
-      const vel = .3 + .5 * a.tight;
-      if (a.n === 1) { add(lon + a.orb * 1.5, voice, vel * .6, car, `flam: ${a.a} conjunct ${a.b} (orb ${pyn(a.orb)})`, signPc(lon)); continue; }
+      if (a.tight < gate) return;                            // loose aspects only in some bars
+      const vel = .3 + .5 * a.tight, need = r(.56 + .4 * rank / A.aspects.length, 3);   // tightest first
+      if (a.n === 1) { add(lon + a.orb * 1.5, voice, vel * .6, car, `flam: ${a.a} conjunct ${a.b} (orb ${pyn(a.orb)})`, signPc(lon), need); return; }
       for (let k = 1; k < a.n; k++)
-        add(lon + k * 360 / a.n, voice, vel, car, `${a.a} ${a.name} ${a.b} (orb ${pyn(a.orb)}) -> ${a.n}-fold, copy ${k}`, signPc(lon + k * 360 / a.n));
-    }
-    if (S.hats) {                                              // hats = the zodiac ticking past
+        add(lon + k * 360 / a.n, voice, vel, car, `${a.a} ${a.name} ${a.b} (orb ${pyn(a.orb)}) -> ${a.n}-fold, copy ${k}`, signPc(lon + k * 360 / a.n), need);
+    });
+    if (hats && !opts.second) {                                              // hats = the zodiac ticking past
       const occ = new Array(12).fill(0);
       for (const p of PLANETS) occ[Math.floor(pmod(norm(A.P[p] * h) - origin, 360) / 30)]++;
-      for (let k = 0; k < S.hats; k++) {
-        const seg = Math.floor(k * 12 / S.hats), sgn = (origin / 30 + seg) % 12;
+      for (let k = 0; k < hats; k++) {
+        const seg = Math.floor(k * 12 / hats), sgn = (origin / 30 + seg) % 12;
         if (ELEMENTS[sgn % 4] === weak && occ[seg] === 0) continue;
-        events.push({ bar: b, t: k / S.hats, voice: "hat", h, vel: r(Math.min(.22 + .2 * occ[seg] + (k % (S.hats / 4) === 0 ? .12 : 0), .9), 3),
+        events.push({ bar: b, t: k / hats, s: k * G / hats, f: 0, need: k % (hats / 4) === 0 ? .2 : k % 2 === 0 ? .3 : .45, voice: "hat", h, vel: r(Math.min(.22 + .2 * occ[seg] + (k % (hats / 4) === 0 ? .12 : 0), .9), 3),
           planet: "zodiac", pan: r(.3 * Math.sin(k), 3), pitch: null, why: `${SIGN_NAMES[sgn]} passing (${occ[seg]} planets)` });
       }
     }
-    A.cusps.forEach((c, i) => add(c, "cusp", .14 + ([0, 3, 6, 9].includes(i) ? .12 : 0), `H${i + 1}`, `house ${i + 1} cusp ${fmt(c)}`));
-    if (b === 0) add(A.mc, "crash", .8, "MC", `Midheaven ${fmt(A.mc)}`);
+    if (opts.second) return;
+    A.cusps.forEach((c, i) => add(c, "cusp", .14 + ([0, 3, 6, 9].includes(i) ? .12 : 0), `H${i + 1}`, `house ${i + 1} cusp ${fmt(c)}`, null, .8));
+    if (b === 0) add(A.mc, "crash", .8, "MC", `Midheaven ${fmt(A.mc)}`, null, .36);
   });
   events.sort((x, y) => x.bar - y.bar || x.t - y.t);
   const chord = [...new Set(["Sun", "Moon", "Venus"].map(p => Math.floor(A.P[p] / 30)))].sort((a, b) => a - b);
@@ -258,102 +265,6 @@ function makeSynth(style, seed) {
   }
   return { hit, R };
 }
-// small Freeverb-style reverb (8 combs + 4 allpasses per side); room size from `sec`
-function reverb(L, R, sec) {
-  const combs = [1116, 1188, 1277, 1356, 1422, 1491, 1557, 1617], aps = [556, 441, 341, 225];
-  const fb = Math.min(.96, .7 + .09 * sec), damp = .3;
-  const side = (x, spread) => {
-    const out = new Float32Array(x.length);
-    for (const d0 of combs) { const d = d0 + spread, buf = new Float32Array(d); let idx = 0, st = 0;
-      for (let i = 0; i < x.length; i++) { const o = buf[idx]; st = o * (1 - damp) + st * damp;
-        buf[idx] = x[i] * .015 + st * fb; out[i] += o; if (++idx >= d) idx = 0; } }
-    for (const d0 of aps) { const d = d0 + spread, buf = new Float32Array(d); let idx = 0;
-      for (let i = 0; i < x.length; i++) { const b = buf[idx], o = -out[i] + b; buf[idx] = out[i] + b * .5; out[i] = o; if (++idx >= d) idx = 0; } }
-    return out;
-  };
-  return [side(L, 0), side(R, 23)];
-}
-
-function render(A, comp, minSec = 42, onProgress) {
-  const style = comp.style, syn = makeSynth(style, A.seed);
-  const bar = 4 * 60 / comp.bpm, nbar = comp.phrase.length;
-  const reps = Math.max(1, Math.ceil(minSec / (bar * nbar)));
-  const len = Math.floor((bar * nbar * reps + 3) * SR);
-  let L = new Float32Array(len), Rt = new Float32Array(len);
-  // choke groups: a new hit cuts the last one's tail (808s, open/closed hats)
-  const CHOKE = { hat: "hh", ohat: "hh" };
-  if (style === "blowout") Object.assign(CHOKE, { kick: "808", kick2: "808", sub: "808" });
-  const buses = {}; for (const g of new Set(Object.values(CHOKE))) buses[g] = { l: new Float32Array(len), r: new Float32Array(len), end: 0 };
-  const fadeN = Math.floor(.006 * SR), stut = [];
-  for (let rep = 0; rep < reps; rep++) {
-    for (const e of comp.events) {
-      let at = (rep * nbar + e.bar + e.t) * bar;
-      if (e.voice === "stutter") { stut.push([at, e.vel]); continue; }
-      const y = syn.hit(e, A, comp);
-      if (e.voice === "wash" && style !== "static") at -= y.length / SR;
-      const i0 = Math.max(0, Math.floor(at * SR)), a = (e.pan * .8 + 1) * Math.PI / 4, gl = Math.cos(a), gr = Math.sin(a);
-      const g = CHOKE[e.voice];
-      let tl = L, tr = Rt;
-      if (g) { const B = buses[g]; tl = B.l; tr = B.r;
-        // fade the ringing tail over 6 ms, then silence it up to where it would have ended
-        for (let k = i0; k < Math.min(B.end, len); k++) { const f = k - i0 < fadeN ? 1 - (k - i0) / fadeN : 0; tl[k] *= f; tr[k] *= f; }
-        B.end = Math.max(B.end, i0 + y.length); }
-      for (let k = 0; k < y.length && i0 + k < len; k++) { tl[i0 + k] += y[k] * gl; tr[i0 + k] += y[k] * gr; }
-    }
-    if (onProgress) onProgress((rep + 1) / (reps + 1));
-  }
-  for (const g in buses) for (let i = 0; i < len; i++) { L[i] += buses[g].l[i]; Rt[i] += buses[g].r[i]; }
-  // Uranus: grab a 1/32 slice right before the hit and machine-gun it
-  const sl = Math.floor(bar / 32 * SR);
-  for (const [at, v] of stut) { const i = Math.floor(at * SR); if (i - sl < 0) continue;
-    const cl = L.slice(i - sl, i), cr = Rt.slice(i - sl, i), n = style === "tape" ? 4 : 8;
-    for (let k = 0; k < n; k++) { const j = i + k * sl; if (j + sl > len) break; const w = v * (1 - k / (n + 2));
-      for (let m = 0; m < sl; m++) { L[j + m] = L[j + m] * (1 - v) + cl[m] * w; Rt[j + m] = Rt[j + m] * (1 - v) + cr[m] * w; } } }
-  // Neptune's house + water sets how wet it gets
-  const wet = .18 + ([4, 8, 12].includes(A.house.Neptune) ? .15 : 0) + .1 * A.elements.water;
-  const R2 = rng(A.seed + 7);
-  const addRev = (sec, amt) => { const [wl, wr] = reverb(L, Rt, sec); for (let i = 0; i < len; i++) { L[i] += wl[i] * amt; Rt[i] += wr[i] * amt; } };
-  if (style === "tape") {
-    addRev(1.6, wet); L = lp(L, 7500); Rt = lp(Rt, 7500);
-    // wow + flutter: read through a wobbling delay line
-    const oL = new Float32Array(len), oR = new Float32Array(len);
-    for (let i = 0; i < len; i++) { const t = i / SR;
-      const p = Math.max(0, i - ((.0018 * Math.sin(2 * Math.PI * .45 * t) + .00025 * Math.sin(2 * Math.PI * 6.1 * t)) * SR + 100));
-      const i0 = Math.floor(p), f = p - i0, i1 = Math.min(i0 + 1, len - 1);
-      oL[i] = L[i0] * (1 - f) + L[i1] * f; oR[i] = Rt[i0] * (1 - f) + Rt[i1] * f; }
-    const hs = .006 * (1 + 2 * A.elements.water);
-    const hissL = lp(new Float32Array(len).map(() => R2.g()), 5000), hissR = lp(new Float32Array(len).map(() => R2.g()), 5000);
-    const crL = lp(new Float32Array(len).map(() => R2.u() > .9994 ? R2.g() * .15 : 0), 4000), crR = lp(new Float32Array(len).map(() => R2.u() > .9994 ? R2.g() * .15 : 0), 4000);
-    for (let i = 0; i < len; i++) { L[i] = Math.tanh(oL[i] * 2) / 1.1 + hissL[i] * hs + crL[i]; Rt[i] = Math.tanh(oR[i] * 2) / 1.1 + hissR[i] * hs + crR[i]; }
-  } else if (style === "blowout") {
-    addRev(.7, wet * .5); L = hp(L, 28); Rt = hp(Rt, 28);
-    for (const ch of [L, Rt]) {
-      for (let i = 0; i < len; i++) ch[i] = Math.tanh(ch[i] * 1.8);
-      const src = ch.slice();
-      for (let i = 0; i < len; i++) { const c = Math.round(src[i - (i % 4)] * 24) / 24;     // 4x downsample + crush
-        ch[i] = Math.max(-.92, Math.min(.92, .75 * src[i] + .25 * c)); }
-    }
-  } else {
-    // static: brown-noise wall with the beat cut out of it, plus aspect drones
-    let env = new Float32Array(len); for (let i = 0; i < len; i++) env[i] = Math.abs(L[i]) + Math.abs(Rt[i]);
-    env = lp(env, 30); const srt = Float32Array.from(env).sort(), p60 = srt[Math.floor(len * .6)] + 1e-9;
-    const wall = [0, 1].map(() => { let acc = 0; const w = new Float32Array(len); for (let i = 0; i < len; i++) { acc += R2.g(); w[i] = acc; }
-      const h = hp(w, 40); let m = 1e-9; for (const x of h) m = Math.max(m, Math.abs(x)); return h.map(x => x / m); });
-    const drone = new Float32Array(len);
-    for (const a of A.aspects.slice(0, 8)) { const f = COUSTO[a.carrier] * (a.n % 2 ? 2 : 1);
-      for (let i = 0; i < len; i++) { const t = i / SR; const gate = Math.sin(2 * Math.PI * a.n * t / bar) >= 0 ? 1 : 0;
-        drone[i] += Math.sin(2 * Math.PI * f * t) * gate * a.tight * .15; } }
-    for (let i = 0; i < len; i++) { const d = .35 * (1 - Math.sqrt(Math.min(1, Math.max(0, env[i] / p60))));
-      L[i] += wall[0][i] * d + drone[i] * .8; Rt[i] += wall[1][i] * d + drone[i]; }
-    addRev(2.5, wet);
-    for (let i = 0; i < len; i++) { L[i] = Math.tanh(L[i] * 2.5); Rt[i] = Math.tanh(Rt[i] * 2.5); }
-  }
-  let m = 1e-9; for (let i = 0; i < len; i++) m = Math.max(m, Math.abs(L[i]), Math.abs(Rt[i]));
-  const g = .89 / m; for (let i = 0; i < len; i++) { L[i] *= g; Rt[i] *= g; }
-  if (onProgress) onProgress(1);
-  return { L, R: Rt, sec: len / SR };
-}
-
 /* ---------------------------------------------------------------- 4. exports */
 function toWav(L, R) {                                         // 16-bit stereo PCM
   const n = L.length, buf = new ArrayBuffer(44 + n * 4), d = new DataView(buf);
@@ -411,5 +322,5 @@ function reading(A, comps) {
 }
 
 root.NB = { SR, SIGNS, SIGN_NAMES, ELEMENTS, VOICE, STYLES, NATIVE, PLANETS, fmt, parsePos, norm, hash32,
-  analyse, compose, render, toWav, toMidi, reading };
+  analyse, compose, makeSynth, SPEED, ASPECTS, sep, toWav, toMidi, reading };
 })(typeof self !== "undefined" ? self : globalThis);

@@ -77,6 +77,29 @@ a.btn{display:inline-flex;align-items:center;text-decoration:none}
 .log div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .log i{font-style:normal;display:inline-block;width:5.2em}
 .prog{height:5px;background:rgba(255,255,255,.08);margin-top:8px}.prog span{display:block;height:100%;width:0;background:var(--accent)}
+#result h3{font-weight:400;font-size:20px;color:var(--accent);margin:22px 0 8px}
+.knobs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:6px 20px;margin-top:20px}
+.knob{display:grid;grid-template-columns:1fr auto;font-size:17px;align-items:baseline}.knob[hidden]{display:none}.knob output{color:var(--dim);font-size:15px}.knob input{grid-column:1/-1}
+#result input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:40px;background:none;margin:0;cursor:pointer;touch-action:pan-y}
+#result input[type=range]::-webkit-slider-runnable-track{height:8px;background:repeating-linear-gradient(90deg,var(--accent) 0 2px,transparent 2px 10px);border:solid var(--border);border-width:1px 0}
+#result input[type=range]::-moz-range-track{height:8px;background:repeating-linear-gradient(90deg,var(--accent) 0 2px,transparent 2px 10px)}
+#result input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:18px;height:30px;margin-top:-12px;background:var(--plastic,var(--accent));border:0;border-radius:0;box-shadow:inset 0 0 0 2px #0007,inset 8px 0 0 #0000,inset -8px 0 0 #0003}
+#result input[type=range]::-moz-range-thumb{width:18px;height:30px;background:var(--plastic,var(--accent));border:0;border-radius:0}
+#result input[type=range]:focus-visible{outline:2px dashed var(--accent)}
+.mix{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:4px 28px}
+.strip{display:grid;grid-template-columns:minmax(0,9.2em) minmax(0,1fr) 40px 40px;gap:8px;align-items:center;border-bottom:1px solid rgba(255,255,255,.06);background:linear-gradient(90deg,var(--glow) 0 0) 0 100%/calc(var(--lv,0) * 100%) 2px no-repeat}
+.strip button{font:inherit;min-height:44px;background:none;color:var(--fg);border:0;cursor:pointer;padding:0}
+.hear{text-align:left;line-height:1.05}.hear b{display:block;font-weight:400;font-size:18px}.hear span{display:block;color:var(--dim);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.strip .m,.strip .s{border:1px solid var(--border);min-height:36px;color:var(--dim)}.strip .m[aria-pressed=true]{background:#ff5a36;color:#050505}.strip .s[aria-pressed=true]{background:var(--accent);color:#050505}
+.btn[aria-pressed=true]{background:var(--accent);color:#050505}.rec[aria-pressed=true]{background:#ff5a36}
+.secs{display:flex;gap:3px;margin:10px 0;overflow-x:auto}.secs button{position:relative;flex:1 0 62px;height:84px;font:inherit;font-size:17px;color:var(--fg);background:rgba(255,255,255,.04);border:1px solid var(--border);cursor:pointer;padding:4px;overflow:hidden;text-align:left;display:flex;flex-direction:column}
+.secs small{color:var(--dim);font-size:13px}.secs i{position:absolute;left:0;right:0;bottom:0;background:var(--accent);opacity:.22;pointer-events:none}.secs button[aria-pressed=true]{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+@media(max-width:920px){.strip{grid-template-columns:7.4em minmax(0,1fr) 40px 40px}}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:0 28px}
+.plain{list-style:none;padding:0;margin:8px 0;font-size:17px;color:var(--side)}
+.hit{fill:transparent;cursor:pointer}.pad.two{stroke:var(--side)}.trace.link{stroke:var(--side)}#wh{touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.pairnote{color:var(--side);font-size:19px}
+[hidden]{display:none!important}
 .read p{margin:.5rem 0;max-width:70ch}
 .read ul{list-style:none;margin:.4rem 0}.read li{padding-left:1.4em;text-indent:-1.4em;margin:.2rem 0;max-width:70ch}
 .read li::before{content:"> ";color:var(--accent)}
@@ -142,10 +165,11 @@ body.pocket .meters{display:block;left:auto;right:var(--dx);top:var(--dy);width:
   <p class="lede">Enter a birth date, time and place. The zodiac wheel becomes one bar of 4/4 starting at the rising sign, each planet plays a drum where it sits, and each aspect repeats a drum around the bar. It's all computed on this device and nothing you type is sent anywhere.</p>
 
   <form id="form" autocomplete="off">
+    <p class="pairnote" id="pairnote" hidden>Now the other person's birth details. <button class="btn ghost" id="nopair" type="button">never mind</button></p>
     <div class="form">
       <div class="f"><label for="nm">name (just for the file names)</label><input id="nm" maxlength="40" placeholder="optional"></div>
-      <div class="f"><label for="dt">birth date</label><input id="dt" type="date" min="1800-01-01" max="2100-12-31" required></div>
-      <div class="f"><label for="tm">birth time (local clock)</label><input id="tm" type="time"></div>
+      <div class="f"><label for="dt">birth date</label><input id="dt" type="text"></div>
+      <div class="f"><label for="tm">birth time (local clock)</label><input id="tm" type="text"></div>
       <div class="f place"><label for="pl">birth place</label><input id="pl" placeholder="start typing a city" role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list"><div class="sugg" id="sugg" role="listbox"></div></div>
     </div>
     <label class="chk"><input type="checkbox" id="notime"> I don't know my birth time (uses a solar chart: Sun on the Ascendant)</label>
@@ -160,29 +184,69 @@ body.pocket .meters{display:block;left:auto;right:var(--dx);top:var(--dy);width:
     <div class="row"><button class="btn" id="go" type="submit">make my beat</button><span class="err" id="err" role="alert"></span></div>
   </form>
 
-  <section class="result" id="result" aria-live="polite">
+  <section class="result" id="result">
     <h2 class="drip" id="who">your chart</h2>
     <p class="meta" id="whosub"></p>
     <div class="top">
       <div>
+        <h3>start from</h3>
         <div class="tabs" id="tabs"></div>
         <div class="row"><button class="btn" id="beat-play" type="button" disabled>PLAY</button><div class="meta" id="meta"></div></div>
         <div class="wheel"><svg id="wh" viewBox="0 0 500 500" role="img" aria-label="Your chart wheel with a playhead"></svg></div>
-      </div>
-      <div>
-        <div class="log" id="log" style="margin-top:10px"></div>
         <div class="prog"><span id="prog"></span></div>
         <p class="meta" id="barinfo"></p>
-        <div class="row" style="margin-top:8px">
-          <button class="btn ghost" id="dlwav" type="button" disabled>download WAV</button>
-          <button class="btn ghost" id="dlmid" type="button" disabled>download MIDI</button>
-          <button class="btn ghost" id="dljson" type="button" disabled>pattern JSON</button>
-          <button class="btn ghost" id="share" type="button">copy link</button>
-          <a class="btn ghost" id="tochart" href="../chart/index.html">see the full chart</a>
-        </div>
-        <p class="meta" id="sharenote"></p>
+        <p class="meta">Tap a planet to play its drum.</p>
+        <div class="row"><button class="btn ghost rec" id="rec" type="button" aria-pressed="false">record my taps</button><button class="btn ghost" id="undo" type="button">undo</button><button class="btn ghost" id="wipe" type="button">clear</button></div>
+      </div>
+      <div>
+        <div class="knobs" id="knobs"></div>
+        <h3>kit <span class="meta" id="kitnote" role="status"></span></h3>
+        <div class="tabs" id="kits"></div>
+        <h3>steps in a bar</h3>
+        <div class="tabs" id="grids"></div>
       </div>
     </div>
+
+    <h3>mixer</h3>
+    <div class="mix" id="mix"></div>
+
+    <h3>song</h3>
+    <div class="row"><button class="btn ghost" id="songon" type="button" aria-pressed="false">song mode</button></div>
+    <div id="songrow" hidden>
+      <div class="secs" id="secs"></div>
+      <div class="row" id="secedit"><button class="btn ghost" type="button" data-do="name">rename</button><button class="btn ghost" type="button" data-do="less">shorter</button><button class="btn ghost" type="button" data-do="more">longer</button><button class="btn ghost" type="button" data-do="add">copy</button><button class="btn ghost" type="button" data-do="cut">remove</button></div>
+      <p class="meta">Tap a section, then move "simple to busy" to change how full it gets.</p>
+    </div>
+
+    <div class="duo">
+      <div>
+        <h3>two charts, one beat</h3>
+        <p class="meta">You play in the left ear and they play in the right. Where your planets touch, both drums hit together in the middle.</p>
+        <div class="row"><button class="btn ghost" id="pair" type="button">add a second chart</button><button class="btn ghost" id="unpair" type="button" hidden>remove</button></div>
+        <label class="knob" id="balrow" hidden><span>you</span><output>them</output><input type="range" id="bal" min="0" max="100"></label>
+        <ul class="plain" id="links"></ul>
+      </div>
+      <div>
+        <h3>today's sky</h3>
+        <p class="meta">Adds a drum wherever a planet overhead right now touches one of yours. It changes from day to day.</p>
+        <div class="row"><button class="btn ghost" id="sky" type="button" aria-pressed="false">add today's sky</button></div>
+        <ul class="plain" id="skylist"></ul>
+      </div>
+    </div>
+
+    <h3>take it with you</h3>
+    <div class="row">
+      <button class="btn ghost" id="dlwav" type="button">full mix (WAV)</button>
+      <button class="btn ghost" id="dlstems" type="button">separate tracks (zip)</button>
+      <button class="btn ghost" id="dlmid" type="button">MIDI</button>
+      <button class="btn ghost" id="clip" type="button">make a clip</button>
+      <button class="btn ghost" id="share" type="button">copy link</button>
+      <a class="btn ghost" id="tochart" href="../chart/index.html">see the full chart</a>
+    </div>
+    <p class="meta" id="sharenote" role="status"></p>
+
+    <h3>what's playing</h3>
+    <div class="log" id="log"></div>
     <div class="scroll"><table class="score" id="score"></table></div>
     <div class="scroll"><table class="score" id="asp"></table></div>
     <div class="read" id="read"></div>
@@ -201,7 +265,9 @@ body.pocket .meters{display:block;left:auto;right:var(--dx);top:var(--dy);width:
 <script src="astronomy.min.js"></script>
 <script src="chart.js"></script>
 <script src="natalbeat.js"></script>
+<script src="when.js"></script>
 <script src="birthform.js"></script>
+<script src="rig.js"></script>
 <script src="app.js"></script>
 <div class="transport" aria-label="Display controls">
  <button type="button" title="Previous" aria-label="Previous" id="back">◀◀</button>

@@ -43,11 +43,13 @@ function choose(c) {
   $("lat").value = c.lat; $("lon").value = c.lon; $("tz").value = c.tz; updHint();
 }
 
+// the date and time boxes take typing or taps; when.js turns either into 1990-08-29 and 14:30
+WHEN.init(); const DATE = WHEN.field($("dt"), "date"), TIME = WHEN.field($("tm"), "time");
 function readForm() {
-  const d = $("dt").value, t = $("tm").value, notime = $("notime").checked;
+  const d = DATE.get(), t = TIME.get(), notime = $("notime").checked;
   const lat = parseFloat($("lat").value), lon = parseFloat($("lon").value), tz = $("tz").value;
-  if (!d) throw "Pick a birth date.";
-  if (!notime && !t) throw "Add a birth time, or tick “I don't know my birth time”.";
+  if (!d) throw $("dt").value.trim() ? "Can't read that birth date. Try 8/29/1990." : "Add a birth date.";
+  if (!notime && !t) throw $("tm").value.trim() ? "Can't read that birth time. Try 2:30 pm." : "Add a birth time, or tick “I don't know my birth time”.";
   if (!isFinite(lat) || !isFinite(lon) || Math.abs(lat) > 90 || Math.abs(lon) > 180) throw "Pick a birth place from the list (or enter coordinates).";
   if (Math.abs(lat) > 66) throw "Births above the polar circles break the house math. Try the nearest city below 66°.";
   if (!tz) throw "Pick a time zone.";
@@ -72,13 +74,18 @@ const pack = f => [f.date, f.time, f.lat, f.lon, f.tz, (f.name || "").replace(/[
 async function fill(str) {                     // put packed birth data back in the form
   const [d, t, la, lo, tz, nm] = str.split("|");
   if (!/^\d{4}-\d\d-\d\d$/.test(d || "")) throw "bad date";
-  $("dt").value = d; $("tm").value = t || ""; $("notime").checked = !t; $("lat").value = la; $("lon").value = lo; $("nm").value = nm || "";
+  DATE.set(d); TIME.set(t || ""); $("notime").checked = !t; $("lat").value = la; $("lon").value = lo; $("nm").value = nm || "";
   await cities(); $("tz").value = tz; $("pl").value = `${(+la).toFixed(3)}, ${(+lo).toFixed(3)}`; updHint();
 }
 // on load / hash change: #b=... fills the form and submits it
 async function fromHash() {
   const m = /#b=([^&]+)/.exec(location.hash); if (!m) return;
   try { await fill(decodeURIComponent(m[1])); $("form").requestSubmit(); } catch (e) {}
+}
+function unpack(date, time, lat, lon, tz, name) {   // the same data, without going through the form
+  if (!/^\d{4}-\d\d-\d\d$/.test(date || "") || !isFinite(+lat) || !isFinite(+lon) || Math.abs(+lat) > 66) throw "bad birth data";
+  const [y, mo, dd] = date.split("-").map(Number), [hh, mi] = time ? time.split(":").map(Number) : [12, 0];
+  return { y, mo, dd, hh, mi, lat: +lat, lon: +lon, tz, notime: !time, name: (name || "").slice(0, 40), date, time: time || "" };
 }
 const hashFor = f => `#b=${encodeURIComponent(pack(f))}`;
 
@@ -99,5 +106,5 @@ function init(base) {
   window.addEventListener("hashchange", fromHash);
   fromHash();
 }
-window.BF = { init, readForm, buildChart, cities, pack, fill, hashFor, esc };
+window.BF = { init, readForm, buildChart, cities, pack, unpack, fill, DATE, TIME, hashFor, esc };
 })();

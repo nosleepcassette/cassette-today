@@ -136,8 +136,8 @@ ol.steps{margin:.4rem 0 1rem 1.4em;color:var(--dim);max-width:72ch}ol.steps li{m
   <form id="form" autocomplete="off">
     <div class="form">
       <div class="f"><label for="nm">name</label><input id="nm" maxlength="40" placeholder="optional"></div>
-      <div class="f"><label for="dt">birth date</label><input id="dt" type="date" min="1800-01-01" max="2100-12-31" required></div>
-      <div class="f"><label for="tm">birth time (local clock)</label><input id="tm" type="time"></div>
+      <div class="f"><label for="dt">birth date</label><input id="dt" type="text"></div>
+      <div class="f"><label for="tm">birth time (local clock)</label><input id="tm" type="text"></div>
       <div class="f place"><label for="pl">birth place</label><input id="pl" placeholder="start typing a city" role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list"><div class="sugg" id="sugg" role="listbox"></div></div>
     </div>
     <label class="chk"><input type="checkbox" id="notime"> I don't know my birth time (uses a solar chart: Sun on the Ascendant)</label>
@@ -210,6 +210,7 @@ ol.steps{margin:.4rem 0 1rem 1.4em;color:var(--dim);max-width:72ch}ol.steps li{m
 </main>
 <script src="../beat/astronomy.min.js"></script>
 <script src="../beat/chart.js"></script>
+<script src="../beat/when.js"></script>
 <script src="../beat/birthform.js"></script>
 <script src="../menu.js"></script>
 <script src="wheel.js?v=2"></script>
