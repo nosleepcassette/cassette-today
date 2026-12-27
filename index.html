@@ -822,8 +822,15 @@ body.chaos-glitch .card-name {
       return body.trim().length > 10 && !/^\s*<(?:!doctype|html)/i.test(body) ? body : false;
     } catch (_) { return false; }
   }
+  // A reading that's due but not posted yet is still in the queue, so read it from there.
+  // That keeps the page on time when GitHub's scheduled jobs run late.
   function day(date) {
-    return Promise.all(SLOTS.map(s => get('./readings/daily/'+date+'/'+s.file)));
+    const clock = pacific();
+    return Promise.all(SLOTS.map(async s => {
+      const md = await get('./readings/daily/'+date+'/'+s.file);
+      const due = date < clock.date || date === clock.date && clock.hour >= s.hour;
+      return md === null && due ? get('./robot/queue/'+date+'/'+s.file) : md;
+    }));
   }
   function fallbackTitle(md, key) {
     const intro = md.split(/^##\s+the sky/im)[0].replace(/```[^]*?```/g,'');

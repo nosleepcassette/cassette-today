@@ -1,4 +1,4 @@
-# Texts on Telegram and fails, which makes GitHub email the owner, if the queue is under 3 days or today's reading isn't on the site.
+# Texts on Telegram and fails, which makes GitHub email the owner, if the queue is under 3 days or posting has stopped.
 name: check readings
 on:
   schedule:

@@ -5,7 +5,7 @@ readings.py: keeps cassette.help's daily readings coming from GitHub Actions.
 
     write     draw and write any missing day, from two weeks back to a week ahead, into robot/queue/
     post      move whatever is due (Pacific time) from the queue to readings/daily/
-    status    print the queue, and send an alarm and exit 1 if it is short or today is missing
+    status    print the queue, and send an alarm and exit 1 if it is short or posting has stopped
 
 A day's draw is saved before it is written up and is never drawn twice.
 A write-up that fails the checks never reaches the queue.
@@ -429,10 +429,11 @@ def status():
     problems = []
     if ahead < LOW_WATER:
         problems.append(f"only {ahead} day{'' if ahead == 1 else 's'} of readings left in the queue")
-    if now().hour >= 8:
-        with urllib.request.urlopen(f"https://cassette.help/readings/index.json?{int(time.time())}", timeout=60) as r:
-            if today.isoformat() not in json.load(r)["dates"]:
-                problems.append("today's reading isn't on the site")
+    # The page reads due pieces straight from the queue, so a late post only matters once it's a day old.
+    yesterday = (today - dt.timedelta(1)).isoformat()
+    with urllib.request.urlopen(f"https://cassette.help/readings/index.json?{int(time.time())}", timeout=60) as r:
+        if yesterday not in json.load(r)["dates"]:
+            problems.append("yesterday's reading was never posted")
     print(f"{ahead} days queued after today")
     if problems:
         message = "cassette.help: " + " and ".join(problems) + "."
