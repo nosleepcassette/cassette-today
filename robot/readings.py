@@ -36,6 +36,7 @@ DAYS_AHEAD = 7
 LOW_WATER = 3
 MAX_CATCH_UP = 14
 TRIES_PER_DAY = 6
+WRITING_MINUTES = 45  # stop here and save, so a slow Gemini never costs the days already written
 
 MODELS = ["gemini-3.6-flash", "gemini-3.5-flash", "gemini-4-helium", "gemini-3.8-flash"]
 API = "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions"
@@ -167,7 +168,7 @@ def ask(model, messages):
     body = dict(model=model, messages=messages, max_tokens=16000, temperature=0.9, top_p=0.95, reasoning_effort="low")
     request = urllib.request.Request(API, json.dumps(body).encode(), {
         "Authorization": "Bearer " + os.environ["GEMINI_API_KEY"], "Content-Type": "application/json"})
-    with urllib.request.urlopen(request, timeout=300) as r:
+    with urllib.request.urlopen(request, timeout=180) as r:
         choice = json.load(r)["choices"][0]
     if choice.get("finish_reason") not in ("stop", None):
         raise ValueError(f"stopped early: {choice['finish_reason']}")
@@ -348,7 +349,11 @@ def days_to_write():
 
 def write():
     spent, failed = set(), []
+    stop_at = time.monotonic() + WRITING_MINUTES * 60
     for day in days_to_write():
+        if time.monotonic() > stop_at:
+            print("out of time, the next run picks up from here")
+            return
         folder = QUEUE / day.isoformat()
         folder.mkdir(parents=True, exist_ok=True)
         saved = folder / "draw.json"
