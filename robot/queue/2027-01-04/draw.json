@@ -1,0 +1,195 @@
+{
+ "date": "2027-01-04",
+ "drawn": "2026-12-28",
+ "single-card": [
+  {
+   "name": "Three of Wands",
+   "reversed": true,
+   "facts": "Three of Wands (reversed). Picture notes: a figure seen from behind on a high cliff, one hand on a planted wand, two more standing nearby, small ships crossing a yellow sea far below. It came up upside down. Traditional meaning: delays, obstacles, frustration, stalled growth, lack of foresight, scattered plans."
+  }
+ ],
+ "three-card": [
+  {
+   "name": "Eight of Pentacles",
+   "reversed": true,
+   "facts": "Eight of Pentacles (reversed). Picture notes: a craftsman on a bench hammering a star into a coin, five finished ones hanging on a post, one more on the floor, a town far behind. It came up upside down. Traditional meaning: perfectionism, boredom, lack of quality, cutting corners, drudgery, stalled development."
+  },
+  {
+   "name": "Page of Pentacles",
+   "reversed": true,
+   "facts": "Page of Pentacles (reversed). Picture notes: a young person in green standing in a field holding a coin up at eye level and staring at it, trees and mountains behind. It came up upside down. Traditional meaning: procrastination, lack of focus, missed opportunity, immaturity, poor follow-through, unrealistic plans."
+  },
+  {
+   "name": "Five of Wands",
+   "reversed": true,
+   "facts": "Five of Wands (reversed). Picture notes: five young men swinging wands at each other on rough ground, all tangled up, nobody obviously getting hit or winning. It came up upside down. Traditional meaning: conflict avoidance, inner tension, resentment, scattered effort, de-escalation, unresolved rivalry."
+  }
+ ],
+ "iching-integration": {
+  "hexagram": {
+   "number": 41,
+   "name": "Decreasing",
+   "chinese": "損",
+   "lines": [
+    [
+     true,
+     false
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     false
+    ]
+   ]
+  },
+  "relating": null,
+  "facts": "Hexagram 41, Decreasing. Mountain over Lake. Lines from bottom to top: solid, solid, broken, broken, broken, solid.\nJudgment: \"DECREASE combined with sincerity Brings about supreme good fortune Without blame. One may be persevering in this. It furthers one to undertake something. How is this to be carried out? One may use two small bowls for the sacrifice.\" Decrease does not under all circumstances mean something bad. Increase and decrease come in their own time. What matters here is to understand the time and not to try to cover up poverty with empty pretense. If a time of scanty resources brings out an inner truth, one must not feel ashamed of simplicity. For simplicity is then the very thing needed to provide inner strength for further undertakings. Indeed, there need by no concern if the outward beauty of the civilization, even the elaboration of religious forms, should have to suffer because of simplicity. One must draw on the strength of the inner attitude to compensate for what is lacking in externals; then the power of the content makes\nImage: \"At the foot of the mountain, the lake: The image of DECREASE. Thus the superior man controls his anger And restrains his instincts.\" The lake at the foot of the mountain evaporates. In this way it decreases to the benefit of the mountain, which is enriched by its moisture. The mountain stands as the symbol of stubborn strength that can harden into anger. The lake is the symbol of unchecked gaiety that can develop into passionate drives at the expense of the life forces. Therefore decrease is necessary; anger must be decreased by keeping still, the instincts must be curbed by restriction. By this decrease of the lower powers o\nNo lines change, so there's no second hexagram and the situation holds still."
+ },
+ "sky": {
+  "single-card": {
+   "planets": {
+    "sun": "14°00' capricorn",
+    "moon": "9°02' sagittarius",
+    "mercury": "15°45' capricorn",
+    "venus": "27°09' scorpio",
+    "mars": "10°12' virgo",
+    "jupiter": "26°12' leo",
+    "saturn": "8°28' aries",
+    "uranus": "2°11' gemini",
+    "neptune": "1°45' aries",
+    "pluto": "4°27' aquarius"
+   },
+   "retrograde": [
+    "jupiter",
+    "uranus"
+   ],
+   "aspects": [
+    [
+     "sun",
+     "conjunction",
+     "mercury"
+    ],
+    [
+     "moon",
+     "square",
+     "mars"
+    ],
+    [
+     "moon",
+     "trine",
+     "saturn"
+    ],
+    [
+     "venus",
+     "square",
+     "jupiter"
+    ],
+    [
+     "uranus",
+     "sextile",
+     "neptune"
+    ]
+   ]
+  },
+  "three-card": {
+   "planets": {
+    "sun": "14°06' capricorn",
+    "moon": "10°01' sagittarius",
+    "mercury": "15°53' capricorn",
+    "venus": "27°14' scorpio",
+    "mars": "10°13' virgo",
+    "jupiter": "26°11' leo",
+    "saturn": "8°29' aries",
+    "uranus": "2°11' gemini",
+    "neptune": "1°45' aries",
+    "pluto": "4°27' aquarius"
+   },
+   "retrograde": [
+    "jupiter",
+    "uranus"
+   ],
+   "aspects": [
+    [
+     "sun",
+     "conjunction",
+     "mercury"
+    ],
+    [
+     "moon",
+     "square",
+     "mars"
+    ],
+    [
+     "moon",
+     "trine",
+     "saturn"
+    ],
+    [
+     "venus",
+     "square",
+     "jupiter"
+    ],
+    [
+     "uranus",
+     "sextile",
+     "neptune"
+    ]
+   ]
+  },
+  "iching-integration": {
+   "planets": {
+    "sun": "14°13' capricorn",
+    "moon": "11°31' sagittarius",
+    "mercury": "16°05' capricorn",
+    "venus": "27°22' scorpio",
+    "mars": "10°13' virgo",
+    "jupiter": "26°11' leo",
+    "saturn": "8°29' aries",
+    "uranus": "2°11' gemini",
+    "neptune": "1°45' aries",
+    "pluto": "4°27' aquarius"
+   },
+   "retrograde": [
+    "jupiter",
+    "uranus"
+   ],
+   "aspects": [
+    [
+     "sun",
+     "conjunction",
+     "mercury"
+    ],
+    [
+     "moon",
+     "square",
+     "mars"
+    ],
+    [
+     "venus",
+     "square",
+     "jupiter"
+    ],
+    [
+     "uranus",
+     "sextile",
+     "neptune"
+    ]
+   ]
+  }
+ }
+}
