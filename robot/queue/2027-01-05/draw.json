@@ -1,0 +1,170 @@
+{
+ "date": "2027-01-05",
+ "drawn": "2026-12-29",
+ "single-card": [
+  {
+   "name": "Two of Swords",
+   "reversed": false,
+   "facts": "Two of Swords (upright). Picture notes: a blindfolded woman in white on a stone bench, two long swords crossed over her chest, a sea with rocks behind her and a crescent moon. Traditional meaning: stalemate, balance, guardedness, difficult choice, denial, truce."
+  }
+ ],
+ "three-card": [
+  {
+   "name": "Five of Pentacles",
+   "reversed": false,
+   "facts": "Five of Pentacles (upright). Picture notes: two poor people walking through snow, one on crutches with a bell around the neck, passing under a lit stained glass window, no door in sight. Traditional meaning: hardship, exclusion, poverty, worry, struggle, insecurity."
+  },
+  {
+   "name": "Knight of Wands",
+   "reversed": false,
+   "facts": "Knight of Wands (upright). Picture notes: a knight in armor with a salamander-patterned yellow surcoat on a rearing chestnut horse, a wand in his fist, desert and pyramids behind. Traditional meaning: action, adventure, boldness, passion, pursuit, movement."
+  },
+  {
+   "name": "The Magician",
+   "reversed": false,
+   "facts": "The Magician (upright). Picture notes: a figure in a red robe with one hand holding a wand up and the other pointing at the ground, an infinity sign over the head, a table with a cup, sword, wand and coin on it, roses and lilies around. Traditional meaning: manifestation, willpower, skill, focus, resourcefulness, action."
+  }
+ ],
+ "iching-integration": {
+  "hexagram": {
+   "number": 56,
+   "name": "Travelling",
+   "chinese": "旅",
+   "lines": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     true
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     false
+    ]
+   ]
+  },
+  "relating": {
+   "number": 35,
+   "name": "Proceeding Forward",
+   "chinese": "晉",
+   "lines": [
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     false
+    ]
+   ]
+  },
+  "facts": "Hexagram 56, Travelling. Fire over Mountain. Lines from bottom to top: broken, broken, solid, solid, broken, solid.\nJudgment: \"The Wanderer. Success through smallness. Perseverance brings good fortune to the wanderer. WHEN A man is a wanderer and stranger, he should not be gruff nor overbearing. He has no large circle of acquaintances, therefore he should not give himself airs. He must be cautious and reserved; in this way he protects himself from evil. If he is obliging toward others, he wins success.\" A wanderer has no fixed abode; his home is the road. Therefore he must take care to remain upright and steadfast, so that he sojourns only in the proper places, associating only with good people. Then he has good fortune and can go his way unmolested.\nImage: \"Fire on the mountain: The image of THE WANDERER. Thus the superior man Is clear-minded and cautious In imposing penalties, And protracts no lawsuits.\" When grass on a mountain takes fire, there is bright light. However, the fire does not linger in one place, but travels on to new fuel. It is a phenomenon of short duration. This is what penalties and lawsuits should be like. They should be a quickly passing matter, and must not be dragged out indefinitely. Prisons ought to be places where people are lodged only temporarily, as guests are. They must not become dwelling places.\nChanging line 3: \"The wanderer's inn burns down. He loses the steadfastness of his young servant. Danger.\" A truculent stranger does not know how to behave properly. He meddles in affairs and controversies that do not concern him; thus he loses his resting place. He treats his servant with aloofness and arrogance; thus he loses the man's loyalty. When a stranger in a strange land has no one left on whom he can rely, the situation becomes very dangerous.\nIt changes into Hexagram 35, Proceeding Forward, Fire over Earth. Judgment: \"PROGRESS. The powerful prince Is honored with horses in large numbers. In a single day he is granted audience three times. As an example of progress, this pictures a time when a powerful feudal lord rallies the other lords around the sovereign and pledges fealty and peace. The sovereign rewards him richly and invites him to a closer intimacy.\"\nExplain what each changing line says, and end up at the second hexagram."
+ },
+ "sky": {
+  "single-card": {
+   "planets": {
+    "sun": "15°02' capricorn",
+    "moon": "20°57' sagittarius",
+    "mercury": "17°22' capricorn",
+    "venus": "28°11' scorpio",
+    "mars": "10°16' virgo",
+    "jupiter": "26°07' leo",
+    "saturn": "8°31' aries",
+    "uranus": "2°10' gemini",
+    "neptune": "1°46' aries",
+    "pluto": "4°29' aquarius"
+   },
+   "retrograde": [
+    "jupiter",
+    "uranus"
+   ],
+   "aspects": [
+    [
+     "uranus",
+     "sextile",
+     "neptune"
+    ]
+   ]
+  },
+  "three-card": {
+   "planets": {
+    "sun": "15°07' capricorn",
+    "moon": "21°56' sagittarius",
+    "mercury": "17°30' capricorn",
+    "venus": "28°16' scorpio",
+    "mars": "10°16' virgo",
+    "jupiter": "26°07' leo",
+    "saturn": "8°31' aries",
+    "uranus": "2°09' gemini",
+    "neptune": "1°46' aries",
+    "pluto": "4°29' aquarius"
+   },
+   "retrograde": [
+    "jupiter",
+    "uranus"
+   ],
+   "aspects": [
+    [
+     "uranus",
+     "sextile",
+     "neptune"
+    ]
+   ]
+  },
+  "iching-integration": {
+   "planets": {
+    "sun": "15°14' capricorn",
+    "moon": "23°26' sagittarius",
+    "mercury": "17°43' capricorn",
+    "venus": "28°24' scorpio",
+    "mars": "10°17' virgo",
+    "jupiter": "26°06' leo",
+    "saturn": "8°32' aries",
+    "uranus": "2°09' gemini",
+    "neptune": "1°46' aries",
+    "pluto": "4°29' aquarius"
+   },
+   "retrograde": [
+    "jupiter",
+    "uranus"
+   ],
+   "aspects": [
+    [
+     "uranus",
+     "sextile",
+     "neptune"
+    ]
+   ]
+  }
+ }
+}
