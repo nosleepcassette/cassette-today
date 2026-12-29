@@ -1,14 +1,16 @@
 {
-  "updated": "2026-12-29T17:02:18Z",
+  "updated": "2026-12-29T20:02:17Z",
   "dates": {
     "2026-12-29": {
       "single-card": "The Moon (reversed)",
       "three-card": "Four of Cups · Nine of Wands · Ten of Pentacles (reversed)",
+      "iching-integration": "Contention (#6)",
       "tags": [
         "The Moon (reversed)",
         "Four of Cups",
         "Nine of Wands",
-        "Ten of Pentacles (reversed)"
+        "Ten of Pentacles (reversed)",
+        "Contention (#6"
       ]
     },
     "2026-12-28": {
