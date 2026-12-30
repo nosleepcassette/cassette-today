@@ -1,0 +1,175 @@
+{
+ "date": "2027-01-06",
+ "drawn": "2026-12-30",
+ "single-card": [
+  {
+   "name": "Eight of Wands",
+   "reversed": true,
+   "facts": "Eight of Wands (reversed). Picture notes: eight wands flying in parallel through a clear sky, angled down toward a river and green hills, no people at all. It came up upside down. Traditional meaning: delays, miscommunication, haste, disorder, stalled movement, frustration."
+  }
+ ],
+ "three-card": [
+  {
+   "name": "Seven of Wands",
+   "reversed": false,
+   "facts": "Seven of Wands (upright). Picture notes: a man on higher ground holding a wand across his body against six wands poking up from below, wearing two different shoes. Traditional meaning: defense, perseverance, conviction, courage, resistance, advantage."
+  },
+  {
+   "name": "Ten of Pentacles",
+   "reversed": true,
+   "facts": "Ten of Pentacles (reversed). Picture notes: an old man in a robe covered in grapes sitting at an archway petting two white dogs, a couple and a child behind him, ten coins laid over the whole scene. It came up upside down. Traditional meaning: instability, family conflict, loss, fragile legacy, short-term focus, mismanagement."
+  },
+  {
+   "name": "Justice",
+   "reversed": false,
+   "facts": "Justice (upright). Picture notes: a crowned figure in red seated between two pillars, a sword held straight up in the right hand, scales in the left, one white shoe poking out from under the robe. Traditional meaning: truth, fairness, accountability, balance, clarity, law."
+  }
+ ],
+ "iching-integration": {
+  "hexagram": {
+   "number": 19,
+   "name": "Approaching",
+   "chinese": "臨",
+   "lines": [
+    [
+     true,
+     true
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ]
+  },
+  "relating": {
+   "number": 7,
+   "name": "Multitude",
+   "chinese": "師",
+   "lines": [
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ]
+  },
+  "facts": "Hexagram 19, Approaching. Earth over Lake. Lines from bottom to top: solid, solid, broken, broken, broken, broken.\nJudgment: \"APPROACH has supreme success. Perseverance furthers. When the eighth month comes, . There will be misfortune.\" The hexagram as a whole points to a time of joyous, hopeful progress. Spring is approaching. Joy and forbearance bring high and low nearer together. Success is certain. But we must work with determination and perseverance to make full use of the propitiousness of the time. And on thing more: spring does not last forever. In the eighth month the aspects are reversed. Then only two strong, light lines are left; these do not advance but are in retreat (see next hexagram). We must take heed of this change in good time. If we meet evil before it becomes reality-before it has even begun to stir-we can master it.\nImage: \"The earth above the lake: The image of APPROACH. Thus the superior man is inexhaustible In his will to teach, And without limits In his tolerance and protection of the people.\" The earth borders upon the lake from above. This symbolizes the approach and condescension of the man of higher position to those beneath him. The two parts of the image indicate what his attitude toward these people will be. Just as the lake is inexhaustible in depth, so the sage is inexhaustible in his readiness to teach mankind, and just as the earth is boundlessly wide, sustaining and caring for all creatures on it, so the sage sustains and cares for all people and excludes no part of humani\nChanging line 1: \"Joint approach. Perseverance brings good fortune.\" The good begins to prevail and to find response in influential circles. This in turn is an incentive to men of ability. IT is well to join this upward trend, but we must not let ourselves be carried away by the current of the time; we must adhere perseveringly to what is right. This bring good fortune.\nIt changes into Hexagram 7, Multitude, Earth over Water. Judgment: \"THE ARMY. The army needs perseverance And a strong man. Good fortune without blame. An army is a mass that needs organization in order to become a fighting force.\"\nExplain what each changing line says, and end up at the second hexagram."
+ },
+ "sky": {
+  "single-card": {
+   "planets": {
+    "sun": "16°03' capricorn",
+    "moon": "2°49' capricorn",
+    "mercury": "19°00' capricorn",
+    "venus": "29°13' scorpio",
+    "mars": "10°19' virgo",
+    "jupiter": "26°03' leo",
+    "saturn": "8°34' aries",
+    "uranus": "2°08' gemini",
+    "neptune": "1°47' aries",
+    "pluto": "4°31' aquarius"
+   },
+   "retrograde": [
+    "jupiter",
+    "uranus"
+   ],
+   "aspects": [
+    [
+     "moon",
+     "square",
+     "neptune"
+    ],
+    [
+     "uranus",
+     "sextile",
+     "neptune"
+    ]
+   ]
+  },
+  "three-card": {
+   "planets": {
+    "sun": "16°08' capricorn",
+    "moon": "3°48' capricorn",
+    "mercury": "19°09' capricorn",
+    "venus": "29°18' scorpio",
+    "mars": "10°20' virgo",
+    "jupiter": "26°02' leo",
+    "saturn": "8°34' aries",
+    "uranus": "2°08' gemini",
+    "neptune": "1°47' aries",
+    "pluto": "4°31' aquarius"
+   },
+   "retrograde": [
+    "jupiter",
+    "uranus"
+   ],
+   "aspects": [
+    [
+     "uranus",
+     "sextile",
+     "neptune"
+    ]
+   ]
+  },
+  "iching-integration": {
+   "planets": {
+    "sun": "16°16' capricorn",
+    "moon": "5°17' capricorn",
+    "mercury": "19°21' capricorn",
+    "venus": "29°26' scorpio",
+    "mars": "10°20' virgo",
+    "jupiter": "26°02' leo",
+    "saturn": "8°34' aries",
+    "uranus": "2°08' gemini",
+    "neptune": "1°47' aries",
+    "pluto": "4°31' aquarius"
+   },
+   "retrograde": [
+    "jupiter",
+    "uranus"
+   ],
+   "aspects": [
+    [
+     "uranus",
+     "sextile",
+     "neptune"
+    ]
+   ]
+  }
+ }
+}
