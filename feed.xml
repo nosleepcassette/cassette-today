@@ -4,9 +4,16 @@
   <link href="https://cassette.help/"/>
   <link rel="self" type="application/atom+xml" href="https://cassette.help/feed.xml"/>
   <id>https://cassette.help/</id>
-  <updated>2026-12-29T20:02:17Z</updated>
+  <updated>2026-12-30T15:02:37Z</updated>
   <author><name>maps</name><email>bitch@cassette.help</email></author>
   <subtitle>daily tarot · I Ching · astrology by maps</subtitle>
+  <entry>
+    <id>https://cassette.help/?date=2026-12-30</id>
+    <title>2026-12-30 — Nine of Wands</title>
+    <link href="https://cassette.help/?date=2026-12-30"/>
+    <updated>2026-12-30T12:00:00Z</updated>
+    <summary>Nine of Wands</summary>
+  </entry>
   <entry>
     <id>https://cassette.help/?date=2026-12-29</id>
     <title>2026-12-29 — The Moon (reversed) · Four of Cups · Nine of Wands · Ten of Pentacles (reversed) · Contention (#6)</title>
@@ -139,12 +146,5 @@
     <link href="https://cassette.help/?date=2026-12-11"/>
     <updated>2026-12-11T12:00:00Z</updated>
     <summary>Nine of Cups / Five of Pentacles · Ten of Wands (reversed) · Six of Wands (reversed) / Growing Upward (#46)</summary>
-  </entry>
-  <entry>
-    <id>https://cassette.help/?date=2026-12-10</id>
-    <title>2026-12-10 — Seven of Cups · Queen of Pentacles · Four of Wands · Ten of Wands · Darkness (#29)</title>
-    <link href="https://cassette.help/?date=2026-12-10"/>
-    <updated>2026-12-10T12:00:00Z</updated>
-    <summary>Seven of Cups / Queen of Pentacles · Four of Wands · Ten of Wands / Darkness (#29)</summary>
   </entry>
 </feed>
