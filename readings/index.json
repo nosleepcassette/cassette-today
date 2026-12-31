@@ -1,14 +1,16 @@
 {
-  "updated": "2026-12-31T19:48:06Z",
+  "updated": "2026-12-31T20:55:23Z",
   "dates": {
     "2026-12-31": {
       "single-card": "The Hanged Man",
       "three-card": "King of Cups (reversed) · The World · Eight of Wands",
+      "iching-integration": "Brilliance Injured (#36)",
       "tags": [
         "The Hanged Man",
         "King of Cups (reversed)",
         "The World",
-        "Eight of Wands"
+        "Eight of Wands",
+        "Brilliance Injured (#36"
       ]
     },
     "2026-12-30": {
