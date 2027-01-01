@@ -1,6 +1,18 @@
 {
-  "updated": "2026-12-31T20:55:23Z",
+  "updated": "2027-01-01T21:19:45Z",
   "dates": {
+    "2027-01-01": {
+      "single-card": "Page of Cups",
+      "three-card": "Knight of Cups · Seven of Pentacles (reversed) · Eight of Wands (reversed)",
+      "iching-integration": "Little Exceeding (#62)",
+      "tags": [
+        "Page of Cups",
+        "Knight of Cups",
+        "Seven of Pentacles (reversed)",
+        "Eight of Wands (reversed)",
+        "Little Exceeding (#62"
+      ]
+    },
     "2026-12-31": {
       "single-card": "The Hanged Man",
       "three-card": "King of Cups (reversed) · The World · Eight of Wands",
