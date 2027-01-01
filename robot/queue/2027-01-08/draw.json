@@ -1,0 +1,200 @@
+{
+ "date": "2027-01-08",
+ "drawn": "2027-01-01",
+ "single-card": [
+  {
+   "name": "Two of Pentacles",
+   "reversed": false,
+   "facts": "Two of Pentacles (upright). Picture notes: a young man in a tall hat dancing on one foot while juggling two coins inside a green loop shaped like an infinity sign, two ships on huge waves behind. Traditional meaning: adaptability, balance, change, juggling, flexibility, flow."
+  }
+ ],
+ "three-card": [
+  {
+   "name": "Ten of Wands",
+   "reversed": false,
+   "facts": "Ten of Wands (upright). Picture notes: a man bent over with ten heavy wands bundled in his arms, his face buried in them, walking toward a town not far off. Traditional meaning: burden, responsibility, effort, pressure, obligation, completion."
+  },
+  {
+   "name": "Queen of Wands",
+   "reversed": false,
+   "facts": "Queen of Wands (upright). Picture notes: a queen on a throne carved with lions, a sunflower in one hand and a wand in the other, a black cat sitting at her feet facing forward. Traditional meaning: confidence, warmth, courage, magnetism, independence, determination."
+  },
+  {
+   "name": "Strength",
+   "reversed": true,
+   "facts": "Strength (reversed). Picture notes: a woman in white with an infinity sign over her head, her hands at a lion's mouth, flowers around her waist. It came up upside down. Traditional meaning: self-doubt, weakness, harshness, insecurity, anger, depleted confidence."
+  }
+ ],
+ "iching-integration": {
+  "hexagram": {
+   "number": 6,
+   "name": "Contention",
+   "chinese": "訟",
+   "lines": [
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     true
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     true,
+     true
+    ]
+   ]
+  },
+  "relating": {
+   "number": 29,
+   "name": "Darkness",
+   "chinese": "坎",
+   "lines": [
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     false,
+     false
+    ],
+    [
+     true,
+     false
+    ],
+    [
+     false,
+     false
+    ]
+   ]
+  },
+  "facts": "Hexagram 6, Contention. Heaven over Water. Lines from bottom to top: broken, solid, broken, solid, solid, solid.\nJudgment: \"CONFLICT. You are sincere And are being obstructed. A cautious halt halfway brings good fortune. Going through to the end brings misfortune. It furthers one to see the great man. It does not further one to cross the great water.\" Conflict develops when one feels himself to be in the right and runs into opposition. If one is not convinced of being in the right, opposition leads to craftiness or high-handed encroachment but not to open conflict. If a man is entangled in a conflict, his only salvation lies in being so clear-headed and inwardly strong that he is always ready to come to terms by meeting the opponent halfway. To carry one the conflict to the bitter end has evil effects even when one is the right, because the enmity is then perpetuated. It is important to see the great man, that is, an impartial man whose authority is great enough to terminate the conflict amicably or assure a just decision. In times of str\nImage: \"Heaven and water go their opposite ways: The image of CONFLICT. Thus in all his transactions the superior man Carefully considers the beginning.\" The image indicates that the causes of conflict are latent in the opposing tendencies of the two trig rams. Once these opposing tendencies appear, conflict is inevitable. To avoid it, therefore, everything must be taken carefully into consideration in the very beginning. If rights and duties are exactly defined, or if, in a group, the spiritual trends of the individuals harmonize, the cause of conflict is removed in advance.\nChanging line 4: \"One cannot engage in conflict. One turns back and submits to fate, Changes one's attitude, And finds peace in perseverance. Good fortune.\" This refers to a person whose inner attitude at first lacks peace. He does not feel content with his situation and would like to improve it through conflict. In contrast tot the situation of the nine in the second place, he is dealing with a weaker opponent and might therefore succeed. But he cannot carry on the fight, because, since right is not on his side, he cannot justify the conflict to his conscience. Therefore he turns back and accepts hi\nChanging line 6: \"Even if by chance a leather belt is bestowed on one,' By the end of a morning It will have been snatched away three times.\" Here we have someone who has carried a conflict to the bitter end and has triumphed. He is granted a decoration, but his happiness does not last. He is attacked again and again, and the result is conflict without end.\nIt changes into Hexagram 29, Darkness, Water over Water. Judgment: \"The Abysmal repeated. If you are sincere, you have success in your heart, And whatever you do succeeds.\"\nExplain what each changing line says, and end up at the second hexagram."
+ },
+ "sky": {
+  "single-card": {
+   "planets": {
+    "sun": "18°05' capricorn",
+    "moon": "26°27' capricorn",
+    "mercury": "22°18' capricorn",
+    "venus": "1°18' sagittarius",
+    "mars": "10°24' virgo",
+    "jupiter": "25°53' leo",
+    "saturn": "8°40' aries",
+    "uranus": "2°05' gemini",
+    "neptune": "1°49' aries",
+    "pluto": "4°34' aquarius"
+   },
+   "retrograde": [
+    "jupiter",
+    "uranus"
+   ],
+   "aspects": [
+    [
+     "venus",
+     "opposition",
+     "uranus"
+    ],
+    [
+     "venus",
+     "trine",
+     "neptune"
+    ],
+    [
+     "uranus",
+     "sextile",
+     "neptune"
+    ]
+   ]
+  },
+  "three-card": {
+   "planets": {
+    "sun": "18°10' capricorn",
+    "moon": "27°26' capricorn",
+    "mercury": "22°26' capricorn",
+    "venus": "1°23' sagittarius",
+    "mars": "10°24' virgo",
+    "jupiter": "25°53' leo",
+    "saturn": "8°40' aries",
+    "uranus": "2°05' gemini",
+    "neptune": "1°49' aries",
+    "pluto": "4°35' aquarius"
+   },
+   "retrograde": [
+    "jupiter",
+    "uranus"
+   ],
+   "aspects": [
+    [
+     "venus",
+     "opposition",
+     "uranus"
+    ],
+    [
+     "venus",
+     "trine",
+     "neptune"
+    ],
+    [
+     "uranus",
+     "sextile",
+     "neptune"
+    ]
+   ]
+  },
+  "iching-integration": {
+   "planets": {
+    "sun": "18°18' capricorn",
+    "moon": "28°55' capricorn",
+    "mercury": "22°38' capricorn",
+    "venus": "1°31' sagittarius",
+    "mars": "10°24' virgo",
+    "jupiter": "25°52' leo",
+    "saturn": "8°40' aries",
+    "uranus": "2°05' gemini",
+    "neptune": "1°49' aries",
+    "pluto": "4°35' aquarius"
+   },
+   "retrograde": [
+    "jupiter",
+    "uranus"
+   ],
+   "aspects": [
+    [
+     "venus",
+     "opposition",
+     "uranus"
+    ],
+    [
+     "venus",
+     "trine",
+     "neptune"
+    ],
+    [
+     "uranus",
+     "sextile",
+     "neptune"
+    ]
+   ]
+  }
+ }
+}
