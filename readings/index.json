@@ -1,6 +1,12 @@
 {
-  "updated": "2027-01-01T21:19:45Z",
+  "updated": "2027-01-02T15:02:11Z",
   "dates": {
+    "2027-01-02": {
+      "single-card": "Strength",
+      "tags": [
+        "Strength"
+      ]
+    },
     "2027-01-01": {
       "single-card": "Page of Cups",
       "three-card": "Knight of Cups · Seven of Pentacles (reversed) · Eight of Wands (reversed)",

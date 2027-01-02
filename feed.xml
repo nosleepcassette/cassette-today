@@ -4,9 +4,16 @@
   <link href="https://cassette.help/"/>
   <link rel="self" type="application/atom+xml" href="https://cassette.help/feed.xml"/>
   <id>https://cassette.help/</id>
-  <updated>2027-01-01T21:19:45Z</updated>
+  <updated>2027-01-02T15:02:11Z</updated>
   <author><name>maps</name><email>bitch@cassette.help</email></author>
   <subtitle>daily tarot · I Ching · astrology by maps</subtitle>
+  <entry>
+    <id>https://cassette.help/?date=2027-01-02</id>
+    <title>2027-01-02 — Strength</title>
+    <link href="https://cassette.help/?date=2027-01-02"/>
+    <updated>2027-01-02T12:00:00Z</updated>
+    <summary>Strength</summary>
+  </entry>
   <entry>
     <id>https://cassette.help/?date=2027-01-01</id>
     <title>2027-01-01 — Page of Cups · Knight of Cups · Seven of Pentacles (reversed) · Eight of Wands (reversed) · Little Exceeding (#62)</title>
@@ -139,12 +146,5 @@
     <link href="https://cassette.help/?date=2026-12-14"/>
     <updated>2026-12-14T12:00:00Z</updated>
     <summary>Seven of Pentacles (reversed) / Page of Swords (reversed) · The Hierophant · King of Cups (reversed) / Growing Upward (#46)</summary>
-  </entry>
-  <entry>
-    <id>https://cassette.help/?date=2026-12-13</id>
-    <title>2026-12-13 — The Fool (reversed) · Six of Swords · Knight of Cups (reversed) · Ace of Wands (reversed) · Nourishing (#27)</title>
-    <link href="https://cassette.help/?date=2026-12-13"/>
-    <updated>2026-12-13T12:00:00Z</updated>
-    <summary>The Fool (reversed) / Six of Swords · Knight of Cups (reversed) · Ace of Wands (reversed) / Nourishing (#27)</summary>
   </entry>
 </feed>
